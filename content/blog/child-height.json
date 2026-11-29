@@ -1,0 +1,561 @@
+{
+ "id": "child-height",
+ "area": "cocuk",
+ "updated": "2026-11-29",
+ "reviewer": "gurhan",
+ "reviewed": true,
+ "sources": [
+  {
+   "title": "How accurate is Tanner's formula in estimating target height?",
+   "publisher": "BMC Pediatrics (Ciancia S, Cajas PR, Cools M)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41350675/",
+   "year": "2025"
+  },
+  {
+   "title": "Boy kısalığı ve büyüme geriliğine yaklaşım. Çocuk Endokrinolojisi ve Diyabet Derneği Kılavuzu 2026, Bölüm 9, s. 85–99",
+   "publisher": "Türkiye Milli Pediatri Derneği ve Yandal Dernekleri, Çocuk Sağlığı ve Hastalıklarında Tanı ve Tedavi Kılavuzları 2026 (Altıncık SA, ÇEDD Boy Kısalığı ve Büyüme Hormonu Tedavisi Çalışma Grubu)",
+   "url": "https://millipediatri.org.tr/Custom/Upload/files/kilavuzlar/kilavuz-4.pdf",
+   "year": "2026"
+  },
+  {
+   "title": "Towards a shared diagnostic approach for pediatric short stature: a Delphi consensus of the Italian Society of Pediatrics and the Italian Society for Pediatric Endocrinology and Diabetology",
+   "publisher": "Italian Journal of Pediatrics (Mameli C, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41519847/",
+   "year": "2026"
+  },
+  {
+   "title": "International Consensus on the Diagnosis and Clinical Management of Idiopathic Short Stature: A Modified Delphi Method",
+   "publisher": "Hormone Research in Paediatrics (Linglart A, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42658741/",
+   "year": "2026"
+  },
+  {
+   "title": "Precocious puberty: a comprehensive review of diagnosis and clinical presentation, etiology, and treatment",
+   "publisher": "Asian Biomedicine (Srilanchakon K, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40575379/",
+   "year": "2025"
+  },
+  {
+   "title": "Growth and development of male gymnasts, swimmers, soccer and tennis players: a longitudinal study",
+   "publisher": "Annals of Human Biology (Baxter-Jones AD, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8744994/",
+   "year": "1995"
+  },
+  {
+   "title": "Resistance training among young athletes: safety, efficacy and injury prevention effects",
+   "publisher": "British Journal of Sports Medicine (Faigenbaum AD, Myer GD)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19945973/",
+   "year": "2010"
+  },
+  {
+   "title": "Guidelines for Growth Hormone and Insulin-Like Growth Factor-I Treatment in Children and Adolescents: Growth Hormone Deficiency, Idiopathic Short Stature, and Primary Insulin-Like Growth Factor-I Deficiency",
+   "publisher": "Hormone Research in Paediatrics (Grimberg A, et al.; Pediatric Endocrine Society)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27884013/",
+   "year": "2016"
+  },
+  {
+   "title": "Puberte değerlendirmesi ve puberte bozuklukları. Çocuk Endokrinolojisi ve Diyabet Derneği Kılavuzu 2026, s. 100–116",
+   "publisher": "Türkiye Milli Pediatri Derneği ve Yandal Dernekleri, Çocuk Sağlığı ve Hastalıklarında Tanı ve Tedavi Kılavuzları 2026 (Semiz S, ÇEDD Puberte Çalışma Grubu)",
+   "url": "https://millipediatri.org.tr/Custom/Upload/files/kilavuzlar/kilavuz-4.pdf",
+   "year": "2026"
+  }
+ ],
+ "i18n": {
+  "tr": {
+   "slug": "cocugum-ne-kadar-uzar",
+   "title": "Çocuğum ne kadar uzar? Hedef boy, büyüme eğrisi ve boyu etkileyenler",
+   "description": "Çocuğum ne kadar uzar? Hedef boy anne-baba boyundan bir aralıkla hesaplanır. Uyku, spor, takviye ve ne zaman çocuk hekimine gidileceği.",
+   "summary": "Çocuğun erişkin boyunu büyük ölçüde anne-babadan gelen genler belirler; hekim, anne ve babanın ölçülmüş boyundan bir hedef boy hesaplar [1][2]. Bu hesap tek bir sayı değil, bir aralık verir: çocukların çoğu bu hedefin yaklaşık artı eksi 8 ila 10 santim içinde kalır [1][2]. Asıl yol gösteren tek bir ölçüm değil, çocuğun büyüme eğrisidir; eğrisinden kopan ya da ailesine göre beklenenden belirgin kısa kalan çocuk çocuk hekimine gösterilmelidir [2][3].",
+   "sections": [
+    {
+     "h": "Çocuğun boyunu ne belirler?",
+     "p": [
+      "Boy, çok sayıda genin birlikte etkisiyle kalıtılır ve büyük bölümü anne-babadan gelir [1]. Kalan payı beslenme, fiziksel aktivite, uyku ve varsa kronik hastalıklar gibi etkenler oluşturur [1]."
+     ]
+    },
+    {
+     "h": "Hedef boy nasıl hesaplanır?",
+     "p": [
+      "Hekim, çocuğun ailesinden beklenen erişkin boyunu anne ve babanın boyundan hesaplar; buna hedef boy denir. Yaygın kullanılan formül şöyledir [1][2]:"
+     ],
+     "list": [
+      "Erkek çocuk: (baba boyu + anne boyu + 13) / 2",
+      "Kız çocuk: (baba boyu + anne boyu − 13) / 2"
+     ],
+     "after": [
+      "Formüldeki 13 santim, erişkin kadın ve erkek arasındaki ortalama boy farkından gelir [1][2]. Anne-babalar, özellikle babalar, boylarını olduğundan fazla söyleyebilir; bu yüzden hesap beyan edilen değil, ölçülen boyla yapılmalıdır [1][2][4]."
+     ]
+    },
+    {
+     "h": "Hedef boy neden tek bir sayı değil?",
+     "p": [
+      "Hedef boy bir tahmindir, kesin bir hesap değildir; bir aralıkla birlikte verilir [1]. Tanner formülü üzerine yapılan güncel bir derlemede bu aralık artı eksi 8,5 santim, Türkiye'deki 2026 çocuk endokrinolojisi kılavuzunda artı eksi 10,2 santimdir [1][2]. İki değer de yaklaşık iki standart sapmaya karşılık gelir; yani çocukların yaklaşık yüzde 95'i bu aralığın içinde kalır, hepsi değil [1][2].",
+      "Aynı anne-babanın sağlıklı çocukları bile farklı boyda olabilir; her kardeş anne-babadan kendine özgü bir gen birleşimi alır [1]. Derlemenin yazarlarına göre sağlıklı kardeşler arasındaki bu fark, hedef boyun kesin bir hesap olmadığını açıkça gösterir [1]. Formül, çok kısa anne-babanın çocuğunda boyu olduğundan düşük de tahmin edebilir [1].",
+      "Hedef boy erişkin boy içindir. Okul çağındaki bir çocuğun bugünkü boyu, santim olarak doğal olarak hedef boyundan kısadır; hekim karşılaştırmayı çocuğun kendi yaşındaki konumuyla (persentil) yapar [2]."
+     ]
+    },
+    {
+     "h": "El-bilek grafisi ve kemik yaşı ne söyler?",
+     "p": [
+      "Sol el ve el bileğinin röntgeni (el-bilek grafisi) kemik yaşını, yani çocuğun biyolojik olgunluğunu gösterir [3]. Bu inceleme, kısa boylu ya da büyümesi bozulmuş bir çocuğun değerlendirmesinin temel parçası olarak tarif edilir [3]; gerektiğinde çekilir.",
+      "Kemik yaşı, çocuğun önünde kalan büyüme payını ve erişkin boyunu tahmin etmeye yardım eder [3][5]. Ama tahmini kesinleştirmez. Türkiye'deki kılavuz, kemik yaşı kullanılsa bile erişkin boy tahmininin hata payının oldukça geniş olduğunu yazar [2]; uluslararası bir uzlaşı da bu tahminde temkinli olunmasını ve izlemde yeniden değerlendirilmesini önerir [4]. Grafinin okunması da okuyucudan okuyucuya değişebilir [3][4]."
+     ]
+    },
+    {
+     "h": "Çocuklar yılda ne kadar uzar?",
+     "p": [
+      "Büyüme hızı yaşla değişir. İtalyan pediatri ve çocuk endokrinolojisi derneklerinin uzlaşısına göre [3]:"
+     ],
+     "list": [
+      "İlk yıl: 22–24 santim",
+      "İkinci yıl: yaklaşık 10 santim",
+      "Okul çağından ergenliğe kadar: yılda yaklaşık 5–6 santim",
+      "Ergenlik atağının zirvesinde: yılda ortalama 10–12 santim"
+     ],
+     "after": [
+      "Ergenlik atağının hemen öncesinde büyümenin bir süre yavaşlaması olağandır [3]. Kızlarda ergenlik meme gelişimiyle, erkeklerde testis büyümesiyle başlar; hızlı büyüme atağı bunu izler [5]. Kızlar ergenliğe ve büyüme atağına erkeklerden önce girer; erkeklerin atağı daha büyüktür [5][9]. Ergenlik hormonları büyüme plaklarının kapanmasını hızlandırır; plaklar kapandığında boy uzaması durur [5][9]."
+     ]
+    },
+    {
+     "h": "Neden tek ölçüm değil, büyüme eğrisi önemli?",
+     "p": [
+      "Büyüme hızı, büyüme sorunlarının duyarlı bir göstergesidir; bu yüzden tek bir ölçümden çok, ölçümlerin büyüme eğrisi üzerinde nasıl ilerlediğine bakılır [3]. İki yaşından sonra boy en az yılda bir kez ayakta ölçülmeli ve uygun bir büyüme eğrisine işlenmelidir; büyüme yavaşsa ya da ergenlik çevresinde ölçüm altı ayda bire sıklaştırılır [3].",
+      "Çocuğun yaşadığı topluma ait büyüme eğrilerinin kullanılması önerilir [4]; Türkiye'deki kılavuz, Türk çocukları için hazırlanmış yerel büyüme eğrilerini önerir [2].",
+      "Hastalığı olmayan bir çocuk da bir süre ailesinden beklenenden farklı bir persentilde büyüyebilir; bu açık çoğu zaman ergenliğin zamanlamasıyla kapanır [1]."
+     ]
+    },
+    {
+     "h": "Uyku, beslenme ve hareket boyu uzatır mı?",
+     "p": [
+      "Yeterli uyku ve beslenme, düzenli hareket ve varsa kronik bir hastalığın tedavisi sağlıklı büyümenin parçasıdır [1]. Bunlar çocuğun genetik payına ulaşmasına yardım eder, onu aşmasına değil. Hekim de boy değerlendirmesinde çocuğun uyku düzenini, fiziksel aktivitesini ve beslenme alışkanlıklarını sorar [2].",
+      "Bazı gizli hastalıklar, örneğin çölyak hastalığı ya da tiroit sorunları, ilk olarak yalnız büyümenin yavaşlamasıyla kendini gösterebilir [3]. Büyümesi yavaşlayan çocukta çocuk hekiminin istediği tahliller, büyümenin önündeki bu tür engelleri bulmaya yöneliktir [3]."
+     ]
+    },
+    {
+     "h": "Basketbol, yüzme ya da ağırlık çalışması boyu etkiler mi?",
+     "p": [
+      "Basketbolun ya da yüzmenin boyu uzattığını gösteren bir kanıt yoktur. 8–19 yaşında 232 erkek sporcuyu (cimnastik, yüzme, futbol, tenis) üç yıl izleyen bir çalışmada yüzücüler cimnastikçilerden ve futbolculardan uzundu; yazarlar antrenmanın büyümeyi etkilemiş görünmediğini, sporda süren başarının kalıtsal özelliklerle ilişkili olduğunu yazdı [6]. Yani uzun çocuklar bu sporlarda öne çıkıyor olabilir.",
+      "Genç sporcularda direnç antrenmanı üzerine bir derlemeye göre, direnç antrenmanının çocuklukta ve ergenlikte boy uzamasını olumsuz etkilediğine dair kanıt yoktur; eğitmen eşliğinde, doğru teknikle ve profesyonel gözetimle yürütülen ileriye dönük çalışmaların hiçbirinde büyüme kıkırdağı yaralanması bildirilmemiştir [7]. Bildirilen az sayıdaki büyüme plağı yaralanmasının çoğu yanlış kaldırma tekniği, uygun olmayan ağırlık ya da yetkin bir gözetmenin yokluğuyla ilişkiliydi [7]."
+     ]
+    },
+    {
+     "h": "Boy uzatan takviyeler ve büyüme hormonu",
+     "p": [
+      "Boy uzattığı söylenen takviyelerin erişkin boyu artırdığı gösterilmemiştir.",
+      "Büyüme hormonu yalnız belirli tanılarda, çocuk endokrinoloğunun kararıyla verilen bir tedavidir [3][8]."
+     ]
+    },
+    {
+     "h": "Beklemeden başvurmanız gerekenler",
+     "p": [
+      "Erken başlayan ergenlikte çocuk bir süre beklenenden uzun görünebilir; ama büyüme plakları erken kapandığı için erişkin boyu beklenenden kısa kalabilir [5][1]. Şu durumlarda çocuğunuzu çocuk hekiminize gösterin; çocuk hekimi gerekirse çocuk endokrinoloğuna yönlendirir [3]:"
+     ],
+     "list": [
+      "Boyu yaşıtlarından belirgin kısaysa (büyüme eğrisinde 3. persentilin altında) [3]",
+      "Anne-babasının boyuna göre beklenenden belirgin kısa kalıyorsa [2][3][4]",
+      "Büyüme eğrisinden aşağı doğru kopuyor ya da beklenenden yavaş uzuyorsa [2][3]",
+      "Kızda 8 yaşından önce meme gelişimi ya da 9,5 yaşından önce adet başladıysa [5]",
+      "Erkekte 9 yaşından önce testis büyümesi başladıysa [5]",
+      "Kızda 13 yaşına kadar meme gelişimi, erkekte 14 yaşına kadar testis büyümesi başlamadıysa [9][4]"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Çocuğumun boyunu anne-baba boyundan hesaplayabilir miyim?",
+     "a": "Formül basittir ama sonucu bir aralıktır: çocukların çoğu hedef boyun yaklaşık artı eksi 8 ila 10 santim içinde kalır [1][2]. Hesap ölçülmüş anne-baba boyuyla yapılmalı ve sonuç çocuğun büyüme eğrisiyle birlikte hekim tarafından yorumlanmalıdır [1][3]."
+    },
+    {
+     "q": "Kemik yaşı grafisi kesin boyu gösterir mi?",
+     "a": "Hayır. Kemik yaşı erişkin boyu tahmin etmeye yardım eder ama kesinleştirmez; kılavuzlar hata payının geniş olduğunu ve temkinli olunmasını yazar [2][4]."
+    },
+    {
+     "q": "Ağırlık çalışmak çocuğun boyunu kısaltır mı?",
+     "a": "Eğitmen eşliğinde, doğru teknikle yapılan direnç antrenmanının boy uzamasını olumsuz etkilediğine dair kanıt yoktur [7]. Bildirilen az sayıdaki yaralanma çoğunlukla yanlış teknik, uygun olmayan ağırlık ya da gözetim eksikliğiyle ilişkilidir [7]."
+    },
+    {
+     "q": "Kızlar ve erkekler kaç yaşına kadar uzar?",
+     "a": "Boy uzaması, ergenliğin sonunda büyüme plakları kapandığında durur. Kızlar büyüme atağına erkeklerden yaklaşık iki yıl önce girer ve büyümeyi daha erken tamamlar; erkeklerde büyüme genellikle 18 yaşına kadar sürer, bazılarında sonrasında da az miktarda devam edebilir [1][9]. Kesin yaş çocuktan çocuğa değişir; kalan büyüme payını hekim kemik yaşına bakarak değerlendirir [3]."
+    },
+    {
+     "q": "Çocuğum yaşıtlarından kısa; endişelenmeli miyim?",
+     "a": "Tek bir ölçüm yetmez; hekim boyu çocuğun yaşına ve ailesine göre konumuyla ve büyüme hızıyla birlikte değerlendirir [2][3]. Hastalığı olmayan çocuk da bir süre farklı bir persentilde büyüyebilir [1]; eğrisinden kopma ya da belirgin kısalık varsa çocuk hekiminize gösterin [3]."
+    }
+   ],
+   "note": "Bu yazı genel bir özettir; tanı ve tedavi kararı, sizi muayene eden hekimin değerlendirmesiyle verilir."
+  },
+  "en": {
+   "slug": "how-tall-will-my-child-be",
+   "title": "How tall will my child be? Target height and growth charts",
+   "description": "How tall will my child be? Target height is worked out from the parents' heights, as a range. Sleep, sport, supplements and when to see a paediatrician.",
+   "summary": "A child's adult height is largely determined by genes inherited from the parents; the doctor calculates a target height from the mother's and father's measured heights [1][2]. This calculation gives a range, not a single number: most children end up within about plus or minus 8 to 10 centimetres of this target [1][2]. What really guides the doctor is not a single measurement but the child's growth curve; a child who drops away from their curve, or who stays clearly shorter than expected for their family, should be seen by a paediatrician [2][3].",
+   "sections": [
+    {
+     "h": "What determines a child's height?",
+     "p": [
+      "Height is inherited through the combined effect of many genes, and most of it comes from the parents [1]. The remaining share is made up of factors such as nutrition, physical activity, sleep and any chronic illness [1]."
+     ]
+    },
+    {
+     "h": "How is target height calculated?",
+     "p": [
+      "The doctor calculates the adult height expected from the child's family from the mother's and father's heights; this is called the target height. A commonly used formula is [1][2]:"
+     ],
+     "list": [
+      "Boy: (father's height + mother's height + 13) / 2",
+      "Girl: (father's height + mother's height − 13) / 2"
+     ],
+     "after": [
+      "The 13 centimetres in the formula comes from the average difference in height between adult women and men [1][2]. Parents, especially fathers, may report their height as greater than it is; so the calculation should be done with measured, not reported, heights [1][2][4]."
+     ]
+    },
+    {
+     "h": "Why is target height not a single number?",
+     "p": [
+      "Target height is an estimate, not an exact calculation; it is given together with a range [1]. In a recent review of Tanner's formula this range is plus or minus 8.5 centimetres, and in the 2026 paediatric endocrinology guideline in Türkiye it is plus or minus 10.2 centimetres [1][2]. Both values correspond to about two standard deviations; that is, about 95 per cent of children fall within this range, not all of them [1][2].",
+      "Even healthy children of the same parents can differ in height; each sibling receives their own combination of genes from the parents [1]. According to the review's authors, this difference between healthy siblings clearly shows that target height is not an exact calculation [1]. The formula can also underestimate height in the children of very short parents [1].",
+      "Target height refers to adult height. The present height of a school-age child is naturally shorter in centimetres than their target height; the doctor makes the comparison using the child's position for their own age (percentile) [2]."
+     ]
+    },
+    {
+     "h": "What do a hand-wrist X-ray and bone age tell you?",
+     "p": [
+      "An X-ray of the left hand and wrist (hand-wrist X-ray) shows bone age, that is, the child's biological maturity [3]. This test is described as a core part of assessing a child who is short or whose growth is impaired [3]; it is taken when needed.",
+      "Bone age helps to estimate how much growth the child has left and their adult height [3][5]. But it does not make the estimate certain. The guideline in Türkiye states that even when bone age is used, the margin of error of adult height prediction is quite wide [2]; an international consensus also recommends caution with this prediction and reassessing it during follow-up [4]. The reading of the X-ray can also vary from one reader to another [3][4]."
+     ]
+    },
+    {
+     "h": "How much do children grow each year?",
+     "p": [
+      "Growth rate changes with age. According to the consensus of the Italian paediatric and paediatric endocrinology societies [3]:"
+     ],
+     "list": [
+      "First year: 22–24 centimetres",
+      "Second year: about 10 centimetres",
+      "From school age until puberty: about 5–6 centimetres a year",
+      "At the peak of the pubertal growth spurt: an average of 10–12 centimetres a year"
+     ],
+     "after": [
+      "It is normal for growth to slow for a while just before the pubertal growth spurt [3]. In girls puberty begins with breast development, in boys with testicular enlargement; the rapid growth spurt follows [5]. Girls enter puberty and the growth spurt earlier than boys; boys' growth spurt is larger [5][9]. Puberty hormones speed up the closure of the growth plates; once the plates close, growth in height stops [5][9]."
+     ]
+    },
+    {
+     "h": "Why does the growth curve matter, not a single measurement?",
+     "p": [
+      "Growth rate is a sensitive indicator of growth problems; so attention goes less to a single measurement than to how the measurements progress along the growth curve [3]. After the age of two, height should be measured standing at least once a year and plotted on an appropriate growth chart; if growth is slow, or around puberty, measurements are made more often, every six months [3].",
+      "Using growth charts for the population the child lives in is recommended [4]; the guideline in Türkiye recommends local growth charts prepared for Turkish children [2].",
+      "A child with no illness may also grow for a while on a different percentile from the one expected for their family; this gap often closes with the timing of puberty [1]."
+     ]
+    },
+    {
+     "h": "Do sleep, nutrition and exercise make a child taller?",
+     "p": [
+      "Adequate sleep and nutrition, regular exercise and treatment of any chronic illness are part of healthy growth [1]. These help a child reach their genetic potential, not go beyond it. When assessing height, the doctor also asks about the child's sleep pattern, physical activity and eating habits [2].",
+      "Some hidden illnesses, for example coeliac disease or thyroid problems, may first show themselves only as a slowing of growth [3]. The tests the paediatrician orders for a child whose growth is slowing aim to find such obstacles to growth [3]."
+     ]
+    },
+    {
+     "h": "Do basketball, swimming or weight training affect height?",
+     "p": [
+      "There is no evidence that basketball or swimming makes children taller. In a study that followed 232 male athletes aged 8–19 (gymnastics, swimming, football, tennis) for three years, the swimmers were taller than the gymnasts and the footballers; the authors wrote that training did not appear to have affected growth, and that continued success in sport was related to inherited traits [6]. In other words, tall children may be the ones who stand out in these sports.",
+      "According to a review of resistance training in young athletes, there is no evidence that resistance training has an adverse effect on growth in height in childhood and adolescence; in none of the prospective studies carried out with an instructor, with correct technique and under professional supervision was a growth plate injury reported [7]. Most of the few growth plate injuries reported were associated with incorrect lifting technique, inappropriate weights or the absence of a qualified supervisor [7]."
+     ]
+    },
+    {
+     "h": "Height-boosting supplements and growth hormone",
+     "p": [
+      "Supplements said to increase height have not been shown to increase adult height.",
+      "Growth hormone is a treatment given only for specific diagnoses, on the decision of a paediatric endocrinologist [3][8]."
+     ]
+    },
+    {
+     "h": "When not to wait",
+     "p": [
+      "In early-onset puberty a child may look taller than expected for a while; but because the growth plates close early, their adult height may end up shorter than expected [5][1]. Have your child seen by your paediatrician in the following situations; the paediatrician will refer your child to a paediatric endocrinologist if needed [3]:"
+     ],
+     "list": [
+      "They are clearly shorter than other children of the same age (below the 3rd percentile on the growth chart) [3]",
+      "They stay clearly shorter than expected for their parents' height [2][3][4]",
+      "They are dropping down away from their growth curve or growing more slowly than expected [2][3]",
+      "In a girl, breast development has begun before the age of 8 or periods before the age of 9.5 [5]",
+      "In a boy, testicular enlargement has begun before the age of 9 [5]",
+      "Breast development has not begun in a girl by the age of 13, or testicular enlargement in a boy by the age of 14 [9][4]"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I work out my child's height from the parents' heights?",
+     "a": "The formula is simple, but the result is a range: most children end up within about plus or minus 8 to 10 centimetres of the target height [1][2]. The calculation should be done with the parents' measured heights, and the result should be interpreted by a doctor together with the child's growth curve [1][3]."
+    },
+    {
+     "q": "Does a bone age X-ray show exact adult height?",
+     "a": "No. Bone age helps to estimate adult height but does not make it certain; the guidelines state that the margin of error is wide and that caution is needed [2][4]."
+    },
+    {
+     "q": "Does lifting weights stunt a child's growth?",
+     "a": "There is no evidence that resistance training done with an instructor and with correct technique has an adverse effect on growth in height [7]. The few injuries reported are mostly associated with incorrect technique, inappropriate weights or a lack of supervision [7]."
+    },
+    {
+     "q": "When do girls and boys stop growing?",
+     "a": "Growth in height stops at the end of puberty, when the growth plates close. Girls enter the growth spurt about two years before boys and finish growing earlier; in boys growth usually continues until the age of 18, and in some a small amount may continue after that [1][9]. The exact age varies from child to child; the doctor assesses the remaining growth by looking at bone age [3]."
+    },
+    {
+     "q": "My child is shorter than other children of the same age; should I be worried?",
+     "a": "A single measurement is not enough; the doctor assesses height together with the child's position for their age and family and their growth rate [2][3]. A child with no illness may also grow on a different percentile for a while [1]; if your child is dropping away from their curve or is clearly short, have them seen by your paediatrician [3]."
+    }
+   ],
+   "note": "This article is a general summary; diagnosis and treatment decisions are made by the doctor who examines you."
+  },
+  "ru": {
+   "slug": "kakim-budet-rost-rebenka",
+   "title": "Каким будет рост ребёнка? Целевой рост и кривая роста",
+   "description": "Каким будет рост ребёнка? Целевой рост рассчитывают по росту родителей в виде диапазона. Сон, спорт, добавки и когда обращаться к педиатру.",
+   "summary": "Взрослый рост ребёнка во многом определяют гены, полученные от родителей; врач рассчитывает целевой рост по измеренному росту матери и отца [1][2]. Этот расчёт даёт не одно число, а диапазон: у большинства детей рост укладывается примерно в пределы плюс-минус 8–10 сантиметров от этой цели [1][2]. Главный ориентир — не отдельное измерение, а кривая роста ребёнка; ребёнка, который отклоняется от своей кривой или остаётся заметно ниже, чем ожидается по росту семьи, нужно показать педиатру [2][3].",
+   "sections": [
+    {
+     "h": "Что определяет рост ребёнка?",
+     "p": [
+      "Рост наследуется под совместным влиянием множества генов, и большая его часть передаётся от родителей [1]. Остальную долю составляют такие факторы, как питание, физическая активность, сон и хронические заболевания, если они есть [1]."
+     ]
+    },
+    {
+     "h": "Как рассчитывают целевой рост?",
+     "p": [
+      "Врач рассчитывает взрослый рост, ожидаемый для ребёнка по его семье, на основе роста матери и отца; это называется целевым ростом. Распространённая формула такова [1][2]:"
+     ],
+     "list": [
+      "Мальчик: (рост отца + рост матери + 13) / 2",
+      "Девочка: (рост отца + рост матери − 13) / 2"
+     ],
+     "after": [
+      "13 сантиметров в формуле — это средняя разница в росте между взрослыми женщинами и мужчинами [1][2]. Родители, особенно отцы, могут называть свой рост больше, чем он есть; поэтому расчёт нужно делать по измеренному, а не по названному росту [1][2][4]."
+     ]
+    },
+    {
+     "h": "Почему целевой рост — не одно число?",
+     "p": [
+      "Целевой рост — это оценка, а не точный расчёт; его указывают вместе с диапазоном [1]. В недавнем обзоре, посвящённом формуле Таннера, этот диапазон составляет плюс-минус 8,5 сантиметра, а в руководстве по детской эндокринологии 2026 года, принятом в Турции, — плюс-минус 10,2 сантиметра [1][2]. Оба значения соответствуют примерно двум стандартным отклонениям; то есть примерно 95 процентов детей оказываются в этом диапазоне, но не все [1][2].",
+      "Даже здоровые дети одних и тех же родителей могут быть разного роста: каждый из братьев и сестёр получает от родителей свою собственную комбинацию генов [1]. По мнению авторов обзора, эта разница между здоровыми братьями и сёстрами ясно показывает, что целевой рост — не точный расчёт [1]. Кроме того, у детей очень невысоких родителей формула может занижать ожидаемый рост [1].",
+      "Целевой рост относится к росту взрослого человека. Нынешний рост ребёнка школьного возраста в сантиметрах, естественно, меньше его целевого роста; врач проводит сравнение по положению ребёнка относительно его возраста (перцентиль) [2]."
+     ]
+    },
+    {
+     "h": "Что показывают рентген кисти и костный возраст?",
+     "p": [
+      "Рентгеновский снимок левой кисти и запястья (рентген кисти) показывает костный возраст, то есть биологическую зрелость ребёнка [3]. Это исследование описывается как основная часть обследования низкорослого ребёнка или ребёнка с нарушением роста [3]; его делают при необходимости.",
+      "Костный возраст помогает оценить оставшийся у ребёнка запас роста и его взрослый рост [3][5]. Но он не делает эту оценку точной. Руководство, принятое в Турции, указывает, что даже при использовании костного возраста погрешность прогноза взрослого роста довольно велика [2]; международный консенсус также рекомендует осторожность в таком прогнозе и его пересмотр при дальнейшем наблюдении [4]. Кроме того, оценка снимка может различаться у разных специалистов [3][4]."
+     ]
+    },
+    {
+     "h": "На сколько дети вырастают за год?",
+     "p": [
+      "Скорость роста меняется с возрастом. Согласно консенсусу итальянских обществ педиатрии и детской эндокринологии [3]:"
+     ],
+     "list": [
+      "Первый год: 22–24 сантиметра",
+      "Второй год: около 10 сантиметров",
+      "От школьного возраста до полового созревания: около 5–6 сантиметров в год",
+      "На пике пубертатного скачка роста: в среднем 10–12 сантиметров в год"
+     ],
+     "after": [
+      "Незадолго до пубертатного скачка рост на время замедляется — это обычное явление [3]. У девочек половое созревание начинается с развития молочных желёз, у мальчиков — с увеличения яичек; затем следует быстрый скачок роста [5]. Девочки вступают в половое созревание и скачок роста раньше мальчиков; у мальчиков скачок роста больше [5][9]. Гормоны полового созревания ускоряют закрытие зон роста; когда зоны роста закрываются, рост в длину прекращается [5][9]."
+     ]
+    },
+    {
+     "h": "Почему важна кривая роста, а не одно измерение?",
+     "p": [
+      "Скорость роста — чувствительный показатель нарушений роста; поэтому смотрят не столько на отдельное измерение, сколько на то, как измерения продвигаются по кривой роста [3]. После двух лет рост нужно измерять стоя не реже одного раза в год и отмечать на подходящей кривой роста; если рост замедлен, а также незадолго до и во время полового созревания, измерения проводят чаще — раз в полгода [3].",
+      "Рекомендуется пользоваться кривыми роста, составленными для того населения, в котором живёт ребёнок [4]; руководство, принятое в Турции, рекомендует местные кривые роста, составленные для турецких детей [2].",
+      "Ребёнок без заболеваний тоже может какое-то время расти по другому перцентилю, чем ожидается по росту его семьи; этот разрыв часто закрывается в зависимости от сроков полового созревания [1]."
+     ]
+    },
+    {
+     "h": "Помогают ли сон, питание и движение вырасти выше?",
+     "p": [
+      "Достаточные сон и питание, регулярная физическая активность и лечение хронического заболевания, если оно есть, — часть здорового роста [1]. Они помогают ребёнку достичь своего генетического потенциала, но не превзойти его. При оценке роста врач также расспрашивает о режиме сна ребёнка, его физической активности и привычках в питании [2].",
+      "Некоторые скрытые заболевания, например целиакия или проблемы со щитовидной железой, могут сначала проявляться только замедлением роста [3]. Анализы, которые педиатр назначает ребёнку с замедлившимся ростом, направлены на поиск таких препятствий для роста [3]."
+     ]
+    },
+    {
+     "h": "Влияют ли баскетбол, плавание или силовые тренировки на рост?",
+     "p": [
+      "Нет доказательств того, что баскетбол или плавание увеличивают рост. В исследовании, в котором три года наблюдали 232 спортсмена мужского пола в возрасте 8–19 лет (спортивная гимнастика, плавание, футбол, теннис), пловцы были выше гимнастов и футболистов; авторы написали, что тренировки, по-видимому, не повлияли на рост, а продолжающийся успех в спорте был связан с наследственными особенностями [6]. То есть, возможно, в этих видах спорта выделяются высокие дети.",
+      "Согласно обзору, посвящённому силовым тренировкам у юных спортсменов, нет доказательств того, что силовые тренировки в детстве и подростковом возрасте отрицательно влияют на рост в длину; ни в одном из проспективных исследований, проводившихся с инструктором, с правильной техникой и под профессиональным контролем, не сообщалось о повреждениях зон роста [7]. Большинство из немногих описанных травм зон роста было связано с неправильной техникой подъёма веса, неподходящей нагрузкой или отсутствием квалифицированного наблюдающего специалиста [7]."
+     ]
+    },
+    {
+     "h": "Добавки для увеличения роста и гормон роста",
+     "p": [
+      "Не показано, что добавки, которым приписывают способность увеличивать рост, повышают рост во взрослом возрасте.",
+      "Гормон роста — это лечение, которое назначают только при определённых диагнозах и по решению детского эндокринолога [3][8]."
+     ]
+    },
+    {
+     "h": "Когда обращаться без промедления",
+     "p": [
+      "При преждевременном (раннем) половом созревании ребёнок какое-то время может казаться выше, чем ожидается; но поскольку зоны роста закрываются рано, его взрослый рост может оказаться ниже ожидаемого [5][1]. В следующих случаях покажите ребёнка своему педиатру; при необходимости педиатр направит его к детскому эндокринологу [3]:"
+     ],
+     "list": [
+      "Ребёнок заметно ниже сверстников (ниже 3-го перцентиля на кривой роста) [3]",
+      "Ребёнок остаётся заметно ниже, чем ожидается по росту родителей [2][3][4]",
+      "Ребёнок отклоняется вниз от своей кривой роста или растёт медленнее, чем ожидается [2][3]",
+      "У девочки молочные железы начали развиваться до 8 лет или менструации начались до 9,5 года [5]",
+      "У мальчика яички начали увеличиваться до 9 лет [5]",
+      "У девочки к 13 годам не начали развиваться молочные железы или у мальчика к 14 годам не началось увеличение яичек [9][4]"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Можно ли рассчитать рост ребёнка по росту родителей?",
+     "a": "Формула простая, но результат — диапазон: у большинства детей рост укладывается примерно в пределы плюс-минус 8–10 сантиметров от целевого [1][2]. Расчёт нужно делать по измеренному росту родителей, а результат должен оценивать врач вместе с кривой роста ребёнка [1][3]."
+    },
+    {
+     "q": "Показывает ли рентген на костный возраст точный будущий рост?",
+     "a": "Нет. Костный возраст помогает оценить взрослый рост, но не делает оценку точной; в руководствах указано, что погрешность велика и нужна осторожность [2][4]."
+    },
+    {
+     "q": "Замедляют ли силовые тренировки рост ребёнка?",
+     "a": "Нет доказательств того, что силовые тренировки с инструктором и с правильной техникой отрицательно влияют на рост в длину [7]. Немногие описанные травмы в основном связаны с неправильной техникой, неподходящей нагрузкой или отсутствием контроля [7]."
+    },
+    {
+     "q": "До какого возраста растут девочки и мальчики?",
+     "a": "Рост в длину прекращается в конце полового созревания, когда закрываются зоны роста. Девочки вступают в скачок роста примерно на два года раньше мальчиков и раньше заканчивают расти; у мальчиков рост обычно продолжается до 18 лет, а у некоторых может немного продолжаться и после этого [1][9]. Точный возраст у каждого ребёнка свой; оставшийся запас роста врач оценивает по костному возрасту [3]."
+    },
+    {
+     "q": "Мой ребёнок ниже сверстников; стоит ли волноваться?",
+     "a": "Одного измерения недостаточно; врач оценивает рост с учётом положения ребёнка относительно его возраста и семьи, а также скорости роста [2][3]. Ребёнок без заболеваний тоже может какое-то время расти по другому перцентилю [1]; если ребёнок отклоняется от своей кривой или заметно низкий, покажите его педиатру [3]."
+    }
+   ],
+   "note": "Этот текст — общий обзор; решение о диагнозе и лечении принимается на основании оценки врача, который вас осматривает."
+  },
+  "fa": {
+   "slug": "ghad-koodak",
+   "title": "قد کودک من چقدر می‌شود؟ قد هدف، منحنی رشد و عوامل مؤثر بر قد",
+   "description": "قد کودک من چقدر می‌شود؟ قد هدف از روی قد پدر و مادر و به‌صورت یک بازه محاسبه می‌شود. خواب، ورزش، مکمل‌ها و زمان مراجعه به پزشک کودکان.",
+   "summary": "قد بزرگسالی کودک تا حد زیادی به ژن‌هایی بستگی دارد که از پدر و مادر به ارث می‌رسد؛ پزشک قد هدف را از قد اندازه‌گیری‌شدهٔ مادر و پدر محاسبه می‌کند [1][2]. این محاسبه نه یک عدد واحد، بلکه یک بازه به دست می‌دهد: قد بیشتر کودکان در محدودهٔ حدوداً مثبت و منفی ۸ تا ۱۰ سانتی‌متری این هدف قرار می‌گیرد [1][2]. ملاک اصلی یک اندازه‌گیری واحد نیست، بلکه منحنی رشد کودک است؛ کودکی که از منحنی خود جدا می‌شود یا با توجه به خانواده‌اش به‌طور آشکار کوتاه‌تر از حد انتظار می‌ماند، باید به پزشک کودکان نشان داده شود [2][3].",
+   "sections": [
+    {
+     "h": "قد کودک را چه چیزی تعیین می‌کند؟",
+     "p": [
+      "قد با اثر هم‌زمان ژن‌های بسیاری به ارث می‌رسد و بخش بزرگ آن از پدر و مادر می‌آید [1]. سهم باقی‌مانده را عواملی مانند تغذیه، فعالیت بدنی، خواب و بیماری‌های مزمن در صورت وجود تشکیل می‌دهند [1]."
+     ]
+    },
+    {
+     "h": "قد هدف چگونه محاسبه می‌شود؟",
+     "p": [
+      "پزشک قد بزرگسالی‌ای را که با توجه به خانوادهٔ کودک انتظار می‌رود، از قد مادر و پدر محاسبه می‌کند؛ به این قد، قد هدف گفته می‌شود. فرمول رایج چنین است [1][2]:"
+     ],
+     "list": [
+      "پسر: (قد پدر + قد مادر + ۱۳) / ۲",
+      "دختر: (قد پدر + قد مادر − ۱۳) / ۲"
+     ],
+     "after": [
+      "۱۳ سانتی‌متر در این فرمول از میانگین تفاوت قد زنان و مردان بزرگسال می‌آید [1][2]. پدرها و مادرها، به‌ویژه پدرها، ممکن است قد خود را بیشتر از آنچه هست بگویند؛ به همین دلیل محاسبه باید با قد اندازه‌گیری‌شده انجام شود، نه با قدی که گفته می‌شود [1][2][4]."
+     ]
+    },
+    {
+     "h": "چرا قد هدف یک عدد واحد نیست؟",
+     "p": [
+      "قد هدف یک برآورد است، نه یک محاسبهٔ قطعی؛ همراه با یک بازه بیان می‌شود [1]. در یک مرور جدید دربارهٔ فرمول تانر این بازه مثبت و منفی ۸٫۵ سانتی‌متر و در راهنمای ۲۰۲۶ غدد درون‌ریز کودکان در ترکیه مثبت و منفی ۱۰٫۲ سانتی‌متر است [1][2]. هر دو مقدار تقریباً با دو انحراف معیار برابرند؛ یعنی حدود ۹۵ درصد کودکان در این بازه قرار می‌گیرند، نه همهٔ آن‌ها [1][2].",
+      "حتی فرزندان سالمِ یک پدر و مادر نیز ممکن است قد متفاوتی داشته باشند؛ هر خواهر و برادر ترکیب ژنی خاص خود را از پدر و مادر می‌گیرد [1]. به گفتهٔ نویسندگان این مرور، همین تفاوت میان خواهر و برادرهای سالم به‌روشنی نشان می‌دهد که قد هدف یک محاسبهٔ قطعی نیست [1]. این فرمول همچنین ممکن است قد فرزندِ پدر و مادرِ بسیار کوتاه‌قد را کمتر از واقع برآورد کند [1].",
+      "قد هدف مربوط به قد بزرگسالی است. قد کنونی کودکی که در سن مدرسه است، طبیعتاً از نظر سانتی‌متر کوتاه‌تر از قد هدف اوست؛ پزشک مقایسه را بر اساس جایگاه کودک نسبت به سن خودش (صدک) انجام می‌دهد [2]."
+     ]
+    },
+    {
+     "h": "عکس رادیولوژی دست و مچ و سن استخوانی چه می‌گویند؟",
+     "p": [
+      "عکس رادیولوژی دست و مچ چپ (رادیوگرافی دست و مچ) سن استخوانی، یعنی میزان تکامل زیستی کودک، را نشان می‌دهد [3]. این بررسی به‌عنوان بخش اصلی ارزیابی کودکِ کوتاه‌قد یا کودکی که رشدش مختل شده توصیف می‌شود [3]؛ در صورت نیاز انجام می‌شود.",
+      "سن استخوانی به برآورد مقدار رشد باقی‌ماندهٔ کودک و قد بزرگسالی او کمک می‌کند [3][5]. اما برآورد را قطعی نمی‌کند. راهنمای ترکیه می‌نویسد که حتی با استفاده از سن استخوانی، حاشیهٔ خطای برآورد قد بزرگسالی نسبتاً گسترده است [2]؛ یک اجماع بین‌المللی نیز توصیه می‌کند در این برآورد احتیاط شود و در پیگیری دوباره ارزیابی شود [4]. خواندن عکس نیز ممکن است از یک فرد به فرد دیگر فرق کند [3][4]."
+     ]
+    },
+    {
+     "h": "کودکان در سال چقدر قد می‌کشند؟",
+     "p": [
+      "سرعت رشد با سن تغییر می‌کند. بر اساس اجماع انجمن‌های ایتالیایی طب کودکان و غدد درون‌ریز کودکان [3]:"
+     ],
+     "list": [
+      "سال اول: ۲۲ تا ۲۴ سانتی‌متر",
+      "سال دوم: حدود ۱۰ سانتی‌متر",
+      "از سن مدرسه تا بلوغ: سالانه حدود ۵ تا ۶ سانتی‌متر",
+      "در اوج جهش رشد بلوغ: سالانه به‌طور میانگین ۱۰ تا ۱۲ سانتی‌متر"
+     ],
+     "after": [
+      "کند شدن رشد برای مدتی درست پیش از جهش رشد بلوغ طبیعی است [3]. در دختران بلوغ با رشد پستان و در پسران با بزرگ شدن بیضه‌ها آغاز می‌شود؛ جهش سریع رشد به دنبال آن می‌آید [5]. دختران زودتر از پسران وارد بلوغ و جهش رشد می‌شوند؛ جهش رشد پسران بزرگ‌تر است [5][9]. هورمون‌های بلوغ بسته شدن صفحه‌های رشد را تسریع می‌کنند؛ وقتی صفحه‌های رشد بسته شوند، افزایش قد متوقف می‌شود [5][9]."
+     ]
+    },
+    {
+     "h": "چرا منحنی رشد مهم است، نه یک اندازه‌گیری واحد؟",
+     "p": [
+      "سرعت رشد شاخص حساسی برای مشکلات رشد است؛ به همین دلیل بیش از یک اندازه‌گیری واحد، به این نگاه می‌شود که اندازه‌گیری‌ها روی منحنی رشد چگونه پیش می‌روند [3]. پس از دو سالگی، قد باید دست‌کم سالی یک بار در حالت ایستاده اندازه‌گیری و روی یک منحنی رشد مناسب ثبت شود؛ اگر رشد کند باشد یا در حوالی بلوغ، اندازه‌گیری به هر شش ماه یک بار افزایش می‌یابد [3].",
+      "استفاده از منحنی‌های رشدِ مربوط به جامعه‌ای که کودک در آن زندگی می‌کند توصیه می‌شود [4]؛ راهنمای ترکیه منحنی‌های رشد محلی را که برای کودکان ترکیه تهیه شده‌اند توصیه می‌کند [2].",
+      "کودکی که بیماری ندارد نیز ممکن است مدتی در صدکی متفاوت از آنچه از خانواده‌اش انتظار می‌رود رشد کند؛ این فاصله اغلب با زمان‌بندی بلوغ از بین می‌رود [1]."
+     ]
+    },
+    {
+     "h": "آیا خواب، تغذیه و تحرک قد را بلندتر می‌کند؟",
+     "p": [
+      "خواب و تغذیهٔ کافی، تحرک منظم و درمان بیماری مزمن در صورت وجود، بخشی از رشد سالم‌اند [1]. این‌ها به کودک کمک می‌کنند به سهم ژنتیکی خود برسد، نه اینکه از آن فراتر رود. پزشک نیز در ارزیابی قد دربارهٔ الگوی خواب، فعالیت بدنی و عادت‌های غذایی کودک می‌پرسد [2].",
+      "برخی بیماری‌های پنهان، برای نمونه بیماری سلیاک یا مشکلات تیروئید، ممکن است در ابتدا تنها با کند شدن رشد خود را نشان دهند [3]. آزمایش‌هایی که پزشک کودکان برای کودکی با رشد کندشده درخواست می‌کند، برای یافتن چنین موانعی بر سر راه رشد است [3]."
+     ]
+    },
+    {
+     "h": "آیا بسکتبال، شنا یا تمرین با وزنه بر قد اثر دارد؟",
+     "p": [
+      "شواهدی وجود ندارد که بسکتبال یا شنا قد را بلندتر کند. در مطالعه‌ای که ۲۳۲ ورزشکار پسر ۸ تا ۱۹ ساله (ژیمناستیک، شنا، فوتبال، تنیس) را سه سال پیگیری کرد، شناگران از ژیمناست‌ها و فوتبالیست‌ها بلندقدتر بودند؛ نویسندگان نوشتند که به نظر نمی‌رسد تمرین بر رشد اثر گذاشته باشد و موفقیت پایدار در ورزش با ویژگی‌های ارثی ارتباط داشت [6]. یعنی ممکن است کودکان بلندقد در این ورزش‌ها برجسته شوند.",
+      "بر اساس یک مرور دربارهٔ تمرین مقاومتی در ورزشکاران جوان، شواهدی وجود ندارد که تمرین مقاومتی در کودکی و نوجوانی بر افزایش قد اثر منفی بگذارد؛ در هیچ‌یک از مطالعه‌های آینده‌نگری که با حضور مربی، با تکنیک درست و زیر نظارت حرفه‌ای انجام شده‌اند، آسیب صفحهٔ رشد گزارش نشده است [7]. بیشتر آسیب‌های معدود گزارش‌شدهٔ صفحهٔ رشد با تکنیک نادرست بلند کردن وزنه، وزنهٔ نامناسب یا نبود ناظر صلاحیت‌دار ارتباط داشت [7]."
+     ]
+    },
+    {
+     "h": "مکمل‌های افزایش قد و هورمون رشد",
+     "p": [
+      "نشان داده نشده است که مکمل‌هایی که گفته می‌شود قد را بلند می‌کنند، قد بزرگسالی را افزایش دهند.",
+      "هورمون رشد درمانی است که فقط در تشخیص‌های مشخص و با تصمیم متخصص غدد کودکان داده می‌شود [3][8]."
+     ]
+    },
+    {
+     "h": "چه زمانی نباید منتظر ماند",
+     "p": [
+      "در بلوغ زودرس، کودک ممکن است مدتی بلندتر از حد انتظار به نظر برسد؛ اما چون صفحه‌های رشد زود بسته می‌شوند، قد بزرگسالی او ممکن است کوتاه‌تر از حد انتظار بماند [5][1]. در این موارد کودک خود را به پزشک کودکانِ خود نشان دهید؛ پزشک کودکان در صورت لزوم او را به متخصص غدد کودکان ارجاع می‌دهد [3]:"
+     ],
+     "list": [
+      "اگر به‌طور آشکار کوتاه‌تر از هم‌سن‌هایش باشد (زیر صدک ۳ روی منحنی رشد) [3]",
+      "اگر با توجه به قد پدر و مادرش به‌طور آشکار کوتاه‌تر از حد انتظار بماند [2][3][4]",
+      "اگر از منحنی رشد خود به سمت پایین جدا شود یا کندتر از حد انتظار قد بکشد [2][3]",
+      "اگر در دختر رشد پستان پیش از ۸ سالگی یا قاعدگی پیش از ۹٫۵ سالگی آغاز شده باشد [5]",
+      "اگر در پسر بزرگ شدن بیضه‌ها پیش از ۹ سالگی آغاز شده باشد [5]",
+      "اگر در دختر تا ۱۳ سالگی رشد پستان یا در پسر تا ۱۴ سالگی بزرگ شدن بیضه‌ها آغاز نشده باشد [9][4]"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "آیا می‌توانم قد کودکم را از روی قد پدر و مادر حساب کنم؟",
+     "a": "فرمول ساده است اما نتیجهٔ آن یک بازه است: قد بیشتر کودکان در محدودهٔ حدوداً مثبت و منفی ۸ تا ۱۰ سانتی‌متری قد هدف قرار می‌گیرد [1][2]. محاسبه باید با قد اندازه‌گیری‌شدهٔ پدر و مادر انجام شود و نتیجه را پزشک همراه با منحنی رشد کودک تفسیر کند [1][3]."
+    },
+    {
+     "q": "آیا عکس سن استخوانی قد قطعی را نشان می‌دهد؟",
+     "a": "خیر. سن استخوانی به برآورد قد بزرگسالی کمک می‌کند اما آن را قطعی نمی‌کند؛ راهنماها می‌نویسند که حاشیهٔ خطا گسترده است و باید احتیاط کرد [2][4]."
+    },
+    {
+     "q": "آیا تمرین با وزنه جلوی رشد قد کودک را می‌گیرد؟",
+     "a": "شواهدی وجود ندارد که تمرین مقاومتی با حضور مربی و با تکنیک درست بر افزایش قد اثر منفی بگذارد [7]. آسیب‌های معدود گزارش‌شده بیشتر با تکنیک نادرست، وزنهٔ نامناسب یا نبود نظارت ارتباط دارند [7]."
+    },
+    {
+     "q": "دختران و پسران تا چند سالگی قد می‌کشند؟",
+     "a": "افزایش قد در پایان بلوغ، هنگامی که صفحه‌های رشد بسته می‌شوند، متوقف می‌شود. دختران حدود دو سال زودتر از پسران وارد جهش رشد می‌شوند و رشد را زودتر به پایان می‌رسانند؛ در پسران رشد معمولاً تا ۱۸ سالگی ادامه دارد و در برخی ممکن است پس از آن هم به مقدار کم ادامه یابد [1][9]. سن دقیق از کودکی به کودک دیگر فرق می‌کند؛ پزشک رشد باقی‌مانده را با نگاه به سن استخوانی ارزیابی می‌کند [3]."
+    },
+    {
+     "q": "کودکم از هم‌سن‌هایش کوتاه‌تر است؛ آیا باید نگران باشم؟",
+     "a": "یک اندازه‌گیری کافی نیست؛ پزشک قد را همراه با جایگاه کودک نسبت به سن و خانواده‌اش و سرعت رشد او ارزیابی می‌کند [2][3]. کودکی که بیماری ندارد نیز ممکن است مدتی در صدک متفاوتی رشد کند [1]؛ اگر از منحنی خود جدا شده یا به‌طور آشکار کوتاه‌قد است، او را به پزشک کودکانِ خود نشان دهید [3]."
+    }
+   ],
+   "note": "این نوشته یک خلاصهٔ کلی است؛ تصمیم دربارهٔ تشخیص و درمان با ارزیابی پزشکی که شما را معاینه می‌کند گرفته می‌شود."
+  }
+ },
+ "widget": {
+  "id": "target-height",
+  "at": 1
+ }
+}
