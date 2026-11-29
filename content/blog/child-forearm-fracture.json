@@ -25,7 +25,7 @@
       "Çocuk ön kol kırıkları şu türlerden olabilir [1]:"
      ],
      "list": [
-      "Tohum (buckle, torus) kırığı: kemiğin bir yüzü bastırılır, kemik hizasını korur; kararlı bir yaralanmadır",
+      "Bükülme (buckle, torus) kırığı: kemiğin bir yüzü bastırılır, kemik hizasını korur; kararlı bir yaralanmadır",
       "Yeşil dal kırığı: kırık kemiğin bir kısmından geçer, öbür tarafı bükülür",
       "Metafiz kırığı: büyüme kıkırdağına uzanmayan, şaft kısmını ilgilendiren kırık",
       "Galeazzi: yer değiştirmiş radius kırığı ile bilekte ulna çıkığı",
@@ -42,7 +42,7 @@
     {
      "h": "Tedavi",
      "p": [
-      "Kararlı kırıklar yalnızca alçı ya da atelle tedavi edilir; tohum kırığında 3–4 hafta yeterlidir [1].",
+      "Kararlı kırıklar yalnızca alçı ya da atelle tedavi edilir; bükülme kırığında 3–4 hafta yeterlidir [1].",
       "Açılanma gösteren ama karmaşık olmayan kırıklarda kemikler ameliyatsız (kapalı redüksiyon) nazikçe yerine itilir ve alçıyla tutulur [1].",
       "Açık kırıklarda, kararsız ya da yer değiştirmiş kırıklarda, hizası bozulmuş ya da yanlış kaynayan kırıklarda ameliyat gerekir; kemik parçaları yeniden konumlandırılır ve pimler, implantlar ya da alçıyla tutulur [1]."
      ]
@@ -50,7 +50,7 @@
     {
      "h": "İyileşme süreci",
      "p": [
-      "Süre kırığa göre değişir: tohum kırığında 3–4 hafta, Monteggia gibi ağır yaralanmalarda 6–10 hafta. Alçı çıktıktan sonra eklem sertliği 2–3 hafta sürebilir ve genellikle fizik tedavi gerekmeden düzelir [1].",
+      "Süre kırığa göre değişir: bükülme kırığında 3–4 hafta, Monteggia gibi ağır yaralanmalarda 6–10 hafta. Alçı çıktıktan sonra eklem sertliği 2–3 hafta sürebilir ve genellikle fizik tedavi gerekmeden düzelir [1].",
       "Alçı çıktıktan sonra kemik geçici olarak zayıftır; çocuk maymun çubuğu gibi yüksek yüklü etkinliklerden 3–4 hafta uzak durmalıdır [1]."
      ]
     },
@@ -74,7 +74,7 @@
     },
     {
      "q": "Alçı kaç hafta kalır?",
-     "a": "Tohum kırığında 3–4 hafta; ağır yaralanmalarda 6–10 hafta [1]."
+     "a": "Bükülme kırığında 3–4 hafta; ağır yaralanmalarda 6–10 hafta [1]."
     },
     {
      "q": "Her kırık ameliyat mı gerektirir?",

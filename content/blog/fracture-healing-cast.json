@@ -1,7 +1,7 @@
 {
  "id": "fracture-healing-cast",
  "area": "kirik-travma",
- "updated": "2026-10-04",
+ "updated": "2026-11-29",
  "reviewer": "gurhan",
  "reviewed": true,
  "sources": [
@@ -46,6 +46,42 @@
    "publisher": "NHS (nhs.uk)",
    "url": "https://www.nhs.uk/conditions/compartment-syndrome/",
    "year": "2026"
+  },
+  {
+   "title": "Surgical Plating vs Closed Reduction for Fractures in the Distal Radius in Older Patients: A Randomized Clinical Trial",
+   "publisher": "JAMA Surgery (Lawson A, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33439250/",
+   "year": "2021"
+  },
+  {
+   "title": "Close Contact Casting vs Surgery for Initial Treatment of Unstable Ankle Fractures in Older Adults: A Randomized Clinical Trial",
+   "publisher": "JAMA (Willett K, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27727383/",
+   "year": "2016"
+  },
+  {
+   "title": "Surgery versus cast immobilisation for adults with a bicortical fracture of the scaphoid waist (SWIFFT): a pragmatic, multicentre, open-label, randomised superiority trial",
+   "publisher": "The Lancet (Dias JJ, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32771106/",
+   "year": "2020"
+  },
+  {
+   "title": "Epidemiology, patient outcome and complications after non-operative management of hip fracture: a systematic review",
+   "publisher": "Anaesthesia (Winfield J, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40855691/",
+   "year": "2025"
+  },
+  {
+   "title": "Displaced distal radius fractures in children, cast alone vs additional K-wire fixation: a meta-analysis",
+   "publisher": "European Journal of Trauma and Emergency Surgery (Sengab A, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30276723/",
+   "year": "2019"
+  },
+  {
+   "title": "Immobilisation of torus fractures of the wrist in children (FORCE): a randomised controlled equivalence trial in the UK",
+   "publisher": "The Lancet (Perry DC, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35780790/",
+   "year": "2022"
   }
  ],
  "i18n": {
@@ -69,7 +105,7 @@
     {
      "h": "Kırık kaç günde iyileşir?",
      "p": [
-      "Kırık, oluştuğu andan başlayarak kaynamaya başlar; ancak süre günlerle değil haftalarla ölçülür [1][2]. El parmağı kırıkları gibi bazı kırıklar 3–4 haftada iyileşir; diğerleri 6–8 hafta, birkaç ay (ortalama 3–6 ay) ya da daha uzun sürebilir [1]. Kemiğin önemli ölçüde kaynaması genellikle 6–12 hafta alır [2]. Kırık kol ya da el bileğinde toparlanma genellikle 6–8 hafta kadar sürer; ağır yaralanmalarda uzayabilir [5].",
+      "Kırık, oluştuğu andan başlayarak kaynamaya başlar; ancak süre günlerle değil haftalarla ölçülür [1][2]. El parmağı kırıkları gibi bazı kırıklar 3–4 haftada iyileşir; diğerleri 6–8 hafta, birkaç ay (ortalama 3–6 ay) ya da daha uzun sürebilir [1]. Kemiğin önemli ölçüde kaynaması genellikle 6–12 hafta alır [2]. Kırık kol ya da el bileğinde toparlanma genellikle 6–12 hafta kadar sürer; ağır yaralanmalarda uzayabilir [5].",
       "Süre kemiğe, yaşa ve yaralanmaya göre değişir. Ayak parmağı kemikleri gibi bazı kemiklerin kanlanması çok iyidir; uyluk kemiğinin kalçaya yakın ucu ve el bileğindeki skafoid kemik gibi bazılarının kanlanması ise sınırlıdır [3]. Çocukların kemikleri genel olarak yetişkinlerinkinden hızlı kaynar [2]; ileri yaş ve karmaşık açık kırıklar kaynamayı güçleştirir [3].",
       "Ağrı çoğu zaman, kırık olağan etkinliklerin yükünü taşıyacak kadar sağlamlaşmadan çok önce geçer [1]. El bileği, ayak bileği, köprücük kemiği, kalça ve çocuk ön kol kırıklarına özgü süreler ilgili yazılarda verilmiştir; ayak ve ayak parmağı kırıkları ile stres kırıkları da ayrı yazılarda anlatılmıştır."
      ]
@@ -93,6 +129,7 @@
      "h": "Alçı ve atel (yarım alçı) ne işe yarar?",
      "p": [
       "Alçı, kırık tedavisinde en sık kullanılan yöntemdir: birçok kırık, kemik uçları yerine getirilip alçıyla doğru konumda tutulduğunda başarıyla kaynar [1]. Alçı ve atel kemikleri yerinde tutar; ağrıyı, şişliği ve kas spazmını azaltır [4]. Bazı kırıklarda ameliyat gerekir [1][5]; ameliyatla konulan plak ve vidaların çıkarılması ayrı bir yazıda ele alınmıştır.",
+      "Birçok kırık ameliyatsız kaynar [1]; asıl soru, kemiğin hangi konumda kaynayacağıdır. Ameliyatsız yolun yeterli olup olmadığını kırığın şekli ve yeri, kişinin yaşı ve gereksinimleri belirler. Bazı kırıklarda araştırmalar ameliyatsız tedaviyle ameliyata yakın sonuçlar bulmuştur. 60 yaş üstünde yer değiştirmiş el bileği kırığında, kapalı düzeltme ve alçıyla izlenenlerin 12. aydaki ağrı ve işlevi ameliyat olanlardan klinik olarak önemli ölçüde farklı bulunmamış; yine de ameliyat olanlar tedaviyi daha sık başarılı bulmuştur [8]. Aynı yaş grubunda dengesiz ayak bileği kırığında, ameliyathanede yapılan özel alçı 6. ayda ameliyata benzer işlev vermiş, ancak kemik alçı grubunda daha sık yanlış konumda kaynamıştır [9]. Genç erişkinlerde (ortalama 33 yaş) el bileğindeki kayık kemiğin (skafoid) az kaymış bel kırığında, alçıyla başlayanlarla hemen ameliyat olanların bir yıldaki işlevinde fark çıkmamış; kaynamayanların çoğu izlemde yakalanıp ameliyat edilmiştir [10]. Bu sonuçların her biri yalnız o çalışmadaki hasta grubu ve kırık tipi için geçerlidir. Bazı kırıklarda, örneğin ileri yaşta kalça kırığında, standart tedavi ameliyattır [11]. Hangi yolun uygun olduğuna muayene ve görüntülemeyle hekiminiz karar verir.",
       "Yarım alçı da denen atel, alçıya göre daha az destek sağlar, ancak şişliğe göre ayarlanması daha kolaydır [4]. Yeni yaralanmalarda çoğu zaman önce atel takılır; şişlik indikçe yerine tam alçı yapılabilir [4]."
      ]
     },
@@ -151,7 +188,7 @@
    "faq": [
     {
      "q": "Kırık kol kaç günde iyileşir?",
-     "a": "Kırık kol ya da el bileğinde toparlanma genellikle 6–8 hafta kadar sürer; kol ya da bilek ağır hasar gördüyse uzayabilir [5]. Çocukların kemikleri genel olarak yetişkinlerinkinden hızlı kaynar [2]."
+     "a": "Kırık kol ya da el bileğinde toparlanma genellikle 6–12 hafta kadar sürer; kol ya da bilek ağır hasar gördüyse uzayabilir [5]. Çocukların kemikleri genel olarak yetişkinlerinkinden hızlı kaynar [2]."
     },
     {
      "q": "Kırık kaynamasına iyi gelen yiyecekler var mı?",
@@ -168,6 +205,14 @@
     {
      "q": "Alçı ıslanırsa ne olur?",
      "a": "Nem alçıyı zayıflatır, nemli kalan dolgu da cildi tahriş edebilir [4]. Alçı yumuşadıysa, çatladıysa ya da kırıldıysa beklemeden başvurun [4][6]."
+    },
+    {
+     "q": "Alçıdaki kırık kayar mı, kontrol röntgeni neden istenir?",
+     "a": "Kırık alçının içinde yerinden kayabilir: çocuklarda yerine oturtulmuş, yer değiştirmiş el bileği kırıklarında yalnız alçıyla izlenenlerde yeniden kayma sık görülmüştür [12]. Bu yüzden hekiminiz kontrol röntgeni istediyse randevuyu atlamayın. Her kırıkta kontrol gerekmez; çocukta el bileğinin bükülme (torus) kırığında, kontrol randevusu verilmeden yumuşak sargıyla gönderilen çocuklarda ağrı ve işlev, alçı ya da atelle izlenenlerle benzer bulunmuştur [13]."
+    },
+    {
+     "q": "Hangi durumda ameliyatsız beklenmez, hemen başvurmak gerekir?",
+     "a": "İleri yaşta kalça kırığında standart tedavi ameliyattır; ameliyatsız izlenenlerde ölüm çok daha yüksek bulunmuştur, ancak bu bir ilişkidir, çünkü ameliyat edilmeyenler çoğu zaman zaten daha kırılgandır [11]. Kol ya da bilek yaralanmasından sonra kemik deriden çıktıysa ya da kolun rengi veya şekli değiştiyse, garip bir açıda duruyorsa beklemeden acil servise başvurun [5]."
     }
    ],
    "note": "Bu yazı genel bir özettir; tanı ve tedavi kararı, sizi muayene eden hekimin değerlendirmesiyle verilir."
@@ -192,7 +237,7 @@
     {
      "h": "How long does a broken bone take to heal?",
      "p": [
-      "A fracture starts to heal from the moment it happens, but the time is measured in weeks, not days [1][2]. Some fractures, such as those in the fingers, heal in 3 to 4 weeks; others may take 6 to 8 weeks, several months (3 to 6 months on average) or even longer [1]. Bone generally takes 6 to 12 weeks to heal to a significant degree [2]. Recovery from a broken arm or wrist usually takes around 6 to 8 weeks; it can take longer after a severe injury [5].",
+      "A fracture starts to heal from the moment it happens, but the time is measured in weeks, not days [1][2]. Some fractures, such as those in the fingers, heal in 3 to 4 weeks; others may take 6 to 8 weeks, several months (3 to 6 months on average) or even longer [1]. Bone generally takes 6 to 12 weeks to heal to a significant degree [2]. Recovery from a broken arm or wrist usually takes around 6 to 12 weeks; it can take longer after a severe injury [5].",
       "The time varies with the bone, age and the injury. Some bones, such as the toe bones, have an excellent blood supply; others, such as the upper end of the thighbone near the hip and the scaphoid bone in the wrist, have a limited blood supply [3]. Children's bones generally heal faster than those of adults [2]; older age and complicated open fractures make healing more difficult [3].",
       "Pain usually stops long before the fracture is solid enough to handle the stresses of normal activity [1]. The times specific to fractures of the wrist, ankle, collarbone and hip and to forearm fractures in children are given in the relevant articles; fractures of the foot and toes and stress fractures are also described in separate articles."
      ]
@@ -216,6 +261,7 @@
      "h": "What do a cast and a splint (half-cast) do?",
      "p": [
       "A cast is the most common type of fracture treatment: many broken bones heal successfully once the bone ends have been repositioned and a cast keeps them in the proper position [1]. Casts and splints hold the bones in place; they reduce pain, swelling and muscle spasm [4]. Some fractures need surgery [1][5]; the removal of plates and screws put in at surgery is covered in a separate article.",
+      "Many fractures heal without surgery [1]; the real question is in what position the bone will heal. Whether the non-surgical route is enough depends on the shape and location of the fracture and on the person's age and needs. For some fractures, studies have found results with non-surgical treatment close to those of surgery. In people over 60 with a displaced wrist fracture, pain and function at 12 months in those treated with closed reduction and a cast were not found to differ in a clinically important way from those who had surgery; even so, those who had surgery more often rated their treatment as successful [8]. In the same age group with an unstable ankle fracture, a special cast applied in the operating theatre gave function similar to surgery at 6 months, but the bone more often healed in the wrong position in the cast group [9]. In young adults (average age 33) with a minimally displaced fracture of the waist of the scaphoid, a small boat-shaped bone in the wrist, no difference in function was found at one year between those who started with a cast and those who had immediate surgery; most of those whose fracture did not heal were picked up during follow-up and had surgery [10]. Each of these results applies only to the patient group and fracture type in that study. For some fractures, such as a hip fracture in older age, the standard treatment is surgery [11]. Your doctor decides which route is right for you, based on examination and imaging.",
       "A splint, also called a half-cast, provides less support than a cast but is easier to adjust to swelling [4]. In many fresh injuries a splint is applied first; as the swelling subsides a full cast may replace it [4]."
      ]
     },
@@ -274,7 +320,7 @@
    "faq": [
     {
      "q": "How long does a broken arm take to heal?",
-     "a": "Recovery from a broken arm or wrist usually takes around 6 to 8 weeks; it can take longer if the arm or wrist was severely damaged [5]. Children's bones generally heal faster than those of adults [2]."
+     "a": "Recovery from a broken arm or wrist usually takes around 6 to 12 weeks; it can take longer if the arm or wrist was severely damaged [5]. Children's bones generally heal faster than those of adults [2]."
     },
     {
      "q": "Are there foods that help a fracture to heal?",
@@ -291,6 +337,14 @@
     {
      "q": "What happens if the cast gets wet?",
      "a": "Moisture weakens the cast, and damp padding can irritate the skin [4]. If the cast has gone soft, cracked or broken, seek care without waiting [4][6]."
+    },
+    {
+     "q": "Can a fracture slip inside a cast, and why is a check X-ray requested?",
+     "a": "A fracture can slip out of place inside a cast: in children whose displaced wrist fractures had been set back in place, slipping again was common in those treated with a cast alone [12]. So if your doctor has asked for a check X-ray, do not skip the appointment. Not every fracture needs a check-up; in children with a torus (buckle) fracture of the wrist, pain and function in those sent home with a soft bandage and no follow-up appointment were found to be similar to those in children treated with a cast or splint [13]."
+    },
+    {
+     "q": "When is waiting without surgery not an option, and when should you seek care at once?",
+     "a": "In older people with a hip fracture the standard treatment is surgery; death was found to be much more common in those managed without surgery, but this is an association, because people who do not have surgery are often frailer to begin with [11]. After an arm or wrist injury, if a bone is sticking out of the skin, or the arm has changed colour or shape or is at an odd angle, go to an emergency department without waiting [5]."
     }
    ],
    "note": "This article is a general summary; diagnosis and treatment decisions are made by the doctor who examines you."
@@ -315,7 +369,7 @@
     {
      "h": "За сколько дней срастается перелом?",
      "p": [
-      "Перелом начинает срастаться с момента, когда он произошёл, однако срок измеряется не днями, а неделями [1][2]. Одни переломы, например пальцев руки, заживают за 3–4 недели; другим может потребоваться 6–8 недель, несколько месяцев (в среднем 3–6 месяцев) или ещё больше [1]. В значительной степени кость обычно срастается за 6–12 недель [2]. Восстановление после перелома руки или запястья обычно занимает около 6–8 недель; при тяжёлых травмах оно может быть дольше [5].",
+      "Перелом начинает срастаться с момента, когда он произошёл, однако срок измеряется не днями, а неделями [1][2]. Одни переломы, например пальцев руки, заживают за 3–4 недели; другим может потребоваться 6–8 недель, несколько месяцев (в среднем 3–6 месяцев) или ещё больше [1]. В значительной степени кость обычно срастается за 6–12 недель [2]. Восстановление после перелома руки или запястья обычно занимает около 6–12 недель; при тяжёлых травмах оно может быть дольше [5].",
       "Срок зависит от кости, возраста и травмы. Некоторые кости, например кости пальцев стопы, очень хорошо снабжаются кровью; у других, таких как верхний конец бедренной кости возле тазобедренного сустава и ладьевидная кость запястья, кровоснабжение ограничено [3]. У детей кости в целом срастаются быстрее, чем у взрослых [2]; пожилой возраст и сложные открытые переломы затрудняют сращение [3].",
       "Боль чаще всего проходит задолго до того, как перелом становится достаточно прочным, чтобы выдерживать нагрузки обычной жизни [1]. Сроки, относящиеся к переломам запястья, лодыжки, ключицы и бедра и к переломам предплечья у детей, приведены в соответствующих статьях; переломы стопы и пальцев стопы, а также стрессовые переломы тоже описаны в отдельных статьях."
      ]
@@ -339,6 +393,7 @@
      "h": "Для чего нужны гипс и лонгета (неполная гипсовая повязка)?",
      "p": [
       "Гипс — самый распространённый способ лечения переломов: многие переломы успешно срастаются, если концы кости поставлены на место и удерживаются гипсом в правильном положении [1]. Гипс и лонгета удерживают кости на месте; они уменьшают боль, отёк и мышечный спазм [4]. При некоторых переломах нужна операция [1][5]; удалению пластин и винтов, установленных при операции, посвящена отдельная статья.",
+      "Многие переломы срастаются без операции [1]; главный вопрос — в каком положении срастётся кость. Достаточно ли безоперационного пути, определяют форма и место перелома, возраст человека и его потребности. При некоторых переломах исследования показали, что результаты безоперационного лечения близки к результатам операции. У людей старше 60 лет со смещённым переломом запястья, которых лечили закрытой репозицией и гипсом, по боли и функции через 12 месяцев клинически значимых отличий от показателей прооперированных не выявлено; тем не менее прооперированные чаще оценивали лечение как успешное [8]. В той же возрастной группе при нестабильном переломе лодыжки специальный гипс, наложенный в операционной, через 6 месяцев обеспечил функцию, сходную с результатом операции, однако в группе гипса кость чаще срасталась в неправильном положении [9]. У молодых взрослых (средний возраст 33 года) с переломом с небольшим смещением средней части («талии») ладьевидной кости запястья функция через год не различалась у тех, кто начал лечение с гипса, и у тех, кого прооперировали сразу; большинство тех, у кого перелом не сросся, были выявлены при наблюдении и прооперированы [10]. Каждый из этих результатов относится только к группе пациентов и типу перелома в соответствующем исследовании. При некоторых переломах, например при переломе бедра в пожилом возрасте, стандартное лечение — операция [11]. Какой путь подходит, решает ваш врач на основании осмотра и снимков.",
       "Лонгета, которую называют также неполным гипсом, даёт меньшую опору, чем гипс, но её легче подстроить под отёк [4]. При свежей травме чаще всего сначала накладывают лонгету; когда отёк спадает, её могут заменить полной гипсовой повязкой [4]."
      ]
     },
@@ -397,7 +452,7 @@
    "faq": [
     {
      "q": "За сколько дней срастается перелом руки?",
-     "a": "Восстановление после перелома руки или запястья обычно занимает около 6–8 недель; если рука или запястье сильно повреждены, оно может быть дольше [5]. У детей кости в целом срастаются быстрее, чем у взрослых [2]."
+     "a": "Восстановление после перелома руки или запястья обычно занимает около 6–12 недель; если рука или запястье сильно повреждены, оно может быть дольше [5]. У детей кости в целом срастаются быстрее, чем у взрослых [2]."
     },
     {
      "q": "Есть ли продукты, которые помогают перелому срастись?",
@@ -414,6 +469,14 @@
     {
      "q": "Что будет, если гипс намокнет?",
      "a": "Влага ослабляет гипс, а влажная подкладка может раздражать кожу [4]. Если гипс размягчился, треснул или сломался, обращайтесь без промедления [4][6]."
+    },
+    {
+     "q": "Может ли перелом сместиться в гипсе и зачем назначают контрольный рентген?",
+     "a": "Перелом может сместиться внутри гипса: у детей со смещёнными переломами запястья после вправления при лечении только гипсом повторное смещение встречалось часто [12]. Поэтому, если врач назначил контрольный рентген, не пропускайте приём. Контроль нужен не при каждом переломе; при торусном переломе запястья у детей боль и функция у тех, кого отпустили домой с мягкой повязкой без контрольного приёма, оказались такими же, как у тех, кого лечили гипсом или лонгетой [13]."
+    },
+    {
+     "q": "В каких случаях нельзя ждать без операции и нужно обращаться сразу?",
+     "a": "При переломе бедра в пожилом возрасте стандартное лечение — операция; у тех, кого вели без операции, смертность оказалась намного выше, но речь идёт о связи, поскольку неоперированные пациенты часто изначально более ослаблены [11]. Если после травмы руки или запястья кость вышла через кожу, рука изменила цвет или форму или находится под неестественным углом, без промедления обратитесь в отделение неотложной помощи [5]."
     }
    ],
    "note": "Этот текст — общий обзор; решение о диагнозе и лечении принимается на основании оценки врача, который вас осматривает."
@@ -438,7 +501,7 @@
     {
      "h": "شکستگی چند روزه خوب می‌شود؟",
      "p": [
-      "شکستگی از همان لحظه‌ای که رخ می‌دهد شروع به جوش خوردن می‌کند؛ اما این مدت نه با روز، بلکه با هفته سنجیده می‌شود [1][2]. برخی شکستگی‌ها، مانند شکستگی انگشتان دست، در ۳ تا ۴ هفته خوب می‌شوند؛ برخی دیگر ممکن است ۶ تا ۸ هفته، چند ماه (به‌طور میانگین ۳ تا ۶ ماه) یا بیشتر طول بکشند [1]. جوش خوردن استخوان تا حد چشمگیر معمولاً ۶ تا ۱۲ هفته زمان می‌برد [2]. بهبودی شکستگی دست یا مچ دست معمولاً حدود ۶ تا ۸ هفته طول می‌کشد و در آسیب‌های شدید ممکن است طولانی‌تر شود [5].",
+      "شکستگی از همان لحظه‌ای که رخ می‌دهد شروع به جوش خوردن می‌کند؛ اما این مدت نه با روز، بلکه با هفته سنجیده می‌شود [1][2]. برخی شکستگی‌ها، مانند شکستگی انگشتان دست، در ۳ تا ۴ هفته خوب می‌شوند؛ برخی دیگر ممکن است ۶ تا ۸ هفته، چند ماه (به‌طور میانگین ۳ تا ۶ ماه) یا بیشتر طول بکشند [1]. جوش خوردن استخوان تا حد چشمگیر معمولاً ۶ تا ۱۲ هفته زمان می‌برد [2]. بهبودی شکستگی دست یا مچ دست معمولاً حدود ۶ تا ۱۲ هفته طول می‌کشد و در آسیب‌های شدید ممکن است طولانی‌تر شود [5].",
       "این مدت بسته به استخوان، سن و نوع آسیب فرق می‌کند. خون‌رسانی برخی استخوان‌ها، مانند استخوان‌های انگشتان پا، بسیار خوب است؛ اما خون‌رسانی برخی دیگر، مانند انتهای بالایی استخوان ران در نزدیکی مفصل لگن و استخوان اسکافوئید در مچ دست، محدود است [3]. استخوان کودکان به‌طور کلی سریع‌تر از بزرگسالان جوش می‌خورد [2]؛ سن بالا و شکستگی‌های باز و پیچیده جوش خوردن را دشوارتر می‌کنند [3].",
       "درد بیشتر وقت‌ها مدت‌ها پیش از آن برطرف می‌شود که شکستگی به اندازه‌ای محکم شود که فشار فعالیت‌های معمول را تحمل کند [1]. مدت‌های ویژهٔ شکستگی مچ دست، مچ پا، ترقوه و لگن و شکستگی ساعد در کودکان در نوشته‌های مربوط آمده است؛ شکستگی‌های پا و انگشتان پا و شکستگی‌های استرسی نیز در نوشته‌های جداگانه شرح داده شده‌اند."
      ]
@@ -462,6 +525,7 @@
      "h": "گچ و آتل (نیم‌گچ) چه کاری می‌کنند؟",
      "p": [
       "گچ رایج‌ترین روش درمان شکستگی است: بسیاری از شکستگی‌ها وقتی دو سر استخوان جا انداخته شود و با گچ در وضعیت درست نگه داشته شود، با موفقیت جوش می‌خورند [1]. گچ و آتل استخوان‌ها را در جای خود نگه می‌دارند و درد، تورم و گرفتگی عضله را کم می‌کنند [4]. در برخی شکستگی‌ها جراحی لازم است [1][5]؛ برداشتن پلاک و پیچ‌هایی که در جراحی گذاشته می‌شوند در نوشته‌ای جداگانه بررسی شده است.",
+      "بسیاری از شکستگی‌ها بدون جراحی جوش می‌خورند [1]؛ پرسش اصلی این است که استخوان در چه وضعیتی جوش خواهد خورد. اینکه راه غیرجراحی کافی است یا نه، به شکل و محل شکستگی و به سن و نیازهای فرد بستگی دارد. در برخی شکستگی‌ها پژوهش‌ها نتایج درمان غیرجراحی را نزدیک به نتایج جراحی یافته‌اند. در افراد بالای ۶۰ سال با شکستگی جابه‌جاشدهٔ مچ دست، درد و عملکرد در ماه دوازدهم در کسانی که با جااندازی بسته و گچ درمان شدند، تفاوت بالینی مهمی با کسانی که جراحی شدند نداشت؛ با این حال شمار بیشتری از کسانی که جراحی شدند درمان را موفق ارزیابی کردند [8]. در همین گروه سنی، در شکستگی ناپایدار مچ پا، گچ ویژه‌ای که در اتاق عمل گرفته شد در ماه ششم عملکردی مشابه جراحی فراهم کرد، اما جوش خوردن استخوان در وضعیت نادرست در گروه گچ شایع‌تر بود [9]. در بزرگسالان جوان (میانگین سنی ۳۳ سال) با شکستگی با جابه‌جایی اندک در بخش میانی («کمر») استخوان اسکافوئید مچ دست، عملکرد پس از یک سال میان کسانی که درمان را با گچ آغاز کردند و کسانی که بی‌درنگ جراحی شدند تفاوتی نداشت؛ بیشتر کسانی که شکستگی‌شان جوش نخورد در پیگیری شناسایی و جراحی شدند [10]. هر یک از این نتایج فقط دربارهٔ گروه بیماران و نوع شکستگی همان مطالعه صدق می‌کند. در برخی شکستگی‌ها، برای نمونه شکستگی لگن در سنین بالا، درمان استاندارد جراحی است [11]. پزشک شما با معاینه و تصویربرداری تعیین می‌کند که کدام راه مناسب است.",
       "آتل که به آن نیم‌گچ هم می‌گویند، نسبت به گچ حمایت کمتری فراهم می‌کند، اما تنظیم آن با تورم آسان‌تر است [4]. در آسیب‌های تازه بیشتر وقت‌ها نخست آتل بسته می‌شود و با فروکش کردن تورم ممکن است گچ کامل جای آن را بگیرد [4]."
      ]
     },
@@ -520,7 +584,7 @@
    "faq": [
     {
      "q": "شکستگی دست چند روزه خوب می‌شود؟",
-     "a": "بهبودی شکستگی دست یا مچ دست معمولاً حدود ۶ تا ۸ هفته طول می‌کشد و اگر دست یا مچ آسیب شدیدی دیده باشد ممکن است طولانی‌تر شود [5]. استخوان کودکان به‌طور کلی سریع‌تر از بزرگسالان جوش می‌خورد [2]."
+     "a": "بهبودی شکستگی دست یا مچ دست معمولاً حدود ۶ تا ۱۲ هفته طول می‌کشد و اگر دست یا مچ آسیب شدیدی دیده باشد ممکن است طولانی‌تر شود [5]. استخوان کودکان به‌طور کلی سریع‌تر از بزرگسالان جوش می‌خورد [2]."
     },
     {
      "q": "آیا خوراکی‌هایی هست که به جوش خوردن شکستگی کمک کند؟",
@@ -537,6 +601,14 @@
     {
      "q": "اگر گچ خیس شود چه می‌شود؟",
      "a": "رطوبت گچ را ضعیف می‌کند و لایهٔ نرمِ نم‌دار نیز ممکن است پوست را تحریک کند [4]. اگر گچ نرم شده، ترک خورده یا شکسته است، بدون تأخیر مراجعه کنید [4][6]."
+    },
+    {
+     "q": "آیا شکستگی داخل گچ جابه‌جا می‌شود و چرا عکس کنترل خواسته می‌شود؟",
+     "a": "شکستگی ممکن است داخل گچ از جای خود جابه‌جا شود: در کودکانی که شکستگی جابه‌جاشدهٔ مچ دستشان جا انداخته شده بود، در کسانی که فقط با گچ درمان شدند جابه‌جایی دوباره شایع بود [12]. از این رو اگر پزشک شما عکس رادیولوژی کنترل خواسته است، نوبت را از دست ندهید. کنترل در همهٔ شکستگی‌ها لازم نیست؛ در شکستگی توروس (باکل) مچ دست در کودکان، درد و عملکرد در کودکانی که بدون نوبت کنترل و با باند نرم به خانه فرستاده شدند، مشابه کودکانی یافته شد که با گچ یا آتل درمان شدند [13]."
+    },
+    {
+     "q": "در چه وضعیتی نباید بدون جراحی منتظر ماند و باید فوراً مراجعه کرد؟",
+     "a": "در شکستگی لگن در سنین بالا درمان استاندارد جراحی است؛ در کسانی که بدون جراحی درمان شدند مرگ بسیار بیشتر دیده شده است، اما این یک ارتباط است، زیرا کسانی که جراحی نمی‌شوند بیشتر وقت‌ها از پیش آسیب‌پذیرترند [11]. اگر پس از آسیب دست یا مچ دست، استخوان از پوست بیرون زده است، یا رنگ یا شکل دست تغییر کرده یا با زاویهٔ غیرعادی قرار گرفته است، بدون انتظار به اورژانس مراجعه کنید [5]."
     }
    ],
    "note": "این نوشته یک خلاصهٔ کلی است؛ تصمیم دربارهٔ تشخیص و درمان با ارزیابی پزشکی که شما را معاینه می‌کند گرفته می‌شود."
