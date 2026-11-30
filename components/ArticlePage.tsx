@@ -79,7 +79,6 @@ export default function ArticlePage({ lang, a }: { lang: Lang; a: Article }) {
     {
       "@context": "https://schema.org", "@type": "MedicalWebPage", "@id": url, url, name: x.title, description: x.description, inLanguage: lang,
       dateModified: a.updated, ...(a.reviewed ? { lastReviewed: a.updated } : {}), mainContentOfPage: x.summary,
-      about: { "@type": "MedicalCondition", name: x.title },
       ...(a.reviewed ? { reviewedBy: { "@id": `${SITE}/#${doc.id}` } } : {}), publisher: { "@id": `${SITE}/#clinic` },
       citation: a.sources.map((s) => ({ "@type": "CreativeWork", name: s.title, publisher: s.publisher, url: s.url })),
       isPartOf: { "@type": "WebSite", name: "Cyprus Orthopaedics", url: SITE },
