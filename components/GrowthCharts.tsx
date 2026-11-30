@@ -131,7 +131,7 @@ export default function GrowthCharts({ lang, t }: { lang: Lang; t: GrowthUi }) {
                 <Table lang={lang} t={t} title={title} measure={c.measure} sex={c.sex} />
                 <figcaption className="small mt-4 text-slate" style={{ fontWeight: 400 }}>
                   <span className="block">{fill(t.caption, { title })}</span>
-                  <span className="mt-2 block">{t.source}: <span dir="ltr">{GROWTH_SOURCE.authors} {t.etAl} {GROWTH_SOURCE.rest} DOI <a className="link" href={`https://doi.org/${GROWTH_SOURCE.doi}`} rel="noopener nofollow">{GROWTH_SOURCE.doi}</a>.</span> {t.redrawn}</span>
+                  <span className="mt-2 block">{t.source}: <span dir="ltr">{GROWTH_SOURCE.authors} {t.etAl} {GROWTH_SOURCE.rest} DOI <a className="link" href={`https://doi.org/${GROWTH_SOURCE.doi}`} rel="noopener nofollow">{GROWTH_SOURCE.doi}</a>.</span> {t.redrawn}{c.measure === "height" ? ` ${t.measured}` : ""}</span>
                 </figcaption>
               </figure>
             </details>

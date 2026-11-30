@@ -13,6 +13,8 @@ export type GrowthUi = {
   /** {title} is the chart's own title. */
   desc: string; caption: string; showTable: string; tableCaption: string; age: string; birth: string; months: string; years: (n: number) => string;
   source: string; etAl: string; redrawn: string;
+  /** Height charts only: how the source measured (supine length to age 3, standing height after). */
+  measured: string;
 };
 
 /** The reference itself stays in Latin script in every language; only "et al." follows the page (Turkish: "ve ark."). */
@@ -34,6 +36,7 @@ export const growthUi: Record<Lang, GrowthUi> = {
     caption: "{title}, 0–18 yaş. Yedi eğri 3, 10, 25, 50, 75, 90 ve 97. persentili gösterir; kalın çizgi 50. persentildir.",
     showTable: "Tabloyu göster", tableCaption: "{title}: persentil değerleri ({unit})", age: "Yaş", birth: "Doğum", months: "{n} ay", years: () => "{n} yaş",
     source: "Kaynak", etAl: "ve ark.", redrawn: "Yayımlanmış persentil tablolarından yeniden çizilmiştir. Veri İstanbul'daki sağlıklı çocuklardan elde edilmiştir.",
+    measured: "3 yaşına kadar ölçüm yatarak (uzunluk), 3 yaşından sonra ayakta (boy) yapılmıştır.",
   },
   en: {
     title: "Growth charts for Turkish children (0–18 years)",
@@ -46,6 +49,7 @@ export const growthUi: Record<Lang, GrowthUi> = {
     caption: "{title}, 0–18 years. The seven curves show the 3rd, 10th, 25th, 50th, 75th, 90th and 97th percentiles; the thick line is the 50th percentile.",
     showTable: "Show the table", tableCaption: "{title}: percentile values ({unit})", age: "Age", birth: "Birth", months: "{n} mo", years: () => "{n} years",
     source: "Source", etAl: "et al.", redrawn: "Redrawn from the published percentile tables. The data come from healthy children in Istanbul.",
+    measured: "Up to age 3 the measurement was taken lying down (length); after age 3, standing (height).",
   },
   ru: {
     title: "Кривые роста для турецких детей (0–18 лет)",
@@ -60,6 +64,7 @@ export const growthUi: Record<Lang, GrowthUi> = {
     // 2, 3, 4 and every fraction take «года»; 5 to 18 take «лет».
     years: (n) => (Number.isInteger(n) && n >= 5 ? "{n} лет" : "{n} года"),
     source: "Источник", etAl: "et al.", redrawn: "Перерисовано по опубликованным таблицам перцентилей. Данные получены при обследовании здоровых детей в Стамбуле.",
+    measured: "До 3 лет измеряли длину тела лёжа, после 3 лет — рост стоя.",
   },
   fa: {
     title: "منحنی‌های رشد کودکان ترکیه (۰ تا ۱۸ سال)",
@@ -72,6 +77,7 @@ export const growthUi: Record<Lang, GrowthUi> = {
     caption: "{title}، ۰ تا ۱۸ سال. هفت منحنی صدک‌های ۳، ۱۰، ۲۵، ۵۰، ۷۵، ۹۰ و ۹۷ را نشان می‌دهند؛ خط ضخیم صدک ۵۰ است.",
     showTable: "نمایش جدول", tableCaption: "{title}: مقادیر صدک ({unit})", age: "سن", birth: "تولد", months: "{n} ماه", years: () => "{n} سال",
     source: "منبع", etAl: "et al.", redrawn: "بر پایهٔ جدول‌های صدک منتشرشده دوباره رسم شده است. داده‌ها از کودکان سالم در استانبول به دست آمده است.",
+    measured: "تا ۳ سالگی اندازه‌گیری به‌صورت خوابیده (طول) و پس از ۳ سالگی به‌صورت ایستاده (قد) انجام شده است.",
   },
 };
 
