@@ -7,6 +7,8 @@ import { areas, areaUrl } from "@/lib/areas";
 import { type Article, type ArticleVideo, blogUi, blogUrl, articlesOfArea, targetHeightUi } from "@/lib/blog";
 import VideoEmbed from "@/components/VideoEmbed";
 import TargetHeight from "@/components/TargetHeight";
+import GrowthCharts from "@/components/GrowthCharts";
+import { growthUi } from "@/lib/growthCharts";
 
 
 function Cited({ text }: { text: string }) {
@@ -52,7 +54,11 @@ export default function ArticlePage({ lang, a }: { lang: Lang; a: Article }) {
   const related = articlesOfArea(a.area).filter((z) => z.id !== a.id);
   const url = SITE + blogUrl(lang, a);
   const v = a.video?.[lang];
-  const w = a.widget;
+  const ws = a.widget ? (Array.isArray(a.widget) ? a.widget : [a.widget]) : [];
+  const widgetsAt = (si: number) => ws.filter((w) => w.at === si).map((w) =>
+    w.id === "target-height" ? <TargetHeight key={w.id} lang={lang} t={targetHeightUi[lang]} />
+    : w.id === "growth-charts" ? <GrowthCharts key={w.id} lang={lang} t={growthUi[lang]} />
+    : null);
   const videoAt = (si: number) => v && v.at === si && <VideoBlock lang={lang} v={v} />;
   const ld = [
     {
@@ -103,7 +109,7 @@ export default function ArticlePage({ lang, a }: { lang: Lang; a: Article }) {
                 {s.list && <ul className="mt-4 list-disc space-y-2 ps-6" style={{ fontWeight: 400 }}>{s.list.map((l) => <li key={l}><Cited text={l} /></li>)}</ul>}
                 {s.after?.map((p) => <p key={p.slice(0, 30)} className="body mt-4" style={{ fontWeight: 400 }}><Cited text={p} /></p>)}
                 {/* One slot for both, so an article without a tool renders exactly as it did before tools existed. */}
-                {w?.at === si ? <>{videoAt(si)}{w.id === "target-height" && <TargetHeight lang={lang} t={targetHeightUi[lang]} />}</> : videoAt(si)}
+                {ws.some((w) => w.at === si) ? <>{videoAt(si)}{widgetsAt(si)}</> : videoAt(si)}
               </section>
             ))}
             <section className="mt-16 border-t border-line pt-10">

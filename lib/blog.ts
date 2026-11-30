@@ -19,9 +19,10 @@ export type ArticleVideo = { youtube: string; title: string; description: string
 /**
  * A small interactive tool placed in an article, the same in every language. Like video, it lives beside i18n so check_articles.py does not see it.
  * id: which tool (components/ArticlePage.tsx knows them). at: index of the section it follows (0-based).
+ * An article's "widget" field holds one of these or a list of them; several may follow the same section, in list order.
  */
-export type ArticleWidget = { id: "target-height"; at: number };
-export type Article = { id: string; area: string; updated: string; reviewer: string; reviewed?: boolean; sources: Source[]; i18n: Record<Lang, ArticleLang>; video?: Partial<Record<Lang, ArticleVideo>>; widget?: ArticleWidget };
+export type ArticleWidget = { id: "target-height" | "growth-charts"; at: number };
+export type Article = { id: string; area: string; updated: string; reviewer: string; reviewed?: boolean; sources: Source[]; i18n: Record<Lang, ArticleLang>; video?: Partial<Record<Lang, ArticleVideo>>; widget?: ArticleWidget | ArticleWidget[] };
 
 const DIR = path.join(process.cwd(), "content", "blog");
 let cache: Article[] | null = null;
