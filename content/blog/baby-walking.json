@@ -1,0 +1,475 @@
+{
+ "id": "baby-walking",
+ "area": "cocuk",
+ "updated": "2026-11-30",
+ "reviewer": "gurhan",
+ "reviewed": true,
+ "sources": [
+  {
+   "title": "WHO Motor Development Study: windows of achievement for six gross motor development milestones",
+   "publisher": "Acta Paediatrica Supplement (WHO Multicentre Growth Reference Study Group)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16817682/",
+   "year": "2006"
+  },
+  {
+   "title": "Evidence-Informed Milestones for Developmental Surveillance Tools",
+   "publisher": "Pediatrics (Zubler JM, Wiggins LD, Macias MM, Whitaker TM, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35132439/",
+   "year": "2022"
+  },
+  {
+   "title": "CDC's Developmental Milestones. Learn the Signs. Act Early.",
+   "publisher": "Centers for Disease Control and Prevention (CDC)",
+   "url": "https://www.cdc.gov/act-early/milestones/index.html",
+   "year": "2026"
+  },
+  {
+   "title": "Intoeing",
+   "publisher": "American Academy of Orthopaedic Surgeons (OrthoInfo)",
+   "url": "https://www.orthoinfo.org/diseases--conditions/intoeing",
+   "year": "n.d."
+  },
+  {
+   "title": "Developmental Dysplasia of the Hip in Children",
+   "publisher": "University Hospitals (UH Rainbow)",
+   "url": "https://www.uhhospitals.org/health-information/health-and-wellness-library/pediatric-diseases-and-conditions/article/diseases-and-conditions---pediatrics/developmental-dysplasia-of-the-hip",
+   "year": "n.d."
+  },
+  {
+   "title": "Angular and Rotational Lower Limb Alignment Variations in Children: Practical Guidance for Paediatricians",
+   "publisher": "Medicina (Vlaic J, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42654396/",
+   "year": "2026"
+  }
+ ],
+ "i18n": {
+  "tr": {
+   "slug": "bebegim-ne-zaman-yurur",
+   "title": "Bebeğim ne zaman yürür? Yürüme yaşı ve gelişim basamakları",
+   "description": "Bebeğim ne zaman yürür? DSÖ verisine göre oturma, emekleme ve yürümenin yaş aralıkları, CDC'nin ay ay listesi ve ne zaman çocuk hekimiyle konuşmalı.",
+   "summary": "Sağlıklı bebekler tek başına yürümeye geniş bir yaş aralığında başlar: Dünya Sağlık Örgütü'nün (DSÖ) beş ülkede yaptığı çalışmada çocukların yüzde 98'i tek başına yürümeye 8,2 ile 17,6 ay arasında başladı [1]. Oturma, ayakta durma, emekleme ve yürüme gibi basamakların her biri tek bir yaşta değil, bir yaş penceresi içinde kazanılır ve her çocuk aynı sırayı izlemez [1]. Çocuğunuz yaşına göre CDC listesindeki basamaklardan birini ya da birkaçını göstermiyorsa, daha önce yaptığı bir şeyi artık yapamıyorsa ya da başka bir kaygınız varsa beklemeden çocuk hekiminizle konuşun [3].",
+   "sections": [
+    {
+     "h": "Kaba motor gelişim nedir?",
+     "p": [
+      "Kaba motor gelişim, bebeğin büyük kas gruplarını kullanarak oturmayı, ayakta durmayı, emeklemeyi ve yürümeyi öğrenmesidir. Bu basamakların hangi yaşlarda kazanıldığını gösteren çalışmalardan biri DSÖ'nün Çok Merkezli Büyüme Referans Çalışması'nın motor gelişim bölümüdür [1].",
+      "Bu çalışmada Gana, Hindistan, Norveç, Umman ve ABD'den 4–24 aylık 816 çocuk izlendi; çocuklar birinci yılda her ay, ikinci yılda iki ayda bir değerlendirildi [1]. Çalışma her basamak için tek bir yaş değil, bir \"kazanım penceresi\" verir [1]."
+     ]
+    },
+    {
+     "h": "DSÖ'nün altı basamağı ve yaş pencereleri",
+     "p": [
+      "DSÖ çalışmasında sağlıklı çocuklar altı kaba motor basamağa şu yaş aralıklarında ulaştı [1]:"
+     ],
+     "list": [
+      "Desteksiz oturma: 3,8–9,2 ay",
+      "Destekle ayakta durma: 4,8–11,4 ay",
+      "Emekleme (el ve dizler üstünde): 5,2–13,5 ay",
+      "Destekle yürüme: 5,9–13,7 ay",
+      "Tek başına ayakta durma: 6,9–16,9 ay",
+      "Tek başına yürüme: 8,2–17,6 ay"
+     ]
+    },
+    {
+     "h": "Bu pencereler nasıl okunmalı?",
+     "p": [
+      "Her pencerenin başı ve sonu, çalışmadaki çocukların yüzde 1'inin ve yüzde 99'unun o basamağa ulaştığı yaştır [1]. Pencerenin içinde ortalama ya da \"olması gereken\" bir yaş işaretlenmez [1]. Pencereler geniştir: tek başına ayakta durma ve tek başına yürüme pencerelerinin genişliği yaklaşık 9–10 aydır [1].",
+      "DSÖ'ye göre bu pencereler, sağlıklı çocuklar arasındaki doğal farklılığı gösterir [1]. Bir çocuğun bir basamağa ulaşması beklenenden uzun sürüyor gibi görünüyorsa, pencereler uygun bir gelişim taramasına gerek olduğunu işaret etmek için önerilir [1]. Pencerenin sonu bir bekleme süresi olarak sunulmaz [1]; CDC de kaygınız varsa beklemeden çocuk hekiminizle konuşmanızı önerir [3]."
+     ]
+    },
+    {
+     "h": "Her bebek aynı sırayı izler mi?",
+     "p": [
+      "DSÖ çalışmasında çocukların yaklaşık yüzde 90'ı beş basamağı ortak bir sırayla kazandı [1]. Çocukların çoğu aynı sırayı izler, ama hepsi değil [1].",
+      "Emekleme herkeste görülmeyebilir: çalışmadaki çocukların yüzde 4,3'ü el ve dizler üstünde emekleme evresini hiç göstermedi [1]. ABD Hastalık Kontrol ve Önleme Merkezleri'nin (CDC) gelişim listesinde de emekleme yer almaz [2]."
+     ]
+    },
+    {
+     "h": "CDC'nin ay ay kaba motor listesi",
+     "p": [
+      "CDC'nin 2022'de güncellenen \"Learn the Signs. Act Early.\" listesi, her yaş için çocukların çoğunun, yani yüzde 75'inin ya da daha fazlasının yapabildiği becerileri sıralar [2][3]. Listedeki kaba motor basamakların bir bölümü şöyledir [3]:"
+     ],
+     "list": [
+      "2 ay: Yüzüstü yatarken başını kaldırır; iki kolunu ve iki bacağını oynatır.",
+      "4 ay: Siz onu tutarken başını desteksiz dik tutar; yüzüstüyken dirsekleri ya da ön kolları üzerinde doğrulur.",
+      "6 ay: Yüzüstünden sırtüstüne döner; yüzüstüyken kollarını düz uzatarak doğrulur; otururken ellerine dayanarak kendini destekler.",
+      "9 ay: Kendi kendine oturma konumuna geçer; desteksiz oturur.",
+      "12 ay: Tutunarak ayağa kalkar; mobilyaya tutunarak yürür.",
+      "15 ay: Kendi başına birkaç adım atar.",
+      "18 ay: Kimseye ya da hiçbir şeye tutunmadan yürür; kanepeye ya da sandalyeye yardımsız çıkıp iner.",
+      "24 ay: Topa tekme atar; koşar; yardımla ya da yardımsız birkaç basamak merdiveni tırmanmadan, yürüyerek çıkar."
+     ],
+     "after": [
+      "Kaynak: CDC. Türkçeye çeviri: Cyprus Orthopaedics. Bu kullanım CDC'nin onayı anlamına gelmez."
+     ]
+    },
+    {
+     "h": "DSÖ ve CDC'nin yaşları neden farklı?",
+     "p": [
+      "İki liste farklı şeyler ölçer. DSÖ penceresi, sağlıklı çocukların yüzde 1'i ile yüzde 99'unun bir basamağa ulaştığı aralığı gösterir [1]. CDC ise bir yaşta çocukların en az yüzde 75'inin yapabildiği beceriyi yazar [2].",
+      "Bu yüzden iki sayı birbirinin yerine kullanılmaz. Örneğin tek başına yürüme için DSÖ penceresi 8,2–17,6 aydır [1]; CDC listesinde ise 15 ayda \"birkaç adım atar\", 18 ayda \"tutunmadan yürür\" yazar [2]. Listeyi hazırlayan uzman grubu yüzde 75 ölçütünü bilerek seçti: çocukların yarısının yaptığı bir basamak esas alınırsa diğer yarısı o yaşta henüz yapmıyor olur ve bu \"bekleyelim\" tutumunu besleyebilir [2]."
+     ]
+    },
+    {
+     "h": "Ne zaman çocuk hekiminizle konuşmalısınız?",
+     "p": [
+      "CDC'nin önerisi şudur: çocuğunuz yaşına göre listedeki basamaklardan birini ya da birkaçını karşılamıyorsa ya da daha önce kazandığı becerileri kaybettiyse beklemeyin; doktorunuzla konuşun ve gelişimsel tarama isteyin [3].",
+      "Değerlendirmenin ilk adresi çocuk hekiminizdir. Kaygı sürerse çocuğunuzu daha ayrıntılı değerlendirecek bir uzmana yönlendirilmesini isteyebilirsiniz [3]."
+     ]
+    },
+    {
+     "h": "Yürümeye başlarken görülen ortopedik konular",
+     "p": [
+      "Yürürken ayak uçlarının içe dönük olması (içe basma) çoğu zaman bebek yürümeye başladığında aile tarafından fark edilir [4]. 8 yaşından küçük çocukların büyük çoğunluğunda içe basma kendiliğinden düzelir [4]. Ayrıntılar bu rehberdeki \"[[in-toeing|Çocuklarda içe basma]]\" yazısındadır.",
+      "Gelişimsel kalça displazisi, kalça yuvasının sığ olduğu doğumsal bir durumdur; tedavi edilmezse bacak boyu farkına ve yürüyüş bozukluğuna yol açabilir [5]. Bebeğin bacaklarından biri kısa görünüyorsa, uyluk ya da kalça çevresindeki deri kıvrımları iki yanda farklıysa [5] ya da kalçalar yana yeterince açılmıyorsa [6] muayene istenir. Ayrıntılar \"[[ddh|Bebeklerde gelişimsel kalça displazisi]]\" yazısındadır."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Bebeğim 12 aylık ve hâlâ yürümüyor; bu bir sorun mu?",
+     "a": "DSÖ çalışmasında çocukların yüzde 98'i tek başına yürümeye 8,2 ile 17,6 ay arasında başladı [1]. CDC listesinde 12 ay için beklenen, tutunarak ayağa kalkmak ve mobilyaya tutunarak yürümektir [3]. Yürümeye başlama yaşı sağlıklı çocuklar arasında geniş ölçüde değişir [1]; yine de yaşına göre listedeki basamaklardan biri eksikse ya da bir kaygınız varsa beklemeden çocuk hekiminizle konuşun [3]."
+    },
+    {
+     "q": "Bebeğim hiç emeklemedi; endişelenmeli miyim?",
+     "a": "DSÖ çalışmasındaki sağlıklı çocukların yüzde 4,3'ü el ve dizler üstünde emekleme evresini hiç göstermedi [1]. CDC'nin gelişim listesinde de emekleme yer almaz [2]. Diğer basamaklarla ilgili bir kaygınız varsa çocuk hekiminizle konuşun [3]."
+    },
+    {
+     "q": "DSÖ ile CDC'nin yürüme yaşları neden farklı?",
+     "a": "DSÖ, sağlıklı çocukların yüzde 1'i ile yüzde 99'unun yürümeye başladığı yaş aralığını verir; CDC ise çocukların en az yüzde 75'inin o yaşta yapabildiği beceriyi yazar [1][2]. İki sayı farklı ölçütlere dayandığı için birbirinin yerine kullanılmaz."
+    },
+    {
+     "q": "Çocuğum daha önce yapabildiği bir şeyi artık yapmıyor; ne yapmalıyım?",
+     "a": "CDC, daha önce kazanılmış becerilerin kaybını beklemeden doktorla konuşmayı gerektiren durumlar arasında sayar [3]. Çocuk hekiminize başvurun ve gelişimsel tarama isteyin [3]."
+    },
+    {
+     "q": "Çocuğum yürümeye başladı ama ayakları içe dönük; ne zaman muayene gerekir?",
+     "a": "8 yaşından küçük çocukların büyük çoğunluğunda içe basma kendiliğinden düzelir [4]. İçe basma tek bacaktaysa ya da zamanla artıyorsa uzman değerlendirmesi gerekebilir [6]. Ağrı, şişlik ya da topallamayla birlikteyse ortopedi muayenesi gerekir [4]. Ayrıntılar \"[[in-toeing|Çocuklarda içe basma]]\" yazısındadır."
+    }
+   ],
+   "note": "Bu yazı genel bir özettir; çocuğunuzun gelişimiyle ilgili değerlendirme, onu muayene eden hekim tarafından yapılır."
+  },
+  "en": {
+   "slug": "when-will-my-baby-walk",
+   "title": "When will my baby walk? Walking age and developmental milestones",
+   "description": "When will my baby walk? Age windows for sitting, crawling and walking from WHO data, CDC's month-by-month list, and when to talk to your paediatrician.",
+   "summary": "Healthy babies start walking on their own across a wide age range: in a World Health Organization (WHO) study carried out in five countries, 98 per cent of children started walking on their own between 8.2 and 17.6 months [1]. Each milestone, such as sitting, standing, crawling and walking, is reached not at a single age but within an age window, and not every child follows the same order [1]. If your child is not showing one or more of the milestones on the CDC list for their age, can no longer do something they could do before, or you have any other concern, talk to your paediatrician without waiting [3].",
+   "sections": [
+    {
+     "h": "What is gross motor development?",
+     "p": [
+      "Gross motor development is how a baby learns to sit, stand, crawl and walk using the large muscle groups. One of the studies showing at what ages these milestones are reached is the motor development part of the WHO Multicentre Growth Reference Study [1].",
+      "In this study, 816 children aged 4–24 months from Ghana, India, Norway, Oman and the USA were followed; the children were assessed every month in the first year and every two months in the second year [1]. For each milestone, the study gives not a single age but a \"window of achievement\" [1]."
+     ]
+    },
+    {
+     "h": "WHO's six milestones and their age windows",
+     "p": [
+      "In the WHO study, healthy children reached the six gross motor milestones within these age ranges [1]:"
+     ],
+     "list": [
+      "Sitting without support: 3.8–9.2 months",
+      "Standing with assistance: 4.8–11.4 months",
+      "Crawling (on hands and knees): 5.2–13.5 months",
+      "Walking with assistance: 5.9–13.7 months",
+      "Standing alone: 6.9–16.9 months",
+      "Walking alone: 8.2–17.6 months"
+     ]
+    },
+    {
+     "h": "How should these windows be read?",
+     "p": [
+      "The start and end of each window are the ages by which 1 per cent and 99 per cent of the children in the study had reached that milestone [1]. No average or \"expected\" age is marked within the window [1]. The windows are wide: the windows for standing alone and walking alone are each about 9–10 months wide [1].",
+      "According to WHO, these windows show the natural variation among healthy children [1]. If a child seems to be taking longer than expected to reach a milestone, the windows are recommended as a way of signalling that an appropriate developmental screening is needed [1]. The end of the window is not presented as a waiting period [1]; CDC also recommends that you talk to your paediatrician without waiting if you have a concern [3]."
+     ]
+    },
+    {
+     "h": "Does every baby follow the same order?",
+     "p": [
+      "In the WHO study, about 90 per cent of children achieved five of the milestones in a common order [1]. Most children follow the same order, but not all [1].",
+      "Crawling may not be seen in every child: 4.3 per cent of the children in the study never showed a hands-and-knees crawling stage [1]. Crawling is also not included in the developmental milestone list of the US Centers for Disease Control and Prevention (CDC) [2]."
+     ]
+    },
+    {
+     "h": "CDC's month-by-month gross motor list",
+     "p": [
+      "CDC's \"Learn the Signs. Act Early.\" list, updated in 2022, sets out the skills that most children, that is 75 per cent or more, can do at each age [2][3]. Some of the gross motor milestones on the list are as follows [3]:"
+     ],
+     "list": [
+      "2 months: Holds head up when on tummy. Moves both arms and both legs.",
+      "4 months: Holds head steady without support when you are holding him. Pushes up onto elbows/forearms when on tummy.",
+      "6 months: Rolls from tummy to back. Pushes up with straight arms when on tummy. Leans on hands to support himself when sitting.",
+      "9 months: Gets to a sitting position by herself. Sits without support.",
+      "12 months: Pulls up to stand. Walks, holding on to furniture.",
+      "15 months: Takes a few steps on his own.",
+      "18 months: Walks without holding on to anyone or anything. Climbs on and off a couch or chair without help.",
+      "24 months: Kicks a ball. Runs. Walks (not climbs) up a few stairs with or without help."
+     ],
+     "after": [
+      "Source: CDC. Use of this material does not imply endorsement by CDC."
+     ]
+    },
+    {
+     "h": "Why do the WHO and CDC ages differ?",
+     "p": [
+      "The two lists measure different things. The WHO window shows the range between the ages at which 1 per cent and 99 per cent of healthy children reach a milestone [1]. CDC, on the other hand, lists the skills that at least 75 per cent of children can do at a given age [2].",
+      "So the two figures are not used interchangeably. For example, the WHO window for walking alone is 8.2–17.6 months [1]; the CDC list, by contrast, says \"takes a few steps on his own\" at 15 months and \"walks without holding on to anyone or anything\" at 18 months [2]. The expert group that prepared the list chose the 75 per cent criterion deliberately: if a milestone that half of children reach is used, the other half are not yet doing it at that age, and this can encourage a \"wait and see\" approach [2]."
+     ]
+    },
+    {
+     "h": "When should you talk to your paediatrician?",
+     "p": [
+      "CDC's advice is this: if your child is not meeting one or more of the milestones on the list for their age, or has lost skills they once had, do not wait; talk to your doctor and ask for a developmental screening [3].",
+      "Your paediatrician is the first place to go for an assessment. If the concern continues, you can ask for your child to be referred to a specialist who can assess them in more detail [3]."
+     ]
+    },
+    {
+     "h": "Orthopaedic concerns seen as children start walking",
+     "p": [
+      "Feet pointing inwards when walking (in-toeing) is often first noticed by the family when the baby starts to walk [4]. In the vast majority of children younger than 8 years, in-toeing corrects by itself [4]. The details are in the article \"[[in-toeing|In-toeing in children]]\" in this guide.",
+      "Developmental dysplasia of the hip is a condition present from birth in which the hip socket is shallow; if untreated, it can lead to a difference in leg length and an abnormal gait [5]. An examination is needed if one of the baby's legs looks shorter, if the skin folds on the thigh or around the hip differ between the two sides [5], or if the hips do not open out to the sides enough [6]. The details are in the article \"[[ddh|Developmental dysplasia of the hip in babies]]\"."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "My baby is 12 months old and still not walking; is this a problem?",
+     "a": "In the WHO study, 98 per cent of children started walking on their own between 8.2 and 17.6 months [1]. On the CDC list, what is expected at 12 months is pulling up to stand and walking while holding on to furniture [3]. The age at which children start walking varies widely among healthy children [1]; even so, if one of the milestones on the list for their age is missing, or you have a concern, talk to your paediatrician without waiting [3]."
+    },
+    {
+     "q": "My baby never crawled; should I be worried?",
+     "a": "In the WHO study, 4.3 per cent of healthy children never showed a hands-and-knees crawling stage [1]. Crawling is also not included in CDC's developmental milestone list [2]. If you have a concern about the other milestones, talk to your paediatrician [3]."
+    },
+    {
+     "q": "Why do the WHO and CDC walking ages differ?",
+     "a": "WHO gives the age range between the ages at which 1 per cent and 99 per cent of healthy children start walking; CDC lists the skill that at least 75 per cent of children can do at that age [1][2]. Because the two figures rest on different criteria, they are not used interchangeably."
+    },
+    {
+     "q": "My child no longer does something they could do before; what should I do?",
+     "a": "CDC counts the loss of skills a child once had among the situations that call for talking to a doctor without waiting [3]. See your paediatrician and ask for a developmental screening [3]."
+    },
+    {
+     "q": "My child has started walking but their feet turn inwards; when is an examination needed?",
+     "a": "In the vast majority of children younger than 8 years, in-toeing corrects by itself [4]. If the in-toeing is in one leg only, or is increasing over time, a specialist assessment may be needed [6]. If it comes with pain, swelling or limping, an orthopaedic examination is needed [4]. The details are in the article \"[[in-toeing|In-toeing in children]]\"."
+    }
+   ],
+   "note": "This article is a general summary; any assessment of your child's development is made by the doctor who examines them."
+  },
+  "ru": {
+   "slug": "kogda-malysh-nachnet-khodit",
+   "title": "Когда малыш начнёт ходить? Возраст первых шагов и этапы развития",
+   "description": "Когда малыш начнёт ходить? Возрастные окна для сидения, ползания и ходьбы по данным ВОЗ, помесячный список CDC и когда обратиться к педиатру.",
+   "summary": "Здоровые дети начинают ходить самостоятельно в широком возрастном диапазоне: в исследовании Всемирной организации здравоохранения (ВОЗ), проведённом в пяти странах, 98 процентов детей начали самостоятельно ходить в возрасте от 8,2 до 17,6 месяца [1]. Каждый из этапов — сидение, стояние, ползание и ходьба — осваивается не в одном определённом возрасте, а в пределах возрастного окна, и не все дети проходят их в одном и том же порядке [1]. Если ваш ребёнок не показывает один или несколько навыков из списка CDC для своего возраста, больше не может делать то, что умел раньше, или у вас есть другое беспокойство, не откладывая поговорите с педиатром [3].",
+   "sections": [
+    {
+     "h": "Что такое развитие крупной моторики?",
+     "p": [
+      "Развитие крупной моторики — это то, как ребёнок с помощью крупных групп мышц учится сидеть, стоять, ползать и ходить. Одно из исследований, показывающих, в каком возрасте осваиваются эти этапы, — раздел о моторном развитии Многоцентрового исследования ВОЗ по эталонным показателям роста [1].",
+      "В этом исследовании наблюдали 816 детей в возрасте 4–24 месяцев из Ганы, Индии, Норвегии, Омана и США; детей осматривали каждый месяц на первом году жизни и раз в два месяца на втором [1]. Для каждого этапа исследование даёт не один возраст, а «окно освоения» [1]."
+     ]
+    },
+    {
+     "h": "Шесть этапов ВОЗ и возрастные окна",
+     "p": [
+      "В исследовании ВОЗ здоровые дети достигали шести этапов крупной моторики в следующих возрастных диапазонах [1]:"
+     ],
+     "list": [
+      "Сидение без поддержки: 3,8–9,2 месяца",
+      "Стояние с поддержкой: 4,8–11,4 месяца",
+      "Ползание (на руках и коленях): 5,2–13,5 месяца",
+      "Ходьба с поддержкой: 5,9–13,7 месяца",
+      "Самостоятельное стояние: 6,9–16,9 месяца",
+      "Самостоятельная ходьба: 8,2–17,6 месяца"
+     ]
+    },
+    {
+     "h": "Как читать эти окна?",
+     "p": [
+      "Начало и конец каждого окна — это возраст, к которому этого этапа достигли 1 процент и 99 процентов детей в исследовании [1]. Внутри окна не отмечен средний или «положенный» возраст [1]. Окна широкие: ширина окон самостоятельного стояния и самостоятельной ходьбы составляет примерно 9–10 месяцев [1].",
+      "По данным ВОЗ, эти окна отражают естественные различия между здоровыми детьми [1]. Если кажется, что ребёнку требуется больше времени, чем ожидалось, чтобы достичь какого-либо этапа, окна рекомендуется использовать как сигнал того, что нужен соответствующий скрининг развития [1]. Конец окна не представлен как срок ожидания [1]; CDC также советует при беспокойстве не откладывая поговорить с педиатром [3]."
+     ]
+    },
+    {
+     "h": "Все ли дети проходят этапы в одном порядке?",
+     "p": [
+      "В исследовании ВОЗ около 90 процентов детей освоили пять этапов в одной и той же последовательности [1]. Большинство детей проходят их в одном и том же порядке, но не все [1].",
+      "Ползание бывает не у всех: 4,3 процента детей в исследовании вообще не проходили стадию ползания на руках и коленях [1]. В списке этапов развития Центров по контролю и профилактике заболеваний США (CDC) ползания тоже нет [2]."
+     ]
+    },
+    {
+     "h": "Помесячный список CDC по крупной моторике",
+     "p": [
+      "Список CDC «Learn the Signs. Act Early.», обновлённый в 2022 году, перечисляет навыки, которыми в каждом возрасте владеет большинство детей, то есть 75 процентов или больше [2][3]. Вот часть этапов крупной моторики из этого списка [3]:"
+     ],
+     "list": [
+      "2 месяца: Лёжа на животе, поднимает голову; двигает обеими руками и обеими ногами.",
+      "4 месяца: Когда вы его держите, устойчиво держит голову без поддержки; лёжа на животе, приподнимается на локтях или предплечьях.",
+      "6 месяцев: Переворачивается с живота на спину; лёжа на животе, приподнимается на выпрямленных руках; сидя, опирается на руки.",
+      "9 месяцев: Самостоятельно садится; сидит без поддержки.",
+      "12 месяцев: Встаёт, держась за опору; ходит, держась за мебель.",
+      "15 месяцев: Делает несколько шагов самостоятельно.",
+      "18 месяцев: Ходит, ни за кого и ни за что не держась; без помощи забирается на диван или стул и слезает с него.",
+      "24 месяца: Бьёт ногой по мячу; бегает; поднимается на несколько ступенек шагом, а не карабкаясь, с помощью или без неё."
+     ],
+     "after": [
+      "Источник: CDC. Перевод на русский язык: Cyprus Orthopaedics. Это использование не означает одобрения со стороны CDC."
+     ]
+    },
+    {
+     "h": "Почему возраст у ВОЗ и CDC различается?",
+     "p": [
+      "Два списка измеряют разные вещи. Окно ВОЗ показывает диапазон между возрастом, к которому этапа достигает 1 процент здоровых детей, и возрастом, к которому его достигают 99 процентов [1]. CDC же указывает навык, которым в данном возрасте владеют не менее 75 процентов детей [2].",
+      "Поэтому эти два числа не подменяют одно другим. Например, окно ВОЗ для самостоятельной ходьбы — 8,2–17,6 месяца [1]; а в списке CDC в 15 месяцев указано «делает несколько шагов самостоятельно», в 18 месяцев — «ходит, ни за кого и ни за что не держась» [2]. Группа экспертов, составившая список, выбрала критерий 75 процентов сознательно: если взять за основу этап, которого достигает половина детей, то другая половина в этом возрасте его ещё не освоила, и это может поддерживать позицию «подождём» [2]."
+     ]
+    },
+    {
+     "h": "Когда стоит поговорить с педиатром?",
+     "p": [
+      "Рекомендация CDC такова: если ваш ребёнок не соответствует одному или нескольким этапам из списка для своего возраста или утратил навыки, которые уже освоил, не ждите; поговорите с врачом и попросите провести скрининг развития [3].",
+      "Первым ребёнка оценивает педиатр. Если беспокойство сохраняется, вы можете попросить направить ребёнка к специалисту, который обследует его подробнее [3]."
+     ]
+    },
+    {
+     "h": "Ортопедические вопросы, когда ребёнок начинает ходить",
+     "p": [
+      "То, что при ходьбе носки стоп повёрнуты внутрь (ходьба носками внутрь), семья часто замечает, когда малыш начинает ходить [4]. У подавляющего большинства детей младше 8 лет ходьба носками внутрь проходит сама [4]. Подробнее — в статье «[[in-toeing|Ребёнок ходит носками внутрь]]» этого справочника.",
+      "Дисплазия тазобедренного сустава — врождённое состояние, при котором суставная впадина мелкая; без лечения она может привести к разнице в длине ног и нарушению походки [5]. Осмотр нужен, если одна нога малыша кажется короче, если кожные складки на бедре или вокруг тазобедренного сустава с двух сторон различаются [5] или если бёдра недостаточно разводятся в стороны [6]. Подробнее — в статье «[[ddh|Дисплазия тазобедренного сустава у младенцев]]»."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Малышу 12 месяцев, а он всё ещё не ходит; это проблема?",
+     "a": "В исследовании ВОЗ 98 процентов детей начали самостоятельно ходить в возрасте от 8,2 до 17,6 месяца [1]. В списке CDC для 12 месяцев ожидается, что ребёнок встаёт, держась за опору, и ходит, держась за мебель [3]. Возраст начала ходьбы у здоровых детей сильно различается [1]; и всё же, если какого-либо этапа из списка для его возраста нет или у вас есть беспокойство, не откладывая поговорите с педиатром [3]."
+    },
+    {
+     "q": "Мой ребёнок никогда не ползал; стоит ли волноваться?",
+     "a": "В исследовании ВОЗ 4,3 процента здоровых детей вообще не проходили стадию ползания на руках и коленях [1]. В списке этапов развития CDC ползания тоже нет [2]. Если вас беспокоят другие этапы, поговорите с педиатром [3]."
+    },
+    {
+     "q": "Почему возраст начала ходьбы у ВОЗ и CDC различается?",
+     "a": "ВОЗ даёт возрастной диапазон между возрастом, в котором начинает ходить 1 процент здоровых детей, и возрастом, в котором начинают ходить 99 процентов; CDC указывает навык, которым в этом возрасте владеют не менее 75 процентов детей [1][2]. Поскольку эти два числа основаны на разных критериях, их не подменяют одно другим."
+    },
+    {
+     "q": "Ребёнок больше не делает то, что умел раньше; что делать?",
+     "a": "CDC относит утрату уже освоенных навыков к ситуациям, при которых нужно не откладывая поговорить с врачом [3]. Обратитесь к педиатру и попросите провести скрининг развития [3]."
+    },
+    {
+     "q": "Ребёнок начал ходить, но стопы повёрнуты внутрь; когда нужен осмотр?",
+     "a": "У подавляющего большинства детей младше 8 лет ходьба носками внутрь проходит сама [4]. Если она только на одной ноге или со временем усиливается, может понадобиться оценка специалиста [6]. Если она сопровождается болью, отёком или хромотой, нужен осмотр ортопеда [4]. Подробнее — в статье «[[in-toeing|Ребёнок ходит носками внутрь]]»."
+    }
+   ],
+   "note": "Этот текст — общий обзор; оценку развития вашего ребёнка проводит врач, который его осматривает."
+  },
+  "fa": {
+   "slug": "sen-rah-raftan-koodak",
+   "title": "کودکم کی راه می‌افتد؟ سن راه رفتن و مراحل تکامل",
+   "description": "کودکم کی راه می‌افتد؟ پنجره‌های سنی نشستن، چهار دست و پا رفتن و راه رفتن طبق داده‌های WHO، فهرست ماه‌به‌ماه CDC و زمان صحبت با پزشک کودکان.",
+   "summary": "کودکان سالم در بازهٔ سنی گسترده‌ای راه رفتن مستقل را آغاز می‌کنند: در مطالعهٔ سازمان جهانی بهداشت (WHO) که در پنج کشور انجام شد، ۹۸ درصد کودکان راه رفتن مستقل را بین ۸٫۲ تا ۱۷٫۶ ماهگی آغاز کردند [1]. هر یک از مراحل، مانند نشستن، ایستادن، چهار دست و پا رفتن و راه رفتن، نه در یک سن مشخص بلکه در یک پنجرهٔ سنی به دست می‌آید و همهٔ کودکان این مراحل را به یک ترتیب طی نمی‌کنند [1]. اگر کودک شما یک یا چند مرحله از فهرست CDC را که مناسب سن اوست نشان نمی‌دهد، کاری را که پیش‌تر انجام می‌داد دیگر نمی‌تواند انجام دهد یا نگرانی دیگری دارید، بدون انتظار با پزشک کودکان خود صحبت کنید [3].",
+   "sections": [
+    {
+     "h": "تکامل حرکتی درشت چیست؟",
+     "p": [
+      "تکامل حرکتی درشت یعنی اینکه شیرخوار با به کار گرفتن گروه‌های عضلانی بزرگ، نشستن، ایستادن، چهار دست و پا رفتن و راه رفتن را یاد می‌گیرد. یکی از مطالعاتی که نشان می‌دهد این مراحل در چه سنی به دست می‌آیند، بخش تکامل حرکتی «مطالعهٔ چندمرکزی مرجع رشد» سازمان جهانی بهداشت است [1].",
+      "در این مطالعه ۸۱۶ کودک ۴ تا ۲۴ ماهه از غنا، هند، نروژ، عمان و ایالات متحده پیگیری شدند؛ کودکان در سال اول هر ماه و در سال دوم هر دو ماه یک بار ارزیابی شدند [1]. این مطالعه برای هر مرحله نه یک سن واحد، بلکه یک «پنجرهٔ دستیابی» ارائه می‌دهد [1]."
+     ]
+    },
+    {
+     "h": "شش مرحلهٔ سازمان جهانی بهداشت و پنجره‌های سنی",
+     "p": [
+      "در مطالعهٔ WHO کودکان سالم در این بازه‌های سنی به شش مرحلهٔ حرکتی درشت رسیدند [1]:"
+     ],
+     "list": [
+      "نشستن بدون تکیه‌گاه: ۳٫۸ تا ۹٫۲ ماه",
+      "ایستادن با کمک: ۴٫۸ تا ۱۱٫۴ ماه",
+      "چهار دست و پا رفتن (روی دست‌ها و زانوها): ۵٫۲ تا ۱۳٫۵ ماه",
+      "راه رفتن با کمک: ۵٫۹ تا ۱۳٫۷ ماه",
+      "ایستادن مستقل: ۶٫۹ تا ۱۶٫۹ ماه",
+      "راه رفتن مستقل: ۸٫۲ تا ۱۷٫۶ ماه"
+     ]
+    },
+    {
+     "h": "این پنجره‌ها را چگونه باید خواند؟",
+     "p": [
+      "آغاز و پایان هر پنجره، سنی است که تا آن ۱ درصد و ۹۹ درصد کودکان این مطالعه به آن مرحله رسیده بودند [1]. درون پنجره هیچ سن میانگین یا سنی به‌عنوان «سن درست» علامت‌گذاری نمی‌شود [1]. پنجره‌ها گسترده‌اند: پهنای پنجره‌های ایستادن مستقل و راه رفتن مستقل حدود ۹ تا ۱۰ ماه است [1].",
+      "به گفتهٔ سازمان جهانی بهداشت، این پنجره‌ها تفاوت طبیعی میان کودکان سالم را نشان می‌دهند [1]. اگر به نظر برسد که رسیدن کودکی به یک مرحله بیش از حد انتظار طول می‌کشد، استفاده از این پنجره‌ها برای نشان دادن نیاز به یک غربالگری تکاملی مناسب پیشنهاد می‌شود [1]. پایان پنجره به‌عنوان یک دورهٔ انتظار مطرح نمی‌شود [1]؛ CDC نیز توصیه می‌کند که اگر نگرانی دارید، بدون انتظار با پزشک کودکان خود صحبت کنید [3]."
+     ]
+    },
+    {
+     "h": "آیا همهٔ شیرخواران یک ترتیب را طی می‌کنند؟",
+     "p": [
+      "در مطالعهٔ WHO حدود ۹۰ درصد کودکان پنج مرحله را با یک ترتیب مشترک به دست آوردند [1]. بیشتر کودکان همین ترتیب را طی می‌کنند، اما نه همه [1].",
+      "چهار دست و پا رفتن ممکن است در همهٔ کودکان دیده نشود: ۴٫۳ درصد کودکان این مطالعه هرگز مرحلهٔ چهار دست و پا رفتن روی دست‌ها و زانوها را نشان ندادند [1]. در فهرست مراحل تکامل «مراکز کنترل و پیشگیری از بیماری ایالات متحده» (CDC) نیز چهار دست و پا رفتن نیامده است [2]."
+     ]
+    },
+    {
+     "h": "فهرست ماه‌به‌ماه حرکات درشت از CDC",
+     "p": [
+      "فهرست «Learn the Signs. Act Early.» از CDC که در سال ۲۰۲۲ به‌روز شد، مهارت‌هایی را برمی‌شمارد که بیشتر کودکان، یعنی ۷۵ درصد یا بیشتر، در هر سن می‌توانند انجام دهند [2][3]. بخشی از مراحل حرکتی درشت این فهرست چنین است [3]:"
+     ],
+     "list": [
+      "۲ ماهگی: وقتی روی شکم است سرش را بالا نگه می‌دارد؛ هر دو دست و هر دو پایش را حرکت می‌دهد.",
+      "۴ ماهگی: وقتی او را نگه داشته‌اید، سرش را بدون تکیه‌گاه ثابت نگه می‌دارد؛ وقتی روی شکم است، روی آرنج‌ها یا ساعدهایش بلند می‌شود.",
+      "۶ ماهگی: از شکم به پشت غلت می‌زند؛ وقتی روی شکم است، با دست‌های صاف بلند می‌شود؛ هنگام نشستن، با تکیه بر دست‌هایش خود را نگه می‌دارد.",
+      "۹ ماهگی: خودش به حالت نشسته درمی‌آید؛ بدون تکیه‌گاه می‌نشیند.",
+      "۱۲ ماهگی: با گرفتن چیزی می‌ایستد؛ با گرفتن مبلمان راه می‌رود.",
+      "۱۵ ماهگی: خودش چند قدم برمی‌دارد.",
+      "۱۸ ماهگی: بدون گرفتن کسی یا چیزی راه می‌رود؛ بدون کمک روی کاناپه یا صندلی بالا می‌رود و پایین می‌آید.",
+      "۲۴ ماهگی: با پا به توپ ضربه می‌زند؛ می‌دود؛ با کمک یا بدون کمک، چند پله را با راه رفتن و نه با خزیدن بالا می‌رود."
+     ],
+     "after": [
+      "منبع: CDC. ترجمه به فارسی: Cyprus Orthopaedics. این استفاده به معنای تأیید CDC نیست."
+     ]
+    },
+    {
+     "h": "چرا سن‌ها در WHO و CDC با هم فرق دارند؟",
+     "p": [
+      "این دو فهرست چیزهای متفاوتی را می‌سنجند. پنجرهٔ WHO بازهٔ میان سنی را نشان می‌دهد که ۱ درصد کودکان سالم به یک مرحله می‌رسند و سنی که ۹۹ درصد آن‌ها به آن می‌رسند [1]. CDC اما مهارتی را می‌نویسد که دست‌کم ۷۵ درصد کودکان در یک سن می‌توانند انجام دهند [2].",
+      "به همین دلیل این دو عدد به جای یکدیگر به کار نمی‌روند. برای نمونه، پنجرهٔ WHO برای راه رفتن مستقل ۸٫۲ تا ۱۷٫۶ ماه است [1]؛ اما در فهرست CDC برای ۱۵ ماهگی «خودش چند قدم برمی‌دارد» و برای ۱۸ ماهگی «بدون گرفتن کسی یا چیزی راه می‌رود» آمده است [2]. گروه کارشناسانی که این فهرست را تهیه کردند، معیار ۷۵ درصد را آگاهانه برگزیدند: اگر مرحله‌ای ملاک قرار گیرد که نیمی از کودکان انجام می‌دهند، نیم دیگر در آن سن هنوز آن را انجام نمی‌دهند و این می‌تواند نگرش «صبر کنیم» را تقویت کند [2]."
+     ]
+    },
+    {
+     "h": "چه زمانی با پزشک کودکان صحبت کنید؟",
+     "p": [
+      "توصیهٔ CDC این است: اگر کودک شما یک یا چند مرحله از فهرست را که مناسب سن اوست ندارد، یا مهارت‌هایی را که پیش‌تر به دست آورده بود از دست داده است، منتظر نمانید؛ با پزشک خود صحبت کنید و درخواست غربالگری تکاملی کنید [3].",
+      "نخستین جای ارزیابی، پزشک کودکان شماست. اگر نگرانی ادامه یابد، می‌توانید بخواهید کودکتان به متخصصی ارجاع داده شود که او را دقیق‌تر ارزیابی کند [3]."
+     ]
+    },
+    {
+     "h": "مسائل ارتوپدی هنگام شروع راه رفتن",
+     "p": [
+      "رو به داخل بودن نوک پاها هنگام راه رفتن (چرخش پا به داخل) اغلب زمانی که کودک راه رفتن را آغاز می‌کند، توسط خانواده دیده می‌شود [4]. در اکثریت بزرگ کودکان زیر ۸ سال، چرخش پا به داخل خودبه‌خود برطرف می‌شود [4]. جزئیات در نوشتهٔ «[[in-toeing|چرخش پا به داخل در کودکان]]» در همین راهنما آمده است.",
+      "دیسپلازی تکاملی لگن وضعیتی مادرزادی است که در آن حفرهٔ مفصل لگن کم‌عمق است؛ اگر درمان نشود ممکن است به اختلاف طول پاها و اختلال در راه رفتن بینجامد [5]. اگر یکی از پاهای شیرخوار کوتاه‌تر به نظر برسد، اگر چین‌های پوستی ران یا اطراف لگن در دو طرف متفاوت باشد [5] یا اگر ران‌ها به اندازهٔ کافی به طرفین باز نشوند [6]، معاینه لازم است. جزئیات در نوشتهٔ «[[ddh|دیسپلازی تکاملی لگن در شیرخواران]]» آمده است."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "کودکم ۱۲ ماهه است و هنوز راه نمی‌رود؛ آیا این مشکل است؟",
+     "a": "در مطالعهٔ WHO، ۹۸ درصد کودکان راه رفتن مستقل را بین ۸٫۲ تا ۱۷٫۶ ماهگی آغاز کردند [1]. در فهرست CDC آنچه برای ۱۲ ماهگی انتظار می‌رود، ایستادن با گرفتن چیزی و راه رفتن با گرفتن مبلمان است [3]. سن شروع راه رفتن در میان کودکان سالم بسیار متفاوت است [1]؛ با این حال اگر یکی از مراحل فهرست که مناسب سن اوست وجود ندارد یا نگرانی دارید، بدون انتظار با پزشک کودکان خود صحبت کنید [3]."
+    },
+    {
+     "q": "کودکم هرگز چهار دست و پا نرفت؛ آیا باید نگران باشم؟",
+     "a": "در مطالعهٔ WHO، ۴٫۳ درصد کودکان سالم هرگز مرحلهٔ چهار دست و پا رفتن روی دست‌ها و زانوها را نشان ندادند [1]. در فهرست مراحل تکامل CDC نیز چهار دست و پا رفتن نیامده است [2]. اگر دربارهٔ مراحل دیگر نگرانی دارید، با پزشک کودکان خود صحبت کنید [3]."
+    },
+    {
+     "q": "چرا سن راه رفتن در WHO و CDC متفاوت است؟",
+     "a": "WHO بازهٔ میان سنی را می‌دهد که ۱ درصد کودکان سالم راه رفتن را آغاز می‌کنند و سنی که ۹۹ درصد آن‌ها آغاز می‌کنند؛ CDC اما مهارتی را می‌نویسد که دست‌کم ۷۵ درصد کودکان در آن سن می‌توانند انجام دهند [1][2]. چون این دو عدد بر معیارهای متفاوتی تکیه دارند، به جای یکدیگر به کار نمی‌روند."
+    },
+    {
+     "q": "کودکم کاری را که پیش‌تر می‌توانست انجام دهد دیگر انجام نمی‌دهد؛ چه کنم؟",
+     "a": "CDC از دست رفتن مهارت‌هایی را که پیش‌تر به دست آمده بود، از جمله موقعیت‌هایی می‌شمارد که باید بدون انتظار با پزشک صحبت کرد [3]. به پزشک کودکان خود مراجعه کنید و درخواست غربالگری تکاملی کنید [3]."
+    },
+    {
+     "q": "کودکم راه رفتن را شروع کرده اما پاهایش رو به داخل است؛ چه زمانی معاینه لازم است؟",
+     "a": "در اکثریت بزرگ کودکان زیر ۸ سال، چرخش پا به داخل خودبه‌خود برطرف می‌شود [4]. اگر چرخش پا به داخل فقط در یک پا باشد یا با گذشت زمان بیشتر شود، ممکن است ارزیابی متخصص لازم باشد [6]. اگر با درد، تورم یا لنگیدن همراه باشد، معاینهٔ ارتوپدی لازم است [4]. جزئیات در نوشتهٔ «[[in-toeing|چرخش پا به داخل در کودکان]]» آمده است."
+    }
+   ],
+   "note": "این نوشته یک خلاصهٔ کلی است؛ ارزیابی تکامل کودک شما را پزشکی انجام می‌دهد که او را معاینه می‌کند."
+  }
+ },
+ "widget": {
+  "id": "motor-windows",
+  "at": 1
+ }
+}

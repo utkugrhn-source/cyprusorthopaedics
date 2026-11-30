@@ -4,16 +4,30 @@ import Footer from "@/components/Footer";
 import { ui, type Lang, SITE, PHONE, PHONE_HREF, DOCTORS_SEGMENT, alts, fmtDate as fmt } from "@/lib/site";
 import { doctors, docFull } from "@/lib/doctors";
 import { areas, areaUrl } from "@/lib/areas";
-import { type Article, type ArticleVideo, blogUi, blogUrl, articlesOfArea, targetHeightUi } from "@/lib/blog";
+import { type Article, type ArticleVideo, allArticles, blogUi, blogUrl, articlesOfArea, targetHeightUi } from "@/lib/blog";
 import VideoEmbed from "@/components/VideoEmbed";
 import TargetHeight from "@/components/TargetHeight";
 import GrowthCharts from "@/components/GrowthCharts";
 import { growthUi } from "@/lib/growthCharts";
+import MotorWindows from "@/components/MotorWindows";
+import { motorUi } from "@/lib/motorWindows";
 
 
-function Cited({ text }: { text: string }) {
-  const parts = text.split(/(\[\d+\])/g);
-  return <>{parts.map((s, i) => { const m = s.match(/^\[(\d+)\]$/); return m ? <sup key={i}><a href={`#src-${m[1]}`} className="link" style={{ fontWeight: 500 }}>[{m[1]}]</a></sup> : <span key={i}>{s}</span>; })}</>;
+/**
+ * Text with source marks ([3]) and, optionally, links to other articles written [[article-id|words]]: the words show as they are and link to
+ * that article in the page's language. A text without such a link renders exactly as before links existed.
+ */
+const ARTICLE_LINK = /^\[\[([a-z0-9-]+)\|([^\]]+)\]\]$/;
+const stripArticleLinks = (s: string) => s.replace(/\[\[[a-z0-9-]+\|([^\]]+)\]\]/g, "$1");
+function Cited({ text, lang }: { text: string; lang?: Lang }) {
+  const parts = text.split(/(\[\d+\]|\[\[[a-z0-9-]+\|[^\]]+\]\])/g);
+  return <>{parts.map((s, i) => {
+    const m = s.match(/^\[(\d+)\]$/);
+    if (m) return <sup key={i}><a href={`#src-${m[1]}`} className="link" style={{ fontWeight: 500 }}>[{m[1]}]</a></sup>;
+    const l = lang && s.match(ARTICLE_LINK), to = l && allArticles().find((z) => z.id === l[1]);
+    if (l && to) return <Link key={i} className="link" href={blogUrl(lang!, to)}>{l[2]}</Link>;
+    return <span key={i}>{l ? l[2] : s}</span>;
+  })}</>;
 }
 
 // Labels for the video block. Only languages that carry a video need them; others fall back to English.
@@ -58,6 +72,7 @@ export default function ArticlePage({ lang, a }: { lang: Lang; a: Article }) {
   const widgetsAt = (si: number) => ws.filter((w) => w.at === si).map((w) =>
     w.id === "target-height" ? <TargetHeight key={w.id} lang={lang} t={targetHeightUi[lang]} />
     : w.id === "growth-charts" ? <GrowthCharts key={w.id} lang={lang} t={growthUi[lang]} />
+    : w.id === "motor-windows" ? <MotorWindows key={w.id} lang={lang} t={motorUi[lang]} />
     : null);
   const videoAt = (si: number) => v && v.at === si && <VideoBlock lang={lang} v={v} />;
   const ld = [
@@ -76,7 +91,7 @@ export default function ArticlePage({ lang, a }: { lang: Lang; a: Article }) {
       embedUrl: `https://www.youtube-nocookie.com/embed/${v.youtube}`, url: `https://www.youtube.com/shorts/${v.youtube}`,
       ...(v.transcript.length ? { transcript: v.transcript.join(" ") } : {}),
     }] : []),
-    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: x.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\s*\[\d+\]/g, "") } })) },
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: x.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: stripArticleLinks(f.a.replace(/\s*\[\d+\]/g, "")) } })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Cyprus Orthopaedics", item: `${SITE}/${lang}` },
       { "@type": "ListItem", position: 2, name: b.title, item: `${SITE}/${lang}/blog` },
@@ -100,14 +115,14 @@ export default function ArticlePage({ lang, a }: { lang: Lang; a: Article }) {
         </div>
         <article className="wrap pb-24 md:pb-32">
           <div className="mx-auto max-w-3xl">
-            <p className="lead mt-12"><Cited text={x.summary} /></p>
+            <p className="lead mt-12"><Cited lang={lang} text={x.summary} /></p>
             {v && v.at === undefined && <VideoBlock lang={lang} v={v} />}
             {x.sections.map((s, si) => (
               <section key={s.h} className="mt-12">
                 <h2 className="h3">{s.h}</h2>
-                {s.p.filter(Boolean).map((p) => <p key={p.slice(0, 30)} className="body mt-4" style={{ fontWeight: 400 }}><Cited text={p} /></p>)}
-                {s.list && <ul className="mt-4 list-disc space-y-2 ps-6" style={{ fontWeight: 400 }}>{s.list.map((l) => <li key={l}><Cited text={l} /></li>)}</ul>}
-                {s.after?.map((p) => <p key={p.slice(0, 30)} className="body mt-4" style={{ fontWeight: 400 }}><Cited text={p} /></p>)}
+                {s.p.filter(Boolean).map((p) => <p key={p.slice(0, 30)} className="body mt-4" style={{ fontWeight: 400 }}><Cited lang={lang} text={p} /></p>)}
+                {s.list && <ul className="mt-4 list-disc space-y-2 ps-6" style={{ fontWeight: 400 }}>{s.list.map((l) => <li key={l}><Cited lang={lang} text={l} /></li>)}</ul>}
+                {s.after?.map((p) => <p key={p.slice(0, 30)} className="body mt-4" style={{ fontWeight: 400 }}><Cited lang={lang} text={p} /></p>)}
                 {/* One slot for both, so an article without a tool renders exactly as it did before tools existed. */}
                 {ws.some((w) => w.at === si) ? <>{videoAt(si)}{widgetsAt(si)}</> : videoAt(si)}
               </section>
@@ -117,7 +132,7 @@ export default function ArticlePage({ lang, a }: { lang: Lang; a: Article }) {
               <dl className="mt-6">{x.faq.map((f) => (
                 <div key={f.q} className="border-b border-line py-5">
                   <dt style={{ fontWeight: 500 }}>{f.q}</dt>
-                  <dd className="mt-2 text-slate" style={{ fontWeight: 400 }}><Cited text={f.a} /></dd>
+                  <dd className="mt-2 text-slate" style={{ fontWeight: 400 }}><Cited lang={lang} text={f.a} /></dd>
                 </div>))}
               </dl>
             </section>
