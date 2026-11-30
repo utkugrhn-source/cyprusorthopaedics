@@ -10,6 +10,12 @@
    "publisher": "University Hospitals (UH Rainbow)",
    "url": "https://www.uhhospitals.org/health-information/health-and-wellness-library/pediatric-diseases-and-conditions/article/diseases-and-conditions---pediatrics/developmental-dysplasia-of-the-hip",
    "year": "n.d."
+  },
+  {
+   "title": "Angular and Rotational Lower Limb Alignment Variations in Children: Practical Guidance for Paediatricians",
+   "publisher": "Medicina (Vlaic J, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42654396/",
+   "year": "2026"
   }
  ],
  "i18n": {
@@ -53,7 +59,7 @@
     {
      "h": "Ne zaman başvurmalısınız?",
      "p": [
-      "Bebeğinizin bacaklarının biri kısa görünüyorsa, kalça çevresindeki kıvrımlar iki yanda farklıysa ya da bacak açılımı kısıtlıysa; ayrıca ilk doğan, makat gelişi ya da ailede DDH öyküsü gibi risk etkenleri varsa muayene isteyin [1]."
+      "Bebeğinizin bacaklarının biri kısa görünüyorsa, kalça çevresindeki kıvrımlar iki yanda farklıysa [1] ya da bacak açılımı kısıtlıysa [2]; ayrıca ilk doğan, makat gelişi ya da ailede DDH öyküsü gibi risk etkenleri varsa muayene isteyin [1]."
      ]
     }
    ],
@@ -117,7 +123,7 @@
     {
      "h": "When should you ask for an examination?",
      "p": [
-      "If one of your baby's legs looks shorter, the skin folds around the hips differ between the two sides, or the legs do not spread as widely on one side; and if there are risk factors such as a first birth, breech position or a family history of DDH [1]."
+      "If one of your baby's legs looks shorter, the skin folds around the hips differ between the two sides [1], or the legs do not spread as widely on one side [2]; and if there are risk factors such as a first birth, breech position or a family history of DDH [1]."
      ]
     }
    ],
@@ -181,7 +187,7 @@
     {
      "h": "Когда нужно обратиться?",
      "p": [
-      "Если одна нога малыша выглядит короче, складки в области тазобедренных суставов с двух сторон различаются или разведение ног ограничено, а также если есть факторы риска — первый ребёнок, тазовое предлежание или случаи дисплазии в семье, — попросите об осмотре [1]."
+      "Если одна нога малыша выглядит короче, складки в области тазобедренных суставов с двух сторон различаются [1] или разведение ног ограничено [2], а также если есть факторы риска — первый ребёнок, тазовое предлежание или случаи дисплазии в семье, — попросите об осмотре [1]."
      ]
     }
    ],
@@ -245,7 +251,7 @@
     {
      "h": "چه زمانی باید مراجعه کنید؟",
      "p": [
-      "اگر یکی از پاهای کودک شیرخوارتان کوتاه‌تر به نظر می‌رسد، چین‌های اطراف لگن در دو طرف متفاوت است یا باز شدن پاها محدود است؛ همچنین اگر عوامل خطری مانند فرزند اول بودن، نمای بریچ یا سابقهٔ DDH در خانواده وجود دارد، درخواست معاینه کنید [1]."
+      "اگر یکی از پاهای کودک شیرخوارتان کوتاه‌تر به نظر می‌رسد، چین‌های اطراف لگن در دو طرف متفاوت است [1] یا باز شدن پاها محدود است [2]؛ همچنین اگر عوامل خطری مانند فرزند اول بودن، نمای بریچ یا سابقهٔ DDH در خانواده وجود دارد، درخواست معاینه کنید [1]."
      ]
     }
    ],
