@@ -1,0 +1,503 @@
+{
+ "id": "dupuytren-contracture",
+ "area": "el-bilek",
+ "updated": "2026-12-18",
+ "reviewer": "gurhan",
+ "reviewed": true,
+ "sources": [
+  {
+   "title": "Dupuytren's contracture",
+   "publisher": "NHS (nhs.uk)",
+   "url": "https://www.nhs.uk/conditions/dupuytrens-contracture/",
+   "year": "n.d."
+  },
+  {
+   "title": "Dupuytren's Disease",
+   "publisher": "British Society for Surgery of the Hand (BSSH)",
+   "url": "https://www.bssh.ac.uk/patients/conditions/25/dupuytrens_disease",
+   "year": "n.d."
+  },
+  {
+   "title": "Dupuytren's disease: where do we stand?",
+   "publisher": "EFORT Open Reviews (Grazina R, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30931150/",
+   "year": "2019"
+  },
+  {
+   "title": "Treatments for early-stage Dupuytren's disease: an evidence-based approach",
+   "publisher": "The Journal of Hand Surgery, European Volume (Nanchahal J, Chan JK)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36638105/",
+   "year": "2023"
+  },
+  {
+   "title": "Collagenase Injection versus Limited Fasciectomy for Dupuytren's Contracture",
+   "publisher": "The New England Journal of Medicine (Dias J, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39383454/",
+   "year": "2024"
+  },
+  {
+   "title": "Five-year results of a randomized clinical trial on treatment in Dupuytren's disease: percutaneous needle fasciotomy versus limited fasciectomy",
+   "publisher": "Plastic and Reconstructive Surgery (van Rijssen AL, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21987045/",
+   "year": "2012"
+  },
+  {
+   "title": "Trigger finger",
+   "publisher": "NHS (nhs.uk)",
+   "url": "https://www.nhs.uk/conditions/trigger-finger/",
+   "year": "2025"
+  },
+  {
+   "title": "Collagenase Clostridium histolyticum: European public assessment report (EPAR), withdrawal of the marketing authorisation",
+   "publisher": "European Medicines Agency (EMA)",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xiapex",
+   "year": "2020"
+  }
+ ],
+ "i18n": {
+  "tr": {
+   "slug": "dupuytren-kontrakturu",
+   "title": "Parmak avuca doğru kapanıyor: Dupuytren kontraktürü",
+   "description": "Avuç içinde sert yumru ve avuca doğru bükülen parmak: Dupuytren kontraktürü nedir, masa testi ne söyler, iğne ve ameliyat sonrası tekrar eder mi?",
+   "summary": "Dupuytren kontraktürü, avuç içindeki deri altı dokunun kalınlaşıp sertleşmesiyle bir ya da birkaç parmağın avuca doğru bükülmesidir; en çok yüzük ve serçe parmağını etkiler, genellikle ağrısızdır ve aylar, yıllar içinde yavaş ilerler [1][2]. Parmaklar hâlâ tamamen düzelebiliyorsa tedavi genellikle gerekmez; el masaya düz konamıyor ve günlük işler zorlaşıyorsa iğneyle kordonu kesme ya da ameliyat konuşulur [1][2][3]. Hastalığın kesin bir çaresi yoktur ve her yöntemden sonra bükülme yıllar içinde geri dönebilir; geri dönme ameliyatta, iğneyle kordon kesmeye göre daha seyrek görülmüştür [1][2][6].",
+   "sections": [
+    {
+     "h": "Dupuytren kontraktürü nedir?",
+     "p": [
+      "Avuç içinde, derinin hemen altında parmaklara doğru uzanan ince ve sağlam bir bağ dokusu tabakası vardır. Dupuytren hastalığında bu dokuda önce sert yumrular (nodül) oluşur; bazı kişilerde bu yumrular parmağa doğru uzanan kordonlara dönüşür ve parmağı avuca doğru çeker [2][3].",
+      "Hastalık çoğu zaman avuçta, yüzük parmağının hizasında başlar. Deride küçük çukurlar ya da çekintiler görülebilir [1][2]. En sık yüzük ve serçe parmağı etkilenir, ama herhangi bir parmak tutulabilir; iki elin birlikte etkilenmesi sık görülür [1][3]."
+     ]
+    },
+    {
+     "h": "Belirtiler ve seyir",
+     "p": [
+      "Yakınmalar genellikle şu sırayla gelişir [1][2][3]:",
+      "Yumru başlangıçta basınca hassas olabilir; bu hassasiyet zamanla neredeyse her zaman azalır [2]. Hastalık haftalar içinde değil, aylar ve yıllar içinde ilerler [1][2]. Her yumru bükülmeye dönüşmez: hastalığı olan her üç kişiden yaklaşık birinde parmağı çeken kordon gelişir [2]. Erken evredeki herkeste parmak bükülmez; çoğu kişide hastalık yıllar içinde yavaş ilerler ya da aynı kalır [2][4]. Kimde ilerleyeceğini önceden güvenilir biçimde söylemek bugün mümkün değildir [4]."
+     ],
+     "list": [
+      "Avuç içinde sert, genellikle ağrısız bir yumru ya da çekinti",
+      "Yumrudan parmağa uzanan, deri altında ele gelen ip gibi bir kordon",
+      "Parmağın tam açılamaması; ileri evrede parmağın bükülü konumda kalması",
+      "Eldiven giymek, cebe el sokmak, el sıkışmak ya da yüz yıkamak gibi işlerde zorlanma"
+     ]
+    },
+    {
+     "h": "Kimlerde görülür?",
+     "p": [
+      "Hastalık çoğunlukla orta yaşta ya da daha ileri yaşta başlar, erkeklerde kadınlardan daha sık görülür ve sıklıkla ailede birden fazla kişide bulunur [2][3]. Kuzey Avrupa kökenli kişilerde daha sıktır [2][3]. Batı ülkelerindeki çalışmaları birleştiren bir analizde sıklık 55 yaşta yüzde 12, 65 yaşta yüzde 21, 75 yaşta yüzde 29 bulunmuştur [4].",
+      "Diyabet, sigara, fazla alkol kullanımı ve epilepsi hastalıkla ilişkili bulunmuştur; ancak hastaların birçoğunda bunların hiçbiri yoktur [1][2][3]. El emeğiyle ilişkisi tartışmalıdır: bazı çalışmalar özellikle titreşimli aletlerle çalışmayla ilişki bildirirken, İngiliz El Cerrahisi Derneği hastalığın el emeğiyle bağlantılı görünmediğini belirtir [2][3]. Kesin neden bilinmemektedir [1]."
+     ]
+    },
+    {
+     "h": "Tetik parmaktan farkı ne?",
+     "p": [
+      "Tetik parmakta parmağı büken tendon kalınlaşıp sıkışır; parmak açılırken tıkırdar ya da takılır, parmakta ya da avuçta ağrı ve sertlik olabilir [7]. Dupuytren hastalığında ise sorun tendonda değil deri altındaki bağ dokusundadır: kordon parmağı yavaş yavaş avuca doğru çeker ve tam açılmasını engeller, çoğu zaman ağrı yoktur [1][2]. İki durum benzer belirtiler verebilir; ayrım muayeneyle yapılır [1]. Tetik parmak için bu rehberdeki \"[[trigger-finger-clinic|Tetik parmak: iğne mi, ameliyat mı?]]\" yazısına bakabilirsiniz."
+     ]
+    },
+    {
+     "h": "Masa testi: ne zaman tedavi konuşulur?",
+     "p": [
+      "Basit bir yoklama, elinizi avuç içi aşağı gelecek şekilde masaya düz koymaktır. Avucunuz ve parmaklarınız masaya tam yaslanamıyorsa test olumlu sayılır [3]. Elinizi düz koyamıyorsanız ya da günlük işlerde zorlanıyorsanız hekime başvurmanız önerilir [1].",
+      "Parmaklar hâlâ tamamen düzelebiliyorsa ameliyat genellikle gerekmez [2]. Girişim için yaygın kullanılan eşik, parmağın avuçla birleştiği eklemde 30 dereceyi ya da parmağın orta ekleminde 15 dereceyi aşan kalıcı bükülmedir; buna elin işlevinde kısıtlılığın eşlik etmesi beklenir [3][4]. Karar yalnız açıya göre verilmez; elin günlük işlerde ne kadar kısıtlandığı ve kişinin tercihi de değerlendirilir [3]."
+     ]
+    },
+    {
+     "h": "Erken evrede ne yapılır?",
+     "p": [
+      "Erken evrede, yani parmak henüz bükülmemişken, hastalık genellikle tedavi gerektirmez ve izlenir [1][3]. Hafif hastalıkta izlem kabul edilen bir seçenektir; kararda kişinin kendisi de söz sahibidir [3].",
+      "Yumrulara steroid iğnesi, ışın tedavisi (radyoterapi), atel, germe ve fizik tedavi gibi yöntemler denenmiştir. Bu yöntemleri inceleyen bir sistematik derlemedeki çalışmaların hepsi kontrol grubu olmayan, yanlılık riski yüksek çalışmalardır; bükülmeyi önlediklerini gösteren güçlü kanıt yoktur [3][4]. İngiliz El Cerrahisi Derneği, yayımlanmış kanıtın ışın tedavisini desteklemediğini belirtir [2]."
+     ]
+    },
+    {
+     "h": "Tedavi seçenekleri",
+     "p": [
+      "Tedavinin amacı parmağın açılmasını ve elin işlevini düzeltmektir; hastalığın kendisini ortadan kaldıran bir tedavi yoktur [2][3]. Başlıca seçenekler şunlardır [1][2][3]:",
+      "Ameliyatın da sinir ve damar yaralanması, eklem sertliği ve yara sorunları gibi riskleri vardır [3][4]. Tedaviden sonra parmak her zaman tamamen düzelmeyebilir ve eskisi kadar güçlü ya da esnek olmayabilir [1][2]."
+     ],
+     "list": [
+      "İğneyle kordonu kesme (perkütan iğne fasyotomisi): Kordon, deriden sokulan bir iğneyle birkaç noktadan zayıflatılıp kesilir. Kesi yapılmaz, iyileşme hızlıdır; buna karşılık bükülmenin geri dönmesi ameliyata göre daha sık ve daha erkendir. Tendon, sinir ya da damar yaralanması riski vardır.",
+      "Sınırlı fasyektomi: Hastalıklı kordon bir kesiden çıkarılır. En sık yapılan ameliyattır; geri dönme riski iğneyle kesmeye göre daha düşüktür.",
+      "Dermofasyektomi: Kordonla birlikte üzerindeki deri de çıkarılır ve yerine deri yaması konur. Tekrarlayan hastalıkta ya da gençlerde yaygın hastalıkta kullanılır; geri dönme riski daha düşüktür, iyileşme daha uzun sürebilir.",
+      "Enzim iğnesi (kollajenaz): Avrupa Birliği'ndeki ruhsatı 2020'de üretici şirketin isteğiyle geri çekilmiştir ve her ülkede bulunmaz [4][8]."
+     ]
+    },
+    {
+     "h": "Sonuçlar ve tekrarlama",
+     "p": [
+      "İğneyle kesme ile sınırlı fasyektomiyi karşılaştıran randomize bir çalışmada, beş yılın sonunda toplam bükülmenin yeniden 30 dereceden fazla artması iğne grubunda yüzde 84,9, ameliyat grubunda yüzde 20,9 oranında görülmüştür; geri dönme iğne grubunda daha erken olmuştur [6]. Hastaların memnuniyeti iki grupta da yüksekti, ameliyat grubunda daha yüksekti [6].",
+      "Enzim iğnesini sınırlı fasyektomiyle karşılaştıran 672 kişilik randomize bir çalışmada, 3. ayda enzim grubu daha iyi durumdayken bir yıl sonunda elin durumuna ilişkin hasta puanları ameliyat grubunda daha iyiydi ve fark iki yılda da sürdü; orta ya da ağır komplikasyonlar enzim grubunda yaklaşık yüzde 2, ameliyat grubunda yaklaşık yüzde 5 oranında görüldü [5]. İki yılda yeniden girişim enzim grubunda yüzde 14,6, ameliyat grubunda yüzde 3,4 oranında gerekti [5].",
+      "Bu sonuçlar herkes için tek bir doğru yöntem göstermez; seçim bükülen eklem, hastalığın yaygınlığı, yaş ve iyileşme beklentisine göre konuşulur [3][6]. Ameliyattan sonra el terapisi, hareketin ve işlevin geri kazanılması için önemlidir [2]. Hastalık, tedavi edilen parmakta ya da elin daha önce etkilenmemiş bir bölgesinde yeniden ortaya çıkabilir; yine de ameliyat gereken hastaların çoğu hayatları boyunca tek bir ameliyatla yetinir [2]."
+     ]
+    },
+    {
+     "h": "Beklemeden başvurmanız gerekenler",
+     "p": [
+      "Dupuytren hastalığı acil bir durum değildir; ama şunlardan biri varsa değerlendirmeyi ertelemeyin [1][2][3][5]:"
+     ],
+     "list": [
+      "Elinizi masaya düz koyamıyorsanız ya da parmağınızı tam açamıyorsanız",
+      "Bükülme günlük işlerinizi zorlaştırmaya başladıysa",
+      "Parmağın orta eklemindeki bükülme artıyorsa",
+      "İğne ya da ameliyattan sonra parmakta uyuşma, solukluk, yara yerinde artan kızarıklık, şişlik ya da akıntı varsa"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Avuç içimde sert bir yumru var, Dupuytren olabilir mi?",
+     "a": "Avuçta, çoğunlukla yüzük parmağı hizasında başlayan sert ve genellikle ağrısız yumru Dupuytren hastalığının ilk belirtisi olabilir [1][2]. Tanı muayeneyle konur; her yumru zamanla parmağı büken bir kordona dönüşmez [2][4]."
+    },
+    {
+     "q": "Dupuytren kendiliğinden geçer mi?",
+     "a": "Hastalığın kesin bir çaresi yoktur ve kendiliğinden kaybolması beklenmez; ancak çoğu kişide yavaş ilerler ve birçok kişide parmakta bükülme hiç gelişmez [1][2][4]. Parmaklar tamamen açılabiliyorsa genellikle izlem yeterlidir [2]."
+    },
+    {
+     "q": "Egzersiz ya da atel parmağın bükülmesini önler mi?",
+     "a": "Germe, atel ve fizik tedavinin bükülmeyi önlediğini gösteren güçlü kanıt yoktur; bu konudaki çalışmalar küçük ve kontrolsüzdür [3][4]. Ameliyattan sonra ise el terapisi iyileşmenin önemli bir parçasıdır [2]."
+    },
+    {
+     "q": "İğneyle tedavi mi, ameliyat mı?",
+     "a": "İğneyle kordonu kesmek daha hızlı iyileşme sağlar, ama bükülme ameliyata göre daha sık ve daha erken geri döner [1][6]. Karar; bükülen eklem, hastalığın yaygınlığı ve kişinin beklentisine göre hekimle birlikte verilir [3]."
+    },
+    {
+     "q": "Dupuytren ameliyattan sonra tekrar eder mi?",
+     "a": "Edebilir; hastalık aynı parmakta ya da elin başka bir bölgesinde yeniden ortaya çıkabilir [2]. Geri dönme, sınırlı fasyektomide iğneyle kordon kesmeye göre daha seyrek görülmüştür ve ameliyat gereken hastaların çoğu tek ameliyatla yetinir [1][2][6]."
+    }
+   ],
+   "note": "Bu yazı genel bir özettir; tanı ve tedavi kararı, sizi muayene eden hekimin değerlendirmesiyle verilir."
+  },
+  "en": {
+   "slug": "dupuytrens-contracture",
+   "title": "Finger bending towards the palm: Dupuytren's contracture",
+   "description": "A hard lump in the palm, a finger bending towards it: what is Dupuytren's contracture, what does the table test show, can it return after needling or surgery?",
+   "summary": "Dupuytren's contracture is the bending of one or more fingers towards the palm as the tissue under the skin of the palm thickens and hardens; it most often affects the ring and little fingers, is usually painless and progresses slowly over months and years [1][2]. If the fingers can still straighten fully, treatment is usually not needed; if the hand cannot be laid flat on a table and daily tasks are becoming difficult, cutting the cord with a needle or surgery is discussed [1][2][3]. There is no definitive cure for the condition, and after any method the bending can return over the years; it has returned less often after surgery than after cutting the cord with a needle [1][2][6].",
+   "sections": [
+    {
+     "h": "What is Dupuytren's contracture?",
+     "p": [
+      "In the palm, just under the skin, there is a thin, strong layer of connective tissue that extends towards the fingers. In Dupuytren's disease, firm lumps (nodules) first form in this tissue; in some people these lumps develop into cords that extend towards the finger and pull it towards the palm [2][3].",
+      "The condition most often starts in the palm, in line with the ring finger. Small pits or puckering may be seen in the skin [1][2]. The ring and little fingers are affected most often, but any finger can be involved; it is common for both hands to be affected [1][3]."
+     ]
+    },
+    {
+     "h": "Symptoms and course",
+     "p": [
+      "The complaints usually develop in this order [1][2][3]:",
+      "The lump may be tender to pressure at first; this tenderness almost always lessens with time [2]. The condition progresses over months and years, not weeks [1][2]. Not every lump turns into bending: about one in every three people with the condition develops a cord that pulls the finger [2]. Not everyone at an early stage goes on to have a bent finger; in most people the condition progresses slowly over the years or stays the same [2][4]. It is not possible today to say reliably in advance in whom it will progress [4]."
+     ],
+     "list": [
+      "A firm, usually painless lump or puckering in the palm",
+      "A string-like cord that can be felt under the skin, running from the lump to the finger",
+      "The finger cannot be straightened fully; at an advanced stage the finger stays in a bent position",
+      "Difficulty with tasks such as putting on gloves, putting a hand in a pocket, shaking hands or washing the face"
+     ]
+    },
+    {
+     "h": "Who gets it?",
+     "p": [
+      "The condition mostly starts in middle age or later, is more common in men than in women and is often found in more than one member of a family [2][3]. It is more common in people of Northern European descent [2][3]. In an analysis that pooled studies from Western countries, the frequency was found to be 12% at age 55, 21% at age 65 and 29% at age 75 [4].",
+      "Diabetes, smoking, heavy alcohol use and epilepsy have been found to be associated with the condition; however, many patients have none of these [1][2][3]. Its link with manual work is debated: some studies report an association, particularly with work using vibrating tools, while the British Society for Surgery of the Hand states that the condition does not appear to be linked to manual work [2][3]. The exact cause is not known [1]."
+     ]
+    },
+    {
+     "h": "How is it different from trigger finger?",
+     "p": [
+      "In trigger finger, the tendon that bends the finger thickens and gets caught; the finger clicks or catches as it straightens, and there may be pain and stiffness in the finger or the palm [7]. In Dupuytren's disease the problem is not in the tendon but in the connective tissue under the skin: the cord gradually pulls the finger towards the palm and prevents it from straightening fully, and most of the time there is no pain [1][2]. The two conditions can give similar symptoms; they are told apart by examination [1]. For trigger finger, see the article \"[[trigger-finger-clinic|Trigger finger: injection or surgery?]]\" in this guide."
+     ]
+    },
+    {
+     "h": "The table test: when is treatment discussed?",
+     "p": [
+      "A simple check is to lay your hand flat on a table, palm down. If your palm and fingers cannot rest fully on the table, the test is considered positive [3]. If you cannot lay your hand flat or you are having difficulty with daily tasks, you are advised to see a doctor [1].",
+      "If the fingers can still straighten fully, surgery is usually not needed [2]. The commonly used threshold for a procedure is a fixed bend of more than 30 degrees at the joint where the finger meets the palm, or more than 15 degrees at the middle joint of the finger; this is expected to be accompanied by a limitation in the function of the hand [3][4]. The decision is not based on the angle alone; how much the hand is limited in daily tasks and the person's preference are also considered [3]."
+     ]
+    },
+    {
+     "h": "What is done at an early stage?",
+     "p": [
+      "At an early stage, that is, before the finger has bent, the condition usually does not need treatment and is monitored [1][3]. In mild disease, monitoring is an accepted option; the person also has a say in the decision [3].",
+      "Methods such as steroid injections into the lumps, radiation treatment (radiotherapy), splints, stretching and physiotherapy have been tried. All the studies in a systematic review that examined these methods are studies without a control group and with a high risk of bias; there is no strong evidence that they prevent bending [3][4]. The British Society for Surgery of the Hand states that the published evidence does not support radiation treatment [2]."
+     ]
+    },
+    {
+     "h": "Treatment options",
+     "p": [
+      "The aim of treatment is to improve the straightening of the finger and the function of the hand; there is no treatment that removes the disease itself [2][3]. The main options are [1][2][3]:",
+      "Surgery also has risks, such as nerve and blood vessel injury, joint stiffness and wound problems [3][4]. After treatment the finger may not always straighten fully and may not be as strong or as flexible as before [1][2]."
+     ],
+     "list": [
+      "Cutting the cord with a needle (percutaneous needle fasciotomy): The cord is weakened and divided at several points with a needle inserted through the skin. No incision is made and recovery is quick; on the other hand, the bending returns more often and sooner than after surgery. There is a risk of injury to a tendon, nerve or blood vessel.",
+      "Limited fasciectomy: The diseased cord is removed through an incision. It is the most commonly performed operation; the risk of the bending returning is lower than with needle division.",
+      "Dermofasciectomy: The skin over the cord is removed together with the cord, and a skin graft is put in its place. It is used in recurrent disease or in extensive disease in young people; the risk of return is lower, and recovery may take longer.",
+      "Enzyme injection (collagenase): Its licence in the European Union was withdrawn in 2020 at the request of the manufacturer, and it is not available in every country [4][8]."
+     ]
+    },
+    {
+     "h": "Results and recurrence",
+     "p": [
+      "In a randomised trial comparing needle division with limited fasciectomy, at the end of five years the total bend had again increased by more than 30 degrees in 84.9% of the needle group and 20.9% of the surgery group; the return was earlier in the needle group [6]. Patient satisfaction was high in both groups and higher in the surgery group [6].",
+      "In a randomised trial of 672 people comparing the enzyme injection with limited fasciectomy, the enzyme group was doing better at 3 months, whereas at one year the patients' scores for the state of the hand were better in the surgery group, and the difference was still present at two years; moderate or severe complications were seen in about 2% of the enzyme group and about 5% of the surgery group [5]. Within two years a further procedure was needed in 14.6% of the enzyme group and 3.4% of the surgery group [5].",
+      "These results do not point to a single right method for everyone; the choice is discussed according to the joint that is bent, the extent of the disease, age and the expected recovery [3][6]. After surgery, hand therapy is important for regaining movement and function [2]. The condition can reappear in the treated finger or in a part of the hand that was not affected before; even so, most patients who need surgery have only one operation in their lifetime [2]."
+     ]
+    },
+    {
+     "h": "When not to wait",
+     "p": [
+      "Dupuytren's disease is not an emergency; but do not put off an assessment if any of the following applies [1][2][3][5]:"
+     ],
+     "list": [
+      "You cannot lay your hand flat on a table or cannot straighten your finger fully",
+      "The bending has started to make your daily tasks difficult",
+      "The bend at the middle joint of the finger is increasing",
+      "After a needle procedure or surgery there is numbness or paleness in the finger, or increasing redness, swelling or discharge at the wound"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "I have a hard lump in my palm; could it be Dupuytren's?",
+     "a": "A firm, usually painless lump in the palm, mostly starting in line with the ring finger, can be the first sign of Dupuytren's disease [1][2]. The diagnosis is made by examination; not every lump turns over time into a cord that bends the finger [2][4]."
+    },
+    {
+     "q": "Does Dupuytren's go away by itself?",
+     "a": "There is no definitive cure for the condition and it is not expected to disappear by itself; however, in most people it progresses slowly, and in many people the finger never bends [1][2][4]. If the fingers can straighten fully, monitoring is usually enough [2]."
+    },
+    {
+     "q": "Do exercises or a splint prevent the finger from bending?",
+     "a": "There is no strong evidence that stretching, splints and physiotherapy prevent bending; the studies on this are small and uncontrolled [3][4]. After surgery, however, hand therapy is an important part of recovery [2]."
+    },
+    {
+     "q": "Needle treatment or surgery?",
+     "a": "Cutting the cord with a needle gives a quicker recovery, but the bending returns more often and sooner than after surgery [1][6]. The decision is made together with the doctor, according to the joint that is bent, the extent of the disease and the person's expectations [3]."
+    },
+    {
+     "q": "Does Dupuytren's come back after surgery?",
+     "a": "It can; the condition can reappear in the same finger or in another part of the hand [2]. The return has been seen less often after limited fasciectomy than after cutting the cord with a needle, and most patients who need surgery have only one operation [1][2][6]."
+    }
+   ],
+   "note": "This article is a general summary; diagnosis and treatment decisions are made by the doctor who examines you."
+  },
+  "ru": {
+   "slug": "kontraktura-dyupyuitrena",
+   "title": "Палец сгибается к ладони: контрактура Дюпюитрена",
+   "description": "Плотный узелок на ладони и палец, сгибающийся к ладони: что такое контрактура Дюпюитрена, что показывает проба со столом, возможен ли рецидив после лечения?",
+   "summary": "Контрактура Дюпюитрена — это сгибание одного или нескольких пальцев к ладони из-за того, что подкожная ткань ладони утолщается и уплотняется; чаще всего страдают безымянный палец и мизинец, боли обычно нет, а развивается состояние медленно, месяцами и годами [1][2]. Если пальцы ещё разгибаются полностью, лечение обычно не требуется; если кисть не удаётся положить плашмя на стол и повседневные дела становятся трудными, обсуждают рассечение тяжа иглой или операцию [1][2][3]. Окончательно излечить болезнь нельзя, и после любого метода сгибание с годами может вернуться; после операции оно возвращалось реже, чем после рассечения тяжа иглой [1][2][6].",
+   "sections": [
+    {
+     "h": "Что такое контрактура Дюпюитрена?",
+     "p": [
+      "В ладони, сразу под кожей, есть тонкий и прочный слой соединительной ткани, который тянется к пальцам. При болезни Дюпюитрена в этой ткани сначала образуются плотные узелки; у некоторых людей эти узелки превращаются в тяжи, которые идут к пальцу и подтягивают его к ладони [2][3].",
+      "Чаще всего болезнь начинается на ладони, на уровне безымянного пальца. На коже могут появляться небольшие ямки или втяжения [1][2]. Чаще всего поражаются безымянный палец и мизинец, но затронут может быть любой палец; нередко поражены обе кисти [1][3]."
+     ]
+    },
+    {
+     "h": "Симптомы и течение",
+     "p": [
+      "Жалобы обычно развиваются в таком порядке [1][2][3]:",
+      "Вначале узелок может быть чувствительным при надавливании; со временем эта чувствительность почти всегда уменьшается [2]. Болезнь развивается не за недели, а за месяцы и годы [1][2]. Не каждый узелок приводит к сгибанию: тяж, который тянет палец, развивается примерно у одного из трёх человек с этой болезнью [2]. Не у всех, у кого болезнь на ранней стадии, палец сгибается; у большинства людей болезнь с годами развивается медленно или остаётся без изменений [2][4]. Надёжно предсказать заранее, у кого она будет прогрессировать, сегодня невозможно [4]."
+     ],
+     "list": [
+      "Плотный, обычно безболезненный узелок или втяжение на ладони",
+      "Тяж, похожий на шнур, который прощупывается под кожей и идёт от узелка к пальцу",
+      "Палец не разгибается полностью; на поздней стадии он остаётся в согнутом положении",
+      "Становится трудно, например, надеть перчатку, опустить руку в карман, пожать руку или умыться"
+     ]
+    },
+    {
+     "h": "У кого она встречается?",
+     "p": [
+      "Болезнь чаще всего начинается в среднем или более старшем возрасте, у мужчин встречается чаще, чем у женщин, и нередко бывает у нескольких членов одной семьи [2][3]. Она чаще встречается у людей североевропейского происхождения [2][3]. В анализе, объединившем исследования из западных стран, частота составила 12% в 55 лет, 21% в 65 лет и 29% в 75 лет [4].",
+      "Обнаружена связь болезни с диабетом, курением, чрезмерным употреблением алкоголя и эпилепсией; однако у многих пациентов нет ни одного из этих факторов [1][2][3]. Связь с ручным трудом остаётся спорной: в некоторых исследованиях сообщается о связи, особенно с работой с вибрирующими инструментами, тогда как Британское общество хирургии кисти указывает, что болезнь, по-видимому, не связана с ручным трудом [2][3]. Точная причина неизвестна [1]."
+     ]
+    },
+    {
+     "h": "Чем она отличается от щёлкающего пальца?",
+     "p": [
+      "При щёлкающем пальце сухожилие, сгибающее палец, утолщается и застревает; при разгибании палец щёлкает или заедает, могут быть боль и скованность в пальце или в ладони [7]. При болезни Дюпюитрена проблема не в сухожилии, а в соединительной ткани под кожей: тяж постепенно подтягивает палец к ладони и не даёт ему полностью разогнуться, боли чаще всего нет [1][2]. Эти два состояния могут давать похожие симптомы; различают их при осмотре [1]. О щёлкающем пальце можно прочитать в статье «[[trigger-finger-clinic|Щёлкающий палец: укол или операция?]]» этого справочника."
+     ]
+    },
+    {
+     "h": "Проба со столом: когда обсуждают лечение?",
+     "p": [
+      "Простая проверка — положить кисть на стол плашмя, ладонью вниз. Если ладонь и пальцы не удаётся полностью прижать к столу, проба считается положительной [3]. Если вы не можете положить кисть плашмя или вам трудно выполнять повседневные дела, рекомендуется обратиться к врачу [1].",
+      "Если пальцы ещё разгибаются полностью, операция обычно не нужна [2]. Часто используемый порог для вмешательства — стойкое сгибание более 30 градусов в суставе, где палец соединяется с ладонью, или более 15 градусов в среднем суставе пальца; при этом ожидается, что функция кисти ограничена [3][4]. Решение принимают не только по углу; учитывают и то, насколько кисть ограничена в повседневных делах, и предпочтения самого человека [3]."
+     ]
+    },
+    {
+     "h": "Что делают на ранней стадии?",
+     "p": [
+      "На ранней стадии, то есть пока палец ещё не согнулся, болезнь обычно не требует лечения, за ней наблюдают [1][3]. При лёгкой форме наблюдение — признанный вариант; в решении участвует и сам человек [3].",
+      "Пробовали такие методы, как уколы стероидов в узелки, лучевая терапия (радиотерапия), шины, растяжка и физиотерапия. Все исследования в систематическом обзоре, посвящённом этим методам, проведены без контрольной группы и имеют высокий риск систематической ошибки; убедительных доказательств того, что эти методы предотвращают сгибание, нет [3][4]. Британское общество хирургии кисти указывает, что опубликованные данные не подтверждают пользу лучевой терапии [2]."
+     ]
+    },
+    {
+     "h": "Варианты лечения",
+     "p": [
+      "Цель лечения — улучшить разгибание пальца и функцию кисти; лечения, которое устраняло бы саму болезнь, нет [2][3]. Основные варианты [1][2][3]:",
+      "У операции тоже есть риски, такие как повреждение нервов и сосудов, тугоподвижность суставов и проблемы с раной [3][4]. После лечения палец не всегда разгибается полностью и может быть не таким сильным или гибким, как раньше [1][2]."
+     ],
+     "list": [
+      "Рассечение тяжа иглой (чрескожная игольчатая фасциотомия): Тяж ослабляют и рассекают в нескольких точках иглой, введённой через кожу. Разреза не делают, восстановление быстрое; зато сгибание возвращается чаще и раньше, чем после операции. Есть риск повреждения сухожилия, нерва или сосуда.",
+      "Ограниченная фасциэктомия: Изменённый тяж удаляют через разрез. Это самая частая операция; риск возврата ниже, чем при рассечении иглой.",
+      "Дермофасциэктомия: Вместе с тяжем удаляют и кожу над ним, а на её место пересаживают кожный трансплантат. Применяется при рецидиве болезни или при распространённой форме у молодых; риск возврата ниже, восстановление может занять больше времени.",
+      "Укол фермента (коллагеназа): Регистрация препарата в Европейском союзе была отозвана в 2020 году по просьбе компании-производителя, и он доступен не во всех странах [4][8]."
+     ]
+    },
+    {
+     "h": "Результаты и рецидив",
+     "p": [
+      "В рандомизированном исследовании, где сравнивали рассечение иглой и ограниченную фасциэктомию, через пять лет суммарное сгибание вновь увеличилось более чем на 30 градусов у 84,9% в группе иглы и у 20,9% в группе операции; в группе иглы возврат наступал раньше [6]. Удовлетворённость пациентов была высокой в обеих группах и выше в группе операции [6].",
+      "В рандомизированном исследовании с участием 672 человек, где укол фермента сравнивали с ограниченной фасциэктомией, через 3 месяца лучше было состояние в группе фермента, а через год оценки состояния кисти, которые давали сами пациенты, были лучше в группе операции, и разница сохранялась и через два года; осложнения средней тяжести или тяжёлые наблюдались примерно у 2% в группе фермента и примерно у 5% в группе операции [5]. За два года повторное вмешательство потребовалось у 14,6% в группе фермента и у 3,4% в группе операции [5].",
+      "Эти результаты не указывают на один правильный для всех метод; выбор обсуждают с учётом того, какой сустав согнут, насколько распространена болезнь, возраста и ожиданий от восстановления [3][6]. После операции кистевая терапия важна для восстановления движений и функции [2]. Болезнь может вновь появиться в пролеченном пальце или в участке кисти, который раньше не был затронут; тем не менее большинству пациентов, которым нужна операция, за всю жизнь хватает одной операции [2]."
+     ]
+    },
+    {
+     "h": "Когда обращаться без промедления",
+     "p": [
+      "Болезнь Дюпюитрена — не неотложное состояние; но не откладывайте осмотр, если есть что-либо из перечисленного [1][2][3][5]:"
+     ],
+     "list": [
+      "Вы не можете положить кисть плашмя на стол или полностью разогнуть палец",
+      "Сгибание начало затруднять ваши повседневные дела",
+      "Сгибание в среднем суставе пальца увеличивается",
+      "После рассечения иглой или операции появились онемение или бледность пальца, нарастающие покраснение, отёк или выделения в области раны"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "У меня на ладони плотный узелок — может ли это быть болезнь Дюпюитрена?",
+     "a": "Плотный, обычно безболезненный узелок на ладони, чаще всего начинающийся на уровне безымянного пальца, может быть первым признаком болезни Дюпюитрена [1][2]. Диагноз ставят при осмотре; не каждый узелок со временем превращается в тяж, сгибающий палец [2][4]."
+    },
+    {
+     "q": "Проходит ли болезнь Дюпюитрена сама?",
+     "a": "Окончательно излечить болезнь нельзя, и не следует ожидать, что она исчезнет сама; однако у большинства людей она развивается медленно, и у многих палец так и не сгибается [1][2][4]. Если пальцы разгибаются полностью, обычно достаточно наблюдения [2]."
+    },
+    {
+     "q": "Предотвращают ли упражнения или шина сгибание пальца?",
+     "a": "Убедительных доказательств того, что растяжка, шины и физиотерапия предотвращают сгибание, нет; исследования на эту тему небольшие и без контрольной группы [3][4]. А вот после операции кистевая терапия — важная часть восстановления [2]."
+    },
+    {
+     "q": "Лечение иглой или операция?",
+     "a": "Рассечение тяжа иглой даёт более быстрое восстановление, но сгибание возвращается чаще и раньше, чем после операции [1][6]. Решение принимают вместе с врачом с учётом того, какой сустав согнут, насколько распространена болезнь и чего ожидает сам человек [3]."
+    },
+    {
+     "q": "Возвращается ли болезнь Дюпюитрена после операции?",
+     "a": "Может; болезнь может вновь появиться в том же пальце или в другом участке кисти [2]. После ограниченной фасциэктомии возврат наблюдался реже, чем после рассечения тяжа иглой, и большинству пациентов, которым нужна операция, хватает одной операции [1][2][6]."
+    }
+   ],
+   "note": "Этот текст — общий обзор; решение о диагнозе и лечении принимается на основании оценки врача, который вас осматривает."
+  },
+  "fa": {
+   "slug": "enghebaz-dupuytren",
+   "title": "انگشت به سمت کف دست خم می‌شود: انقباض دوپویترن",
+   "description": "گره سفت در کف دست و انگشتی که به سمت کف دست خم می‌شود: انقباض دوپویترن چیست، آزمون میز چه می‌گوید و آیا پس از سوزن یا جراحی دوباره برمی‌گردد؟",
+   "summary": "انقباض دوپویترن (کنتراکچر دوپویترن) خم شدن یک یا چند انگشت به سمت کف دست است که بر اثر ضخیم و سفت شدن بافت زیر پوست کف دست پدید می‌آید؛ بیشتر انگشت حلقه و انگشت کوچک را درگیر می‌کند، معمولاً بدون درد است و طی ماه‌ها و سال‌ها آهسته پیش می‌رود [1][2]. اگر انگشتان هنوز کاملاً صاف می‌شوند، معمولاً درمان لازم نیست؛ اگر دست را نمی‌توان صاف روی میز گذاشت و کارهای روزمره دشوار شده است، دربارهٔ بریدن طناب با سوزن یا جراحی صحبت می‌شود [1][2][3]. این بیماری درمان قطعی ندارد و پس از هر روشی، خمیدگی ممکن است طی سال‌ها برگردد؛ برگشت خمیدگی پس از جراحی کمتر از بریدن طناب با سوزن دیده شده است [1][2][6].",
+   "sections": [
+    {
+     "h": "انقباض دوپویترن چیست؟",
+     "p": [
+      "در کف دست، درست زیر پوست، لایه‌ای نازک و محکم از بافت همبند وجود دارد که به سمت انگشتان کشیده شده است. در بیماری دوپویترن ابتدا در این بافت گره‌های سفت (ندول) پدید می‌آید؛ در برخی افراد این گره‌ها به طناب‌هایی تبدیل می‌شوند که به سمت انگشت کشیده شده‌اند و انگشت را به سمت کف دست می‌کشند [2][3].",
+      "بیماری بیشتر وقت‌ها در کف دست، در امتداد انگشت حلقه آغاز می‌شود. ممکن است در پوست فرورفتگی‌های کوچک یا کشیدگی دیده شود [1][2]. بیشتر از همه انگشت حلقه و انگشت کوچک درگیر می‌شوند، اما هر انگشتی ممکن است گرفتار شود؛ درگیری هر دو دست با هم شایع است [1][3]."
+     ]
+    },
+    {
+     "h": "نشانه‌ها و سیر بیماری",
+     "p": [
+      "ناراحتی‌ها معمولاً به این ترتیب پدید می‌آیند [1][2][3]:",
+      "گره در آغاز ممکن است به فشار حساس باشد؛ این حساسیت با گذشت زمان تقریباً همیشه کم می‌شود [2]. بیماری نه طی چند هفته، بلکه طی ماه‌ها و سال‌ها پیش می‌رود [1][2]. هر گرهی به خمیدگی نمی‌انجامد: در حدود یک نفر از هر سه فرد مبتلا، طنابی که انگشت را می‌کشد پدید می‌آید [2]. انگشتِ همهٔ کسانی که در مرحلهٔ ابتدایی هستند خم نمی‌شود؛ در بیشتر افراد بیماری طی سال‌ها آهسته پیش می‌رود یا ثابت می‌ماند [2][4]. امروز نمی‌توان از پیش به‌طور قابل‌اعتماد گفت که بیماری در چه کسی پیشرفت خواهد کرد [4]."
+     ],
+     "list": [
+      "گره یا کشیدگی سفت و معمولاً بدون درد در کف دست",
+      "طنابی نخ‌مانند که زیر پوست لمس می‌شود و از گره به سمت انگشت کشیده شده است",
+      "صاف نشدن کامل انگشت؛ در مرحلهٔ پیشرفته، ماندن انگشت در حالت خمیده",
+      "دشواری در کارهایی مانند پوشیدن دستکش، بردن دست در جیب، دست دادن یا شستن صورت"
+     ]
+    },
+    {
+     "h": "در چه کسانی دیده می‌شود؟",
+     "p": [
+      "بیماری بیشتر در میانسالی یا سنین بالاتر آغاز می‌شود، در مردان بیشتر از زنان دیده می‌شود و اغلب در بیش از یک نفر از اعضای خانواده وجود دارد [2][3]. در افرادی که تبار شمال اروپایی دارند شایع‌تر است [2][3]. در تحلیلی که پژوهش‌های کشورهای غربی را کنار هم گذاشت، شیوع در ۵۵ سالگی ۱۲ درصد، در ۶۵ سالگی ۲۱ درصد و در ۷۵ سالگی ۲۹ درصد به دست آمد [4].",
+      "میان این بیماری و دیابت، سیگار، مصرف زیاد الکل و صرع ارتباط دیده شده است؛ اما بسیاری از بیماران هیچ‌یک از این‌ها را ندارند [1][2][3]. ارتباط آن با کار دستی مورد بحث است: برخی پژوهش‌ها به‌ویژه از ارتباط با کار با ابزارهای لرزشی خبر می‌دهند، در حالی که انجمن جراحی دست بریتانیا می‌گوید به نظر نمی‌رسد بیماری با کار دستی مرتبط باشد [2][3]. علت قطعی آن شناخته نشده است [1]."
+     ]
+    },
+    {
+     "h": "تفاوت آن با انگشت ماشه‌ای چیست؟",
+     "p": [
+      "در انگشت ماشه‌ای تاندون خم‌کنندهٔ انگشت ضخیم می‌شود و گیر می‌کند؛ انگشت هنگام باز شدن تق می‌کند یا گیر می‌کند و ممکن است در انگشت یا کف دست درد و خشکی وجود داشته باشد [7]. اما در بیماری دوپویترن مشکل در تاندون نیست، بلکه در بافت همبند زیر پوست است: طناب انگشت را کم‌کم به سمت کف دست می‌کشد و نمی‌گذارد کاملاً باز شود و بیشتر وقت‌ها دردی وجود ندارد [1][2]. این دو وضعیت می‌توانند نشانه‌های مشابهی داشته باشند؛ تمایز آن‌ها با معاینه انجام می‌شود [1]. دربارهٔ انگشت ماشه‌ای می‌توانید نوشتهٔ «[[trigger-finger-clinic|انگشت ماشه‌ای: تزریق یا جراحی؟]]» را در همین راهنما ببینید."
+     ]
+    },
+    {
+     "h": "آزمون میز: چه زمانی دربارهٔ درمان صحبت می‌شود؟",
+     "p": [
+      "یک بررسی ساده این است که دستتان را طوری که کف آن رو به پایین باشد صاف روی میز بگذارید. اگر کف دست و انگشتانتان کاملاً روی میز قرار نگیرد، آزمون مثبت به شمار می‌آید [3]. اگر نمی‌توانید دستتان را صاف بگذارید یا در کارهای روزمره مشکل دارید، توصیه می‌شود به پزشک مراجعه کنید [1].",
+      "اگر انگشتان هنوز کاملاً صاف می‌شوند، معمولاً جراحی لازم نیست [2]. آستانهٔ رایج برای مداخله، خمیدگی پایدارِ بیش از ۳۰ درجه در مفصلی که انگشت به کف دست می‌پیوندد یا بیش از ۱۵ درجه در مفصل میانی انگشت است؛ انتظار می‌رود محدودیت در کارکرد دست نیز با آن همراه باشد [3][4]. تصمیم فقط بر پایهٔ زاویه گرفته نمی‌شود؛ اینکه دست در کارهای روزمره چقدر محدود شده است و خواست خود فرد نیز در نظر گرفته می‌شود [3]."
+     ]
+    },
+    {
+     "h": "در مرحلهٔ ابتدایی چه می‌کنند؟",
+     "p": [
+      "در مرحلهٔ ابتدایی، یعنی زمانی که انگشت هنوز خم نشده است، بیماری معمولاً به درمان نیاز ندارد و زیر نظر گرفته می‌شود [1][3]. در بیماری خفیف، پیگیری گزینه‌ای پذیرفته‌شده است؛ خود فرد نیز در تصمیم سهم دارد [3].",
+      "روش‌هایی مانند تزریق استروئید در گره‌ها، پرتودرمانی (رادیوتراپی)، آتل، کشش و فیزیوتراپی آزموده شده‌اند. همهٔ پژوهش‌های موجود در یک مرور نظام‌مند که این روش‌ها را بررسی کرده است بدون گروه کنترل و با خطر بالای سوگیری بوده‌اند؛ شواهد قوی‌ای که نشان دهد این روش‌ها از خمیدگی پیشگیری می‌کنند وجود ندارد [3][4]. انجمن جراحی دست بریتانیا می‌گوید شواهد منتشرشده از پرتودرمانی پشتیبانی نمی‌کند [2]."
+     ]
+    },
+    {
+     "h": "گزینه‌های درمان",
+     "p": [
+      "هدف درمان بهتر کردن باز شدن انگشت و کارکرد دست است؛ درمانی که خود بیماری را از میان بردارد وجود ندارد [2][3]. گزینه‌های اصلی این‌ها هستند [1][2][3]:",
+      "جراحی نیز خطرهایی مانند آسیب عصب و رگ، خشکی مفصل و مشکلات زخم دارد [3][4]. پس از درمان ممکن است انگشت همیشه کاملاً صاف نشود و به اندازهٔ گذشته قوی یا انعطاف‌پذیر نباشد [1][2]."
+     ],
+     "list": [
+      "بریدن طناب با سوزن (فاسیوتومی سوزنی از راه پوست): طناب با سوزنی که از پوست وارد می‌شود در چند نقطه سست و بریده می‌شود. برشی داده نمی‌شود و بهبود سریع است؛ در برابر، برگشت خمیدگی بیشتر و زودتر از جراحی رخ می‌دهد. خطر آسیب تاندون، عصب یا رگ وجود دارد.",
+      "فاسیکتومی محدود: طناب بیمار از راه یک برش برداشته می‌شود. رایج‌ترین جراحی است؛ خطر برگشت در آن کمتر از بریدن با سوزن است.",
+      "درموفاسیکتومی: همراه با طناب، پوست روی آن نیز برداشته می‌شود و به جای آن پیوند پوست گذاشته می‌شود. در بیماری عودکننده یا در بیماری گسترده در جوانان به کار می‌رود؛ خطر برگشت کمتر است و بهبود ممکن است بیشتر طول بکشد.",
+      "تزریق آنزیم (کلاژناز): مجوز آن در اتحادیهٔ اروپا در سال ۲۰۲۰ به درخواست شرکت سازنده پس گرفته شد و در همهٔ کشورها در دسترس نیست [4][8]."
+     ]
+    },
+    {
+     "h": "نتایج و عود",
+     "p": [
+      "در یک کارآزمایی تصادفی‌شده که بریدن با سوزن را با فاسیکتومی محدود مقایسه کرد، در پایان پنج سال افزایش دوبارهٔ مجموع خمیدگی به میزان بیش از ۳۰ درجه در گروه سوزن در ۸۴٫۹ درصد و در گروه جراحی در ۲۰٫۹ درصد دیده شد؛ برگشت در گروه سوزن زودتر رخ داد [6]. رضایت بیماران در هر دو گروه بالا بود و در گروه جراحی بالاتر بود [6].",
+      "در یک کارآزمایی تصادفی‌شدهٔ ۶۷۲ نفره که تزریق آنزیم را با فاسیکتومی محدود مقایسه کرد، در ماه سوم وضعیت گروه آنزیم بهتر بود، اما در پایان یک سال نمره‌هایی که بیماران به وضعیت دست خود دادند در گروه جراحی بهتر بود و این تفاوت در پایان دو سال نیز ادامه داشت؛ عوارض متوسط یا شدید در گروه آنزیم در حدود ۲ درصد و در گروه جراحی در حدود ۵ درصد دیده شد [5]. طی دو سال، مداخلهٔ دوباره در گروه آنزیم در ۱۴٫۶ درصد و در گروه جراحی در ۳٫۴ درصد لازم شد [5].",
+      "این نتایج یک روش درستِ واحد را برای همه نشان نمی‌دهد؛ دربارهٔ انتخاب با توجه به مفصل خمیده، گستردگی بیماری، سن و انتظار از بهبود صحبت می‌شود [3][6]. پس از جراحی، توان‌بخشی دست برای بازگرداندن حرکت و کارکرد اهمیت دارد [2]. بیماری ممکن است در انگشت درمان‌شده یا در بخشی از دست که پیش‌تر درگیر نبوده دوباره پدیدار شود؛ با این حال بیشتر بیمارانی که به جراحی نیاز پیدا می‌کنند در سراسر عمر خود به یک جراحی بسنده می‌کنند [2]."
+     ]
+    },
+    {
+     "h": "چه زمانی نباید منتظر ماند",
+     "p": [
+      "بیماری دوپویترن وضعیتی اورژانسی نیست؛ اما اگر یکی از این موارد وجود دارد، ارزیابی را به تعویق نیندازید [1][2][3][5]:"
+     ],
+     "list": [
+      "اگر نمی‌توانید دستتان را صاف روی میز بگذارید یا انگشتتان را کاملاً باز کنید",
+      "اگر خمیدگی کارهای روزمرهٔ شما را دشوار کرده است",
+      "اگر خمیدگی در مفصل میانی انگشت رو به افزایش است",
+      "اگر پس از سوزن یا جراحی در انگشت بی‌حسی یا رنگ‌پریدگی، یا در محل زخم قرمزی، تورم یا ترشح رو به افزایش وجود دارد"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "در کف دستم گره‌ای سفت دارم؛ ممکن است دوپویترن باشد؟",
+     "a": "گره سفت و معمولاً بدون دردی که در کف دست، بیشتر در امتداد انگشت حلقه، آغاز می‌شود ممکن است نخستین نشانهٔ بیماری دوپویترن باشد [1][2]. تشخیص با معاینه داده می‌شود؛ هر گرهی با گذشت زمان به طنابی که انگشت را خم کند تبدیل نمی‌شود [2][4]."
+    },
+    {
+     "q": "آیا دوپویترن خودبه‌خود خوب می‌شود؟",
+     "a": "این بیماری درمان قطعی ندارد و انتظار نمی‌رود خودبه‌خود از میان برود؛ اما در بیشتر افراد آهسته پیش می‌رود و در بسیاری از افراد انگشت هرگز خم نمی‌شود [1][2][4]. اگر انگشتان کاملاً باز می‌شوند، معمولاً پیگیری کافی است [2]."
+    },
+    {
+     "q": "آیا ورزش یا آتل از خم شدن انگشت پیشگیری می‌کند؟",
+     "a": "شواهد قوی‌ای که نشان دهد کشش، آتل و فیزیوتراپی از خمیدگی پیشگیری می‌کنند وجود ندارد؛ پژوهش‌های این زمینه کوچک و بدون گروه کنترل‌اند [3][4]. اما پس از جراحی، توان‌بخشی دست بخش مهمی از بهبود است [2]."
+    },
+    {
+     "q": "درمان با سوزن یا جراحی؟",
+     "a": "بریدن طناب با سوزن بهبود سریع‌تری دارد، اما خمیدگی بیشتر و زودتر از جراحی برمی‌گردد [1][6]. تصمیم با توجه به مفصل خمیده، گستردگی بیماری و انتظار خود فرد، همراه با پزشک گرفته می‌شود [3]."
+    },
+    {
+     "q": "آیا دوپویترن پس از جراحی عود می‌کند؟",
+     "a": "ممکن است؛ بیماری می‌تواند در همان انگشت یا در بخش دیگری از دست دوباره پدیدار شود [2]. برگشت خمیدگی در فاسیکتومی محدود کمتر از بریدن طناب با سوزن دیده شده است و بیشتر بیمارانی که به جراحی نیاز پیدا می‌کنند به یک جراحی بسنده می‌کنند [1][2][6]."
+    }
+   ],
+   "note": "این نوشته یک خلاصهٔ کلی است؛ تصمیم دربارهٔ تشخیص و درمان با ارزیابی پزشکی که شما را معاینه می‌کند گرفته می‌شود."
+  }
+ }
+}

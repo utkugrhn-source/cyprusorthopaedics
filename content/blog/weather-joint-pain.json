@@ -1,0 +1,457 @@
+{
+ "id": "weather-joint-pain",
+ "area": "diz",
+ "updated": "2026-12-18",
+ "reviewer": "gurhan",
+ "reviewed": true,
+ "sources": [
+  {
+   "title": "Self-perceived weather sensitivity and joint pain in older people with osteoarthritis in six European countries: results from the European Project on OSteoArthritis (EPOSA)",
+   "publisher": "BMC Musculoskeletal Disorders (Timmermans EJ, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24597710/",
+   "year": "2014"
+  },
+  {
+   "title": "Association between rainfall and diagnoses of joint or back pain: retrospective claims analysis",
+   "publisher": "BMJ (Jena AB, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29237605/",
+   "year": "2017"
+  },
+  {
+   "title": "How the weather affects the pain of citizen scientists using a smartphone app",
+   "publisher": "NPJ Digital Medicine (Dixon WG, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31667359/",
+   "year": "2019"
+  },
+  {
+   "title": "Associations between weather conditions and osteoarthritis pain: a systematic review and meta-analysis",
+   "publisher": "Annals of Medicine (Wang L, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37078741/",
+   "year": "2023"
+  },
+  {
+   "title": "The Influence of Weather Conditions on Joint Pain in Older People with Osteoarthritis: Results from the European Project on OSteoArthritis",
+   "publisher": "The Journal of Rheumatology (Timmermans EJ, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26329341/",
+   "year": "2015"
+  },
+  {
+   "title": "Osteoarthritis: Treatment",
+   "publisher": "NHS (nhs.uk)",
+   "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/",
+   "year": "2023"
+  },
+  {
+   "title": "Joint pain",
+   "publisher": "NHS (nhs.uk)",
+   "url": "https://www.nhs.uk/symptoms/joint-pain/",
+   "year": "2026"
+  }
+ ],
+ "i18n": {
+  "tr": {
+   "slug": "soguk-hava-eklem-agrisi",
+   "title": "Soğuk hava eklem ağrısını artırır mı? Araştırmalar ne diyor",
+   "description": "Soğuk havada eklem ağrısı artar mı? Sıcaklık, nem ve basınçla ağrı ilişkisi üzerine çalışmalar, kışın ne iyi gelir, ne zaman başvurmalı.",
+   "summary": "Büyük çalışmalarda sıcaklığın kendisi eklem ağrısıyla belirgin biçimde ilişkili bulunmadı. Nem, rüzgâr ve hava basıncıyla ise küçük ve çalışmadan çalışmaya değişen bir ilişki görüldü [3][5]. Havanın ağrısını etkilediğini hisseden kişi hayal görmüyor: kireçlenmesi (osteoartrit) olan yaşlıların üçte ikisi bunu bildiriyor ve büyük bir çalışmanın yazarları bulgularının bu algıyı doğruladığını yazıyor [1][3]. Eklem ağrısında önerilen adımlar ise bellidir: düzenli egzersiz, eklemi tümüyle hareketsiz bırakmamak, gerekiyorsa kilo vermek, sıcak ya da soğuk uygulama [6][7].",
+   "sections": [
+    {
+     "h": "Hava ve eklem ağrısı: yaygın bir inanış",
+     "p": [
+      "Eklem ağrısının havayla değiştiği düşüncesi çok eskidir ve bugün de yaygındır [3]. Altı Avrupa ülkesinde kireçlenmesi olan 712 yaşlıyla yapılan bir çalışmada, katılımcıların yüzde 67,2'si havanın eklem ağrısını etkilediğini söyledi [1].",
+      "Bu kişilerin çoğu ağrısını nemli, yağmurlu ya da soğuk havayla ilişkilendirdi. Sıcak havayı sayanlar azdı [1]. Havadan etkilendiğini söyleyenler, söylemeyenlere göre ortalama daha fazla ağrı bildirdi [1]."
+     ]
+    },
+    {
+     "h": "Büyük çalışmalar ne buldu?",
+     "p": [
+      "ABD'de 65 yaş ve üzerindeki 1,5 milyondan fazla kişinin dahiliye uzmanlarına yaptığı 11,6 milyondan fazla başvuru incelendi. Yağmurlu günlerde, eklem ya da sırt ağrısı tanısı konan başvuruların oranı yağmursuz günlerden yüksek değildi [2]. Haftanın kaç günü yağmur yağdığıyla da bir ilişki bulunmadı [2]. Bu çalışma yalnız yağışa baktı; sıcaklığı, nemi ve basıncı incelemedi, ağrının şiddetini de ölçemedi [2].",
+      "İngiltere'de 2.658 kişi ağrısını bir akıllı telefon uygulamasıyla aylarca gün gün kaydetti. Katılımcılar uzun süreli ağrısı olan kişilerdi, en sık neden artritti ve yaş ortalaması 51'di [3]. Bağıl nemin yüksek, rüzgârın kuvvetli ve hava basıncının düşük olduğu günlerde ağrının artma olasılığı biraz daha yüksekti [3]. Basınçla ilişki yalnız havanın ağrısını etkilediğine baştan güçlü biçimde inananlarda görüldü [3]. Sıcaklık ve yağış ise ağrıyla ilişkili bulunmadı [3]. Yazarlar bu ilişkileri anlamlı ama küçük diye niteledi [3]."
+     ]
+    },
+    {
+     "h": "Soğuk mu, nem mi, basınç mı?",
+     "p": [
+      "Avrupa'da kireçlenmesi olan 810 yaşlının izlendiği bir çalışmada, günlük ortalama nem ağrıyla küçük ölçüde ilişkiliydi. Bu ilişki, günlük ortalama sıcaklığın yaklaşık 17 derecenin altında kaldığı günlerde görüldü, daha sıcak günlerde görülmedi. Sıcaklığın kendisi ve günden güne hava değişimi ise ağrıyla ilişkili bulunmadı [5].",
+      "Kireçlenmede hava ile ağrıyı inceleyen 14 gözlemsel çalışmayı bir araya getiren 2023 tarihli bir derlemede, düşük sıcaklık ve yüksek hava basıncı daha fazla ağrıyla orta düzeyde ilişkili bulundu; nemle ilişki zayıftı ve kesin değildi [4]. Ancak sıcaklık ve basınç için bu hesap, toplamı 100'den az katılımcılı üç küçük çalışmaya dayanıyordu. 200 kişilik dördüncü bir çalışma, sonuçları ötekilerle uyuşmadığı için hesaptan çıkarılmıştı [4]. Bu yüzden sıcaklık konusunda daha ağır kanıt, sıcaklığı ilişkisiz bulan iki büyük çalışmadır [3][5].",
+      "Soğuk bir iklimde yaşamak da tek başına daha fazla ağrı anlamına gelmiyor gibi görünür. Altı Avrupa ülkesindeki çalışmada, havadan etkilendiğini söyleyenler arasında soğuk ve nemli iklimde yaşayanlar, daha ılık iklimlerdekilere göre daha az ağrı bildirdi [1]. Ancak soğuk ve nemli iklimi yalnız İsveç temsil ediyordu ve fark ülkeye özgü başka etkenlerden de kaynaklanabilir [1]."
+     ]
+    },
+    {
+     "h": "Sonuçlar neden birbirini tutmuyor?",
+     "p": [
+      "Bu alandaki çalışmaların çoğu küçük ya da kısa sürelidir. Farklı hava özelliklerine bakarlar ve ağrıyı farklı yollarla ölçerler; bu yüzden bilimsel bir uzlaşı oluşmamıştır [3]. Bazı bulgular birbirine ters düşer: İngiltere çalışmasında düşük basınç [3], 2023 derlemesinde ise yüksek basınç daha fazla ağrıyla ilişkili bulundu [4].",
+      "Bu çalışmaların hepsi gözlemseldir: bir ilişki gösterir, havanın ağrıya yol açtığını kanıtlamaz [4]. Ağrı kişinin kendi bildirdiği bir yakınmadır ve pek çok etkenden etkilenir [4]. İngiltere çalışmasında ruh hâlinin kötü olduğu günler de ağrının artmasıyla güçlü biçimde ilişkiliydi [3]. Altı ülkedeki çalışmada kadınlar ve kaygı düzeyi yüksek olanlar, havanın ağrılarını etkilediğini daha sık söyledi [1].",
+      "ABD çalışmasının yazarları, daha önceki bir çalışmanın bu inanışın insanların var olmayan örüntüleri görme eğiliminden doğabileceğini öne sürdüğünü ve kendi bulgularının bu yorumla uyumlu olabileceğini yazar [2]. İngiltere çalışmasının yazarları ise bulgularının farklı iklimlere doğrudan genellenemeyebileceğini not eder [3]."
+     ]
+    },
+    {
+     "h": "Ağrınızı hissetmeniz hayal değil",
+     "p": [
+      "Ağrınız gerçektir; hava ile bağlantısı ise çalışmadan çalışmaya farklı çıkmıştır. İngiltere çalışmasının yazarları, bulgularının ağrısının havayla ilişkili olduğunu düşünenlerin algısını doğruladığını yazdı [3]. Yağışa bakan ABD çalışması ise böyle bir ilişki bulmadı [2].",
+      "İngiltere çalışmasının yazarlarına göre etki küçük olsa da uzun süreli ağrıyla yaşayan biri için anlamlı olabilir [3]. Yazarlar, hava tahmininden ağrı tahmini yapılabilirse kişilerin günlerini buna göre planlayabileceğini de öne sürdü [3]. Kısacası hava, bazı günlerde ağrıdaki küçük artışlarla ilişkili bulunabilir; ama bu ilişki tutarlı değildir [3][4]."
+     ]
+    },
+    {
+     "h": "Soğuk günlerde eklem ağrısına ne iyi gelir?",
+     "p": [
+      "Egzersiz, yaşınız ve kondisyonunuz ne olursa olsun kireçlenmenin temel tedavilerinden biridir [6]. Ağrıyan eklemi tümüyle hareketsiz bırakmamak önerilir [7]. Diğer önlemler şunlardır:"
+     ],
+     "list": [
+      "Eklemlere sıcak ya da soğuk uygulamak; bu bazı kişilerde ağrıyı ve yakınmaları hafifletebilir [6]",
+      "Soğuk uygulanacaksa buz torbasını bir havluya sarıp 2–3 saatte bir, 20 dakikaya kadar ağrılı bölgeye koymak [7]",
+      "Ağrıyan eklemi gerektiğinde dinlendirmek, ama hareketi tümüyle kesmemek [7]",
+      "Fazla kilo varsa kilo vermeye çalışmak, dengeli beslenmek ve düzenli egzersiz yapmak [7]",
+      "Ağrı kesici gerekiyorsa hangisinin uygun olduğunu eczacınıza ya da hekiminize sormak [7]"
+     ]
+    },
+    {
+     "h": "Kireçlenmesi olanlar ne yapmalı?",
+     "p": [
+      "Kireçlenmede egzersiz temel tedavilerden biridir [6], fazla kilolu olanlarda kilo vermek önerilir [7]. Ağrı kesici kremler de kireçlenmede kullanılan seçenekler arasındadır; hangisinin uygun olduğunu eczacı ya da hekim önerebilir [6]. Egzersiz, kilo, ilaç, iğne ve protez seçenekleri [[knee-oa|Diz kireçlenmesi]] ve [[hip-oa|Kalça kireçlenmesi]] yazılarında, dizde ağrının başka nedenleri ise [[knee-pain|Diz ağrısı]] yazısında anlatılmıştır."
+     ]
+    },
+    {
+     "h": "Beklemeden başvurmanız gerekenler",
+     "p": [
+      "Ağrı günlük işlerinizi ya da uykunuzu engelliyorsa, ağrı ya da şişlik artıyor ya da tekrarlıyorsa, evdeki önlemlerle 2 haftada düzelmediyse ya da sabahları eklemleriniz 30 dakikadan uzun süre tutuk kalıyorsa hekime başvurun [7]. Şu durumlarda beklemeyin [7]:"
+     ],
+     "list": [
+      "Eklemin çevresindeki deri şişmiş ve sıcaksa",
+      "Eklem ağrısına ateş, titreme ya da genel bir hastalık hissi eşlik ediyorsa",
+      "Bir düşme ya da yaralanmadan sonra şiddetli eklem ağrısı varsa (acil servise başvurun)",
+      "Yürüyemiyor ya da eklemin üzerine basamıyorsanız (acil servise başvurun)",
+      "Eklem yerinden çıkmış görünüyorsa (acil servise başvurun)",
+      "Yaralanmadan sonra eklemin çevresinde karıncalanma ya da his kaybı varsa (acil servise başvurun)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Soğuk havada diz ağrısının arttığı bilimsel olarak gösterildi mi?",
+     "a": "Kireçlenmesi olan pek çok kişi soğuk ya da nemli havada ağrısının arttığını söyler [1]. Büyük bir İngiltere çalışmasında sıcaklığın kendisi ağrının artmasıyla ilişkili bulunmadı; nem, rüzgâr ve düşük basınçla küçük bir ilişki görüldü [3]."
+    },
+    {
+     "q": "Eklem ağrısı yağmuru haber verir mi?",
+     "a": "1,5 milyondan fazla yaşlıyı kapsayan bir çalışmada, yağmurlu günlerde eklem ya da sırt ağrısı tanısı konan başvurular artmadı [2]. Ağrısını gün gün kaydeden 2.658 kişilik bir çalışmada da yağış ağrıyla ilişkili bulunmadı [3]."
+    },
+    {
+     "q": "Eklem ağrısına sıcak mı iyi gelir, soğuk mu?",
+     "a": "Eklemlere sıcak ya da soğuk uygulamak bazı kişilerde ağrıyı hafifletebilir [6]. Soğuk uygulanacaksa buz torbası havluya sarılıp 20 dakikaya kadar konur [7]. Eklem sıcak ve şişse ya da ateş varsa evde beklemeden başvurun [7]."
+    },
+    {
+     "q": "Kışın egzersiz yapmak eklemlere zarar verir mi?",
+     "a": "Egzersiz, yaşa ve kondisyona bakmadan kireçlenmenin temel tedavilerinden biridir [6]. Ağrıyan eklemi tümüyle hareketsiz bırakmamak önerilir [7]."
+    },
+    {
+     "q": "Sıcak bir iklime taşınmak eklem ağrısını azaltır mı?",
+     "a": "Bunu söylemek zor. Altı Avrupa ülkesindeki bir çalışmada, havadan etkilendiğini söyleyenler arasında soğuk ve nemli iklimde yaşayanlar daha ılık iklimlerdekilerden daha az ağrı bildirdi; ama bu iklimi yalnız İsveç temsil ediyordu [1]."
+    }
+   ],
+   "note": "Bu yazı genel bir özettir; tanı ve tedavi kararı, sizi muayene eden hekimin değerlendirmesiyle verilir."
+  },
+  "en": {
+   "slug": "cold-weather-joint-pain",
+   "title": "Does cold weather make joint pain worse? What the research says",
+   "description": "Does joint pain get worse in cold weather? What studies found on temperature, humidity and pressure, what helps in winter and when to see a doctor.",
+   "summary": "In large studies, temperature itself was not clearly associated with joint pain. Humidity, wind and air pressure, on the other hand, showed a small association that varied from study to study [3][5]. People who feel that the weather affects their pain are not imagining it: two thirds of older people with osteoarthritis report this, and the authors of one large study write that their findings validate this perception [1][3]. The steps recommended for joint pain, meanwhile, are clear: regular exercise, not keeping the joint completely still, losing weight if needed, and applying heat or cold [6][7].",
+   "sections": [
+    {
+     "h": "Weather and joint pain: a widespread belief",
+     "p": [
+      "The idea that joint pain changes with the weather is very old and is still widespread today [3]. In a study of 712 older people with osteoarthritis in six European countries, 67.2 per cent of participants said that the weather affected their joint pain [1].",
+      "Most of these people linked their pain to damp, rainy or cold weather. Few named hot weather [1]. Those who said they were affected by the weather reported more pain on average than those who did not [1]."
+     ]
+    },
+    {
+     "h": "What did the large studies find?",
+     "p": [
+      "In the United States, more than 11.6 million visits to general internists by more than 1.5 million people aged 65 and over were examined. On rainy days, the proportion of visits at which joint or back pain was diagnosed was no higher than on days without rain [2]. No association was found with the number of rainy days in the week either [2]. This study looked only at rainfall; it did not examine temperature, humidity or pressure, and it could not measure how severe the pain was [2].",
+      "In the UK, 2,658 people recorded their pain day by day for months using a smartphone app. The participants were people with long-term pain; the most common cause was arthritis and the average age was 51 [3]. On days when relative humidity was high, the wind was strong and air pressure was low, the likelihood of pain increasing was slightly higher [3]. The association with pressure was seen only in those who strongly believed from the outset that the weather affected their pain [3]. Temperature and rainfall, however, were not associated with pain [3]. The authors described these associations as significant but modest [3]."
+     ]
+    },
+    {
+     "h": "Cold, humidity or pressure?",
+     "p": [
+      "In a study that followed 810 older people with osteoarthritis in Europe, daily average humidity was associated with pain to a small degree. This association was seen on days when the daily average temperature stayed below about 17 degrees Celsius, and not on warmer days. Temperature itself and day-to-day changes in the weather, however, were not associated with pain [5].",
+      "In a 2023 review that brought together 14 observational studies of weather and pain in osteoarthritis, low temperature and high air pressure were moderately associated with more pain; the association with humidity was weak and uncertain [4]. However, for temperature and pressure this calculation rested on three small studies with fewer than 100 participants in total. A fourth study, of 200 people, had been left out of the calculation because its results did not agree with the others [4]. For this reason, the weightier evidence on temperature is the two large studies that found no association with temperature [3][5].",
+      "Living in a cold climate does not, on its own, seem to mean more pain either. In the study in six European countries, among those who said they were affected by the weather, people living in a cold and damp climate reported less pain than those in milder climates [1]. However, the cold and damp climate was represented by Sweden alone, and the difference may also stem from other factors specific to the country [1]."
+     ]
+    },
+    {
+     "h": "Why do the results not agree?",
+     "p": [
+      "Most studies in this field are small or short. They look at different features of the weather and measure pain in different ways; for this reason no scientific consensus has formed [3]. Some findings contradict each other: in the UK study it was low pressure [3], and in the 2023 review high pressure, that was associated with more pain [4].",
+      "All of these studies are observational: they show an association and do not prove that the weather causes pain [4]. Pain is a complaint that people report themselves, and it is influenced by many factors [4]. In the UK study, days of low mood were also strongly associated with increased pain [3]. In the six-country study, women and people with higher levels of anxiety more often said that the weather affected their pain [1].",
+      "The authors of the US study write that an earlier study had suggested this belief may arise from people's tendency to see patterns that are not there, and that their own findings may be consistent with this interpretation [2]. The authors of the UK study, for their part, note that their findings may not be directly generalisable to different climates [3]."
+     ]
+    },
+    {
+     "h": "You are not imagining your pain",
+     "p": [
+      "Your pain is real; its link with the weather, however, has come out differently from study to study. The authors of the UK study wrote that their findings validated the perception of those who think their pain is related to the weather [3]. The US study, which looked at rainfall, found no such association [2].",
+      "According to the authors of the UK study, even though the effect is small, it may be meaningful for someone living with long-term pain [3]. The authors also suggested that if pain could be forecast from the weather forecast, people could plan their days accordingly [3]. In short, the weather may be found to be associated with small increases in pain on some days; but this association is not consistent [3][4]."
+     ]
+    },
+    {
+     "h": "What helps joint pain on cold days?",
+     "p": [
+      "Exercise is one of the main treatments for osteoarthritis, whatever your age or level of fitness [6]. It is recommended not to keep a painful joint completely still [7]. Other measures are:"
+     ],
+     "list": [
+      "Applying heat or cold to the joints; in some people this can ease pain and symptoms [6]",
+      "If cold is used, wrapping an ice pack in a towel and placing it on the painful area for up to 20 minutes every 2 to 3 hours [7]",
+      "Resting the painful joint when needed, but not stopping movement altogether [7]",
+      "Trying to lose weight if you are overweight, eating a balanced diet and exercising regularly [7]",
+      "If a painkiller is needed, asking your pharmacist or doctor which one is suitable [7]"
+     ]
+    },
+    {
+     "h": "What should people with osteoarthritis do?",
+     "p": [
+      "In osteoarthritis, exercise is one of the main treatments [6], and losing weight is recommended for those who are overweight [7]. Pain-relieving creams are also among the options used in osteoarthritis; a pharmacist or doctor can advise which is suitable [6]. Exercise, weight, medicines, injections and joint replacement are covered in the articles [[knee-oa|Knee osteoarthritis]] and [[hip-oa|Hip osteoarthritis]], and other causes of pain in the knee in the article [[knee-pain|Knee pain]]."
+     ]
+    },
+    {
+     "h": "When not to wait",
+     "p": [
+      "See a doctor if the pain is stopping you from doing your daily activities or from sleeping, if the pain or swelling is getting worse or keeps coming back, if it has not improved after 2 weeks of measures at home, or if your joints stay stiff for more than 30 minutes in the morning [7]. Do not wait in the following situations [7]:"
+     ],
+     "list": [
+      "The skin around the joint is swollen and hot",
+      "The joint pain comes with a fever, shivering or a general feeling of being unwell",
+      "There is severe joint pain after a fall or injury (go to the emergency department)",
+      "You cannot walk or put weight on the joint (go to the emergency department)",
+      "The joint looks dislocated (go to the emergency department)",
+      "There is tingling or loss of feeling around the joint after an injury (go to the emergency department)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Has it been scientifically shown that knee pain gets worse in cold weather?",
+     "a": "Many people with osteoarthritis say that their pain gets worse in cold or damp weather [1]. In a large UK study, temperature itself was not associated with increased pain; a small association was seen with humidity, wind and low pressure [3]."
+    },
+    {
+     "q": "Can joint pain predict rain?",
+     "a": "In a study covering more than 1.5 million older people, visits at which joint or back pain was diagnosed did not increase on rainy days [2]. In a study of 2,658 people who recorded their pain day by day, rainfall was not associated with pain either [3]."
+    },
+    {
+     "q": "Is heat or cold better for joint pain?",
+     "a": "Applying heat or cold to the joints can ease pain in some people [6]. If cold is used, the ice pack is wrapped in a towel and applied for up to 20 minutes [7]. If the joint is hot and swollen or you have a fever, seek care without waiting at home [7]."
+    },
+    {
+     "q": "Does exercising in winter harm the joints?",
+     "a": "Exercise is one of the main treatments for osteoarthritis, regardless of age and fitness [6]. It is recommended not to keep a painful joint completely still [7]."
+    },
+    {
+     "q": "Does moving to a warm climate reduce joint pain?",
+     "a": "That is hard to say. In a study in six European countries, among those who said they were affected by the weather, people living in a cold and damp climate reported less pain than those in milder climates; but this climate was represented by Sweden alone [1]."
+    }
+   ],
+   "note": "This article is a general summary; diagnosis and treatment decisions are made by the doctor who examines you."
+  },
+  "ru": {
+   "slug": "bol-v-sustavakh-v-kholodnuyu-pogodu",
+   "title": "Усиливается ли боль в суставах в холодную погоду? Что говорят исследования",
+   "description": "Усиливается ли боль в суставах в холод? Что показали исследования о температуре, влажности и давлении, что помогает зимой и когда обращаться к врачу.",
+   "summary": "В крупных исследованиях сама температура не была отчётливо связана с болью в суставах. А вот с влажностью, ветром и атмосферным давлением обнаружена небольшая связь, которая различалась от исследования к исследованию [3][5]. Человек, который чувствует, что погода влияет на его боль, это не выдумывает: об этом сообщают две трети пожилых людей с артрозом (остеоартритом), а авторы одного крупного исследования пишут, что их результаты подтверждают это ощущение [1][3]. Меры же, которые рекомендуются при боли в суставах, известны: регулярно выполнять упражнения, не оставлять сустав полностью без движения, при необходимости снизить вес, прикладывать тепло или холод [6][7].",
+   "sections": [
+    {
+     "h": "Погода и боль в суставах: распространённое убеждение",
+     "p": [
+      "Представление о том, что боль в суставах меняется вместе с погодой, очень старое и широко распространено и сегодня [3]. В исследовании, в котором участвовали 712 пожилых людей с артрозом из шести европейских стран, 67,2 процента участников сказали, что погода влияет на их боль в суставах [1].",
+      "Большинство этих людей связывали свою боль с сырой, дождливой или холодной погодой. Жаркую погоду называли немногие [1]. Те, кто говорил, что погода на них влияет, в среднем сообщали о более сильной боли, чем те, кто этого не говорил [1]."
+     ]
+    },
+    {
+     "h": "Что показали крупные исследования?",
+     "p": [
+      "В США изучили более 11,6 миллиона обращений к врачам-терапевтам более чем 1,5 миллиона человек в возрасте 65 лет и старше. В дождливые дни доля обращений, при которых ставился диагноз боли в суставах или спине, была не выше, чем в дни без дождя [2]. Не нашли связи и с тем, сколько дней в неделю шёл дождь [2]. Это исследование рассматривало только осадки; температуру, влажность и давление оно не изучало, а силу боли измерить не могло [2].",
+      "В Великобритании 2658 человек месяцами день за днём записывали свою боль в приложении для смартфона. Участниками были люди с длительной болью, самой частой причиной был артрит, а средний возраст составлял 51 год [3]. В дни, когда относительная влажность была высокой, ветер сильным, а атмосферное давление низким, вероятность усиления боли была немного выше [3]. Связь с давлением наблюдалась только у тех, кто с самого начала твёрдо верил, что погода влияет на его боль [3]. Температура же и осадки с болью связаны не были [3]. Авторы назвали эти связи значимыми, но небольшими [3]."
+     ]
+    },
+    {
+     "h": "Холод, влажность или давление?",
+     "p": [
+      "В исследовании, где наблюдали 810 пожилых людей с артрозом в Европе, среднесуточная влажность была в небольшой степени связана с болью. Эта связь наблюдалась в дни, когда среднесуточная температура оставалась ниже примерно 17 градусов Цельсия, и не наблюдалась в более тёплые дни. Сама же температура и изменение погоды ото дня ко дню с болью связаны не были [5].",
+      "В обзоре 2023 года, объединившем 14 наблюдательных исследований о погоде и боли при артрозе, низкая температура и высокое атмосферное давление были умеренно связаны с более сильной болью; связь с влажностью была слабой и неопределённой [4]. Однако для температуры и давления этот расчёт опирался на три небольших исследования, в которых в сумме было менее 100 участников. Четвёртое исследование, с 200 участниками, было исключено из расчёта, поскольку его результаты не согласовывались с остальными [4]. Поэтому в вопросе о температуре более весомое доказательство — два крупных исследования, не обнаружившие связи с температурой [3][5].",
+      "Жизнь в холодном климате сама по себе, по-видимому, тоже не означает более сильной боли. В исследовании в шести европейских странах среди тех, кто говорил, что погода на них влияет, жители холодного и влажного климата сообщали о меньшей боли, чем жители более мягкого климата [1]. Однако холодный и влажный климат представляла только Швеция, и разница может объясняться также другими факторами, характерными для этой страны [1]."
+     ]
+    },
+    {
+     "h": "Почему результаты не совпадают?",
+     "p": [
+      "Большинство исследований в этой области небольшие или непродолжительные. В них рассматривают разные характеристики погоды и по-разному измеряют боль; поэтому научного согласия не сложилось [3]. Некоторые результаты противоречат друг другу: в британском исследовании с более сильной болью было связано низкое давление [3], а в обзоре 2023 года — высокое [4].",
+      "Все эти исследования наблюдательные: они показывают связь, но не доказывают, что погода вызывает боль [4]. Боль — это жалоба, о которой сообщает сам человек, и на неё влияет множество факторов [4]. В британском исследовании дни с плохим настроением тоже были тесно связаны с усилением боли [3]. В исследовании в шести странах женщины и люди с высоким уровнем тревожности чаще говорили, что погода влияет на их боль [1].",
+      "Авторы американского исследования пишут, что в одной более ранней работе высказывалось предположение, что это убеждение может возникать из-за склонности людей видеть закономерности, которых нет, и что их собственные результаты могут согласовываться с таким объяснением [2]. Авторы британского исследования, в свою очередь, отмечают, что их результаты, возможно, нельзя напрямую переносить на другие климатические условия [3]."
+     ]
+    },
+    {
+     "h": "Вы не выдумываете свою боль",
+     "p": [
+      "Ваша боль реальна; а вот её связь с погодой в разных исследованиях оказывалась разной. Авторы британского исследования написали, что их результаты подтверждают ощущение тех, кто считает, что их боль связана с погодой [3]. Американское же исследование, изучавшее осадки, такой связи не обнаружило [2].",
+      "По мнению авторов британского исследования, хотя эффект и невелик, для человека, живущего с длительной болью, он может быть значимым [3]. Авторы также предположили, что если бы по прогнозу погоды удавалось прогнозировать боль, люди могли бы планировать свои дни с учётом этого [3]. Иначе говоря, в некоторые дни погода может оказаться связанной с небольшим усилением боли; но эта связь непостоянна [3][4]."
+     ]
+    },
+    {
+     "h": "Что помогает при боли в суставах в холодные дни?",
+     "p": [
+      "Упражнения — один из основных методов лечения артроза, каким бы ни был ваш возраст и уровень физической подготовки [6]. Рекомендуется не оставлять больной сустав полностью без движения [7]. Другие меры таковы:"
+     ],
+     "list": [
+      "Прикладывать к суставам тепло или холод; у некоторых людей это может облегчить боль и другие жалобы [6]",
+      "Если используется холод — заворачивать пакет со льдом в полотенце и прикладывать к больному месту на время до 20 минут каждые 2–3 часа [7]",
+      "При необходимости давать больному суставу отдых, но не прекращать движение полностью [7]",
+      "При лишнем весе стараться его снизить, сбалансированно питаться и регулярно заниматься физическими упражнениями [7]",
+      "Если нужно обезболивающее — спросить у фармацевта или врача, какое подходит [7]"
+     ]
+    },
+    {
+     "h": "Что делать людям с артрозом?",
+     "p": [
+      "При артрозе упражнения — один из основных методов лечения [6], а людям с лишним весом рекомендуется его снизить [7]. Обезболивающие кремы также входят в число средств, применяемых при артрозе; какое из них подходит, может посоветовать фармацевт или врач [6]. Об упражнениях, весе, лекарствах, уколах и эндопротезировании рассказано в статьях «[[knee-oa|Артроз коленного сустава]]» и «[[hip-oa|Артроз тазобедренного сустава]]», а о других причинах боли в колене — в статье «[[knee-pain|Боль в колене]]»."
+     ]
+    },
+    {
+     "h": "Когда обращаться без промедления",
+     "p": [
+      "Обратитесь к врачу, если боль мешает вашим повседневным делам или сну, если боль или отёк усиливаются либо повторяются, если за 2 недели домашних мер не стало лучше или если по утрам суставы остаются скованными дольше 30 минут [7]. Не ждите в следующих случаях [7]:"
+     ],
+     "list": [
+      "Кожа вокруг сустава отёкшая и горячая",
+      "Боль в суставе сопровождается повышенной температурой, ознобом или общим ощущением нездоровья",
+      "После падения или травмы появилась сильная боль в суставе (обратитесь в отделение неотложной помощи)",
+      "Вы не можете ходить или опираться на сустав (обратитесь в отделение неотложной помощи)",
+      "Сустав выглядит вывихнутым (обратитесь в отделение неотложной помощи)",
+      "После травмы вокруг сустава появилось покалывание или пропала чувствительность (обратитесь в отделение неотложной помощи)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Доказано ли научно, что боль в колене усиливается в холодную погоду?",
+     "a": "Многие люди с артрозом говорят, что в холодную или сырую погоду боль у них усиливается [1]. В крупном британском исследовании сама температура не была связана с усилением боли; небольшая связь обнаружена с влажностью, ветром и низким давлением [3]."
+    },
+    {
+     "q": "Предсказывает ли боль в суставах дождь?",
+     "a": "В исследовании, охватившем более 1,5 миллиона пожилых людей, число обращений, при которых ставился диагноз боли в суставах или спине, в дождливые дни не увеличивалось [2]. В исследовании с участием 2658 человек, которые день за днём записывали свою боль, осадки тоже не были связаны с болью [3]."
+    },
+    {
+     "q": "Что лучше при боли в суставах — тепло или холод?",
+     "a": "Тепло или холод, приложенные к суставам, у некоторых людей могут облегчить боль [6]. Если используется холод, пакет со льдом заворачивают в полотенце и прикладывают на время до 20 минут [7]. Если сустав горячий и отёкший или есть повышенная температура, обращайтесь к врачу, не выжидая дома [7]."
+    },
+    {
+     "q": "Вредят ли суставам занятия физкультурой зимой?",
+     "a": "Упражнения — один из основных методов лечения артроза независимо от возраста и физической подготовки [6]. Рекомендуется не оставлять больной сустав полностью без движения [7]."
+    },
+    {
+     "q": "Уменьшится ли боль в суставах при переезде в тёплый климат?",
+     "a": "Сказать трудно. В исследовании в шести европейских странах среди тех, кто говорил, что погода на них влияет, жители холодного и влажного климата сообщали о меньшей боли, чем жители более мягкого климата; но этот климат представляла только Швеция [1]."
+    }
+   ],
+   "note": "Этот текст — общий обзор; решение о диагнозе и лечении принимается на основании оценки врача, который вас осматривает."
+  },
+  "fa": {
+   "slug": "havaye-sard-dard-mafasel",
+   "title": "آیا هوای سرد درد مفاصل را بیشتر می‌کند؟ پژوهش‌ها چه می‌گویند",
+   "description": "آیا درد مفاصل در هوای سرد بیشتر می‌شود؟ یافته‌های پژوهش‌ها دربارهٔ دما، رطوبت و فشار هوا، آنچه در زمستان کمک می‌کند و زمان مراجعه به پزشک.",
+   "summary": "در مطالعات بزرگ، خودِ دما ارتباط روشنی با درد مفاصل نداشت. اما با رطوبت، باد و فشار هوا ارتباطی کوچک دیده شد که از مطالعه‌ای به مطالعهٔ دیگر فرق می‌کرد [3][5]. کسی که حس می‌کند هوا بر دردش اثر می‌گذارد خیال نمی‌کند: دوسوم سالمندان مبتلا به آرتروز (استئوآرتریت) همین را گزارش می‌کنند و نویسندگان یک مطالعهٔ بزرگ می‌نویسند که یافته‌هایشان این برداشت را تأیید می‌کند [1][3]. گام‌های توصیه‌شده برای درد مفاصل اما روشن است: ورزش منظم، بی‌حرکت نگذاشتن کامل مفصل، کاهش وزن در صورت نیاز و استفاده از گرما یا سرما [6][7].",
+   "sections": [
+    {
+     "h": "هوا و درد مفاصل: باوری رایج",
+     "p": [
+      "این فکر که درد مفاصل با هوا تغییر می‌کند بسیار قدیمی است و امروز هم رایج است [3]. در مطالعه‌ای که روی ۷۱۲ سالمند مبتلا به آرتروز در شش کشور اروپایی انجام شد، ۶۷٫۲ درصد شرکت‌کنندگان گفتند که هوا بر درد مفاصلشان اثر می‌گذارد [1].",
+      "بیشتر این افراد درد خود را به هوای مرطوب، بارانی یا سرد نسبت دادند. کسانی که از هوای گرم نام بردند کم بودند [1]. کسانی که می‌گفتند از هوا تأثیر می‌پذیرند، به‌طور میانگین درد بیشتری از کسانی که چنین نمی‌گفتند گزارش کردند [1]."
+     ]
+    },
+    {
+     "h": "مطالعات بزرگ چه یافتند؟",
+     "p": [
+      "در ایالات متحده بیش از ۱۱٫۶ میلیون مراجعهٔ بیش از ۱٫۵ میلیون فرد ۶۵ ساله و بالاتر به متخصصان داخلی بررسی شد. در روزهای بارانی، سهم مراجعه‌هایی که در آن‌ها تشخیص درد مفصل یا کمر داده شده بود از روزهای بدون باران بیشتر نبود [2]. با شمار روزهای بارانی هفته نیز ارتباطی یافت نشد [2]. این مطالعه فقط بارش را بررسی کرد؛ دما، رطوبت و فشار هوا را بررسی نکرد و شدت درد را هم نمی‌توانست اندازه بگیرد [2].",
+      "در بریتانیا ۲۶۵۸ نفر ماه‌ها درد خود را روز به روز با یک برنامهٔ تلفن هوشمند ثبت کردند. شرکت‌کنندگان افرادی با درد طولانی‌مدت بودند، شایع‌ترین علت آرتریت بود و میانگین سنی ۵۱ سال بود [3]. در روزهایی که رطوبت نسبی بالا، باد شدید و فشار هوا پایین بود، احتمال بیشتر شدن درد اندکی بالاتر بود [3]. ارتباط با فشار هوا فقط در کسانی دیده شد که از ابتدا سخت باور داشتند هوا بر دردشان اثر می‌گذارد [3]. دما و بارش اما با درد ارتباطی نداشتند [3]. نویسندگان این ارتباط‌ها را معنادار اما کوچک توصیف کردند [3]."
+     ]
+    },
+    {
+     "h": "سرما، رطوبت یا فشار هوا؟",
+     "p": [
+      "در مطالعه‌ای که در آن ۸۱۰ سالمند مبتلا به آرتروز در اروپا پیگیری شدند، میانگین رطوبت روزانه به میزان کمی با درد ارتباط داشت. این ارتباط در روزهایی دیده شد که میانگین دمای روزانه زیر حدود ۱۷ درجهٔ سانتی‌گراد می‌ماند و در روزهای گرم‌تر دیده نشد. خودِ دما و تغییر هوا از روزی به روز دیگر اما با درد ارتباطی نداشتند [5].",
+      "در مروری از سال ۲۰۲۳ که ۱۴ مطالعهٔ مشاهده‌ای دربارهٔ هوا و درد در آرتروز را کنار هم گذاشت، دمای پایین و فشار هوای بالا ارتباط متوسطی با درد بیشتر داشتند؛ ارتباط با رطوبت ضعیف و نامطمئن بود [4]. اما این محاسبه برای دما و فشار هوا بر سه مطالعهٔ کوچک تکیه داشت که مجموع شرکت‌کنندگانشان کمتر از ۱۰۰ نفر بود. مطالعهٔ چهارمی با ۲۰۰ نفر، چون نتایجش با بقیه هم‌خوان نبود، از محاسبه کنار گذاشته شده بود [4]. به همین دلیل، دربارهٔ دما شواهدی که وزن بیشتری دارد همان دو مطالعهٔ بزرگی است که ارتباطی با دما نیافتند [3][5].",
+      "زندگی در اقلیم سرد هم به نظر نمی‌رسد به‌تنهایی به معنای درد بیشتر باشد. در مطالعهٔ شش کشور اروپایی، در میان کسانی که می‌گفتند از هوا تأثیر می‌پذیرند، ساکنان اقلیم سرد و مرطوب درد کمتری از ساکنان اقلیم‌های معتدل‌تر گزارش کردند [1]. اما اقلیم سرد و مرطوب را فقط سوئد نمایندگی می‌کرد و این تفاوت ممکن است از عوامل دیگرِ ویژهٔ آن کشور نیز ناشی شده باشد [1]."
+     ]
+    },
+    {
+     "h": "چرا نتایج با هم جور درنمی‌آیند؟",
+     "p": [
+      "بیشتر مطالعات این حوزه کوچک یا کوتاه‌مدت‌اند. به ویژگی‌های متفاوتی از هوا نگاه می‌کنند و درد را به شیوه‌های متفاوتی می‌سنجند؛ از این رو اجماع علمی شکل نگرفته است [3]. برخی یافته‌ها با هم در تضادند: در مطالعهٔ بریتانیا فشار پایین [3] و در مرور سال ۲۰۲۳ فشار بالا با درد بیشتر ارتباط داشت [4].",
+      "همهٔ این مطالعات مشاهده‌ای‌اند: ارتباطی را نشان می‌دهند، اما ثابت نمی‌کنند که هوا باعث درد می‌شود [4]. درد شکایتی است که خود فرد گزارش می‌کند و عوامل بسیاری بر آن اثر می‌گذارند [4]. در مطالعهٔ بریتانیا روزهایی که خلق‌وخو بد بود نیز ارتباط قوی با بیشتر شدن درد داشتند [3]. در مطالعهٔ شش کشور، زنان و کسانی که سطح اضطراب بالایی داشتند بیشتر می‌گفتند که هوا بر دردشان اثر می‌گذارد [1].",
+      "نویسندگان مطالعهٔ آمریکا می‌نویسند که مطالعه‌ای پیشین مطرح کرده بود این باور ممکن است از گرایش انسان‌ها به دیدن الگوهایی که وجود ندارند ناشی شود و یافته‌های خودشان ممکن است با این تفسیر سازگار باشد [2]. نویسندگان مطالعهٔ بریتانیا نیز یادآور می‌شوند که یافته‌هایشان شاید مستقیماً به اقلیم‌های دیگر تعمیم‌پذیر نباشد [3]."
+     ]
+    },
+    {
+     "h": "درد شما خیال نیست",
+     "p": [
+      "درد شما واقعی است؛ اما ارتباط آن با هوا از مطالعه‌ای به مطالعهٔ دیگر متفاوت بوده است. نویسندگان مطالعهٔ بریتانیا نوشتند که یافته‌هایشان برداشت کسانی را که فکر می‌کنند دردشان با هوا ارتباط دارد تأیید می‌کند [3]. اما مطالعهٔ آمریکا که بارش را بررسی کرد چنین ارتباطی نیافت [2].",
+      "به گفتهٔ نویسندگان مطالعهٔ بریتانیا، این اثر هرچند کوچک است، برای کسی که با درد طولانی‌مدت زندگی می‌کند می‌تواند معنادار باشد [3]. نویسندگان همچنین مطرح کردند که اگر بتوان از روی پیش‌بینی هوا درد را پیش‌بینی کرد، افراد می‌توانند روزهایشان را بر همین اساس برنامه‌ریزی کنند [3]. خلاصه اینکه هوا ممکن است در برخی روزها با افزایش‌های کوچک درد مرتبط یافت شود؛ اما این ارتباط یکدست نیست [3][4]."
+     ]
+    },
+    {
+     "h": "در روزهای سرد چه چیزی به درد مفاصل کمک می‌کند؟",
+     "p": [
+      "ورزش، در هر سن و با هر سطح آمادگی جسمانی، یکی از درمان‌های اصلی آرتروز است [6]. توصیه می‌شود مفصل دردناک را کاملاً بی‌حرکت نگذارید [7]. اقدام‌های دیگر این‌هاست:"
+     ],
+     "list": [
+      "گذاشتن گرما یا سرما روی مفاصل؛ این کار در برخی افراد می‌تواند درد و ناراحتی را کم کند [6]",
+      "اگر از سرما استفاده می‌شود، پیچیدن کیسهٔ یخ در حوله و گذاشتن آن روی ناحیهٔ دردناک، هر ۲ تا ۳ ساعت یک بار و تا ۲۰ دقیقه [7]",
+      "استراحت دادن به مفصل دردناک در صورت نیاز، اما بدون قطع کامل حرکت [7]",
+      "تلاش برای کاهش وزن در صورت اضافه‌وزن، تغذیهٔ متعادل و ورزش منظم [7]",
+      "اگر مسکن لازم است، پرسیدن از داروساز یا پزشک که کدام مناسب است [7]"
+     ]
+    },
+    {
+     "h": "افراد مبتلا به آرتروز چه باید بکنند؟",
+     "p": [
+      "در آرتروز ورزش یکی از درمان‌های اصلی است [6] و به کسانی که اضافه‌وزن دارند کاهش وزن توصیه می‌شود [7]. کرم‌های مسکن نیز از گزینه‌هایی است که در آرتروز به کار می‌رود؛ داروساز یا پزشک می‌تواند بگوید کدام مناسب است [6]. ورزش، وزن، دارو، تزریق و تعویض مفصل در نوشته‌های «[[knee-oa|آرتروز زانو]]» و «[[hip-oa|آرتروز لگن]]» و علت‌های دیگر درد زانو در نوشتهٔ «[[knee-pain|درد زانو]]» توضیح داده شده است."
+     ]
+    },
+    {
+     "h": "چه زمانی نباید منتظر ماند",
+     "p": [
+      "اگر درد مانع کارهای روزمره یا خواب شما می‌شود، اگر درد یا تورم رو به افزایش است یا تکرار می‌شود، اگر با اقدام‌های خانگی در ۲ هفته بهتر نشده یا اگر مفاصلتان صبح‌ها بیش از ۳۰ دقیقه خشک می‌ماند، به پزشک مراجعه کنید [7]. در این موارد منتظر نمانید [7]:"
+     ],
+     "list": [
+      "اگر پوست اطراف مفصل متورم و گرم است",
+      "اگر درد مفصل با تب، لرز یا احساس کلی بیماری همراه است",
+      "اگر پس از زمین خوردن یا آسیب، درد شدید مفصل دارید (به اورژانس مراجعه کنید)",
+      "اگر نمی‌توانید راه بروید یا روی مفصل وزن بگذارید (به اورژانس مراجعه کنید)",
+      "اگر مفصل دررفته به نظر می‌رسد (به اورژانس مراجعه کنید)",
+      "اگر پس از آسیب، در اطراف مفصل گزگز یا بی‌حسی دارید (به اورژانس مراجعه کنید)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "آیا از نظر علمی نشان داده شده که درد زانو در هوای سرد بیشتر می‌شود؟",
+     "a": "بسیاری از افراد مبتلا به آرتروز می‌گویند دردشان در هوای سرد یا مرطوب بیشتر می‌شود [1]. در یک مطالعهٔ بزرگ در بریتانیا، خودِ دما با بیشتر شدن درد ارتباطی نداشت؛ با رطوبت، باد و فشار پایین ارتباطی کوچک دیده شد [3]."
+    },
+    {
+     "q": "آیا درد مفاصل از آمدن باران خبر می‌دهد؟",
+     "a": "در مطالعه‌ای که بیش از ۱٫۵ میلیون سالمند را دربر می‌گرفت، مراجعه‌هایی که در آن‌ها تشخیص درد مفصل یا کمر داده شده بود در روزهای بارانی بیشتر نشد [2]. در مطالعه‌ای با ۲۶۵۸ نفر که درد خود را روز به روز ثبت می‌کردند نیز بارش با درد ارتباطی نداشت [3]."
+    },
+    {
+     "q": "برای درد مفاصل گرما بهتر است یا سرما؟",
+     "a": "گذاشتن گرما یا سرما روی مفاصل می‌تواند در برخی افراد درد را کم کند [6]. اگر از سرما استفاده می‌شود، کیسهٔ یخ را در حوله می‌پیچند و تا ۲۰ دقیقه می‌گذارند [7]. اگر مفصل گرم و متورم است یا تب دارید، در خانه منتظر نمانید و مراجعه کنید [7]."
+    },
+    {
+     "q": "آیا ورزش در زمستان به مفاصل آسیب می‌زند؟",
+     "a": "ورزش، صرف‌نظر از سن و آمادگی جسمانی، یکی از درمان‌های اصلی آرتروز است [6]. توصیه می‌شود مفصل دردناک را کاملاً بی‌حرکت نگذارید [7]."
+    },
+    {
+     "q": "آیا نقل مکان به اقلیم گرم درد مفاصل را کم می‌کند؟",
+     "a": "گفتنش دشوار است. در مطالعه‌ای در شش کشور اروپایی، در میان کسانی که می‌گفتند از هوا تأثیر می‌پذیرند، ساکنان اقلیم سرد و مرطوب درد کمتری از ساکنان اقلیم‌های معتدل‌تر گزارش کردند؛ اما این اقلیم را فقط سوئد نمایندگی می‌کرد [1]."
+    }
+   ],
+   "note": "این نوشته یک خلاصهٔ کلی است؛ تصمیم دربارهٔ تشخیص و درمان با ارزیابی پزشکی که شما را معاینه می‌کند گرفته می‌شود."
+  }
+ }
+}

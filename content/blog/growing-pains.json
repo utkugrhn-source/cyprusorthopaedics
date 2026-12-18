@@ -1,0 +1,559 @@
+{
+ "id": "growing-pains",
+ "area": "cocuk",
+ "updated": "2026-12-18",
+ "reviewer": "gurhan",
+ "reviewed": true,
+ "sources": [
+  {
+   "title": "Growing pains",
+   "publisher": "NHS (nhs.uk)",
+   "url": "https://www.nhs.uk/conditions/growing-pains/",
+   "year": "2026"
+  },
+  {
+   "title": "Growing Pains",
+   "publisher": "Sports Health (Lehman PJ, Carl RL)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28177851/",
+   "year": "2017"
+  },
+  {
+   "title": "Growing pains: contemporary knowledge and recommended practice",
+   "publisher": "Journal of Foot and Ankle Research (Evans AM)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18822152/",
+   "year": "2008"
+  },
+  {
+   "title": "Bone cancer: Symptoms",
+   "publisher": "NHS (nhs.uk)",
+   "url": "https://www.nhs.uk/conditions/bone-cancer/symptoms/",
+   "year": "2025"
+  },
+  {
+   "title": "Defining Growing Pains: A Scoping Review",
+   "publisher": "Pediatrics (O'Keeffe M, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35864176/",
+   "year": "2022"
+  },
+  {
+   "title": "Limp in children",
+   "publisher": "NHS (nhs.uk)",
+   "url": "https://www.nhs.uk/symptoms/limp-in-children/",
+   "year": "2025"
+  }
+ ],
+ "i18n": {
+  "tr": {
+   "slug": "buyume-agrisi",
+   "title": "Çocuğumun bacakları geceleri ağrıyor: büyüme ağrısı mı?",
+   "description": "Çocuğunuzun bacakları geceleri mi ağrıyor? Büyüme ağrısının tipik özellikleri, ona uymayan belirtiler ve ne zaman beklemeden hekime gitmeli.",
+   "summary": "Büyüme ağrısı, çoğunlukla 3–12 yaş arasındaki çocuklarda akşam ya da gece gelen, zararsız ve genellikle kendiliğinden geçen bir bacak ağrısıdır [1]. Büyüme ağrısını düşündüren, şu özelliklerin birlikte bulunmasıdır: ağrı iki bacaktadır, hep aynı noktada değildir, sabaha geçer, gündüz çocuk olağan hâlindedir ve ağrı zamanla şiddetlenmez [1][2][3]. Bu özelliklerden biri eksikse ya da topallama, şişlik, ateş, halsizlik veya kilo kaybı varsa, ağrı sabaha geçse bile çocuğunuz hekime gösterilmelidir [1][2][4].",
+   "sections": [
+    {
+     "h": "Büyüme ağrısı nedir?",
+     "p": [
+      "Büyüme ağrısı, çocuklarda bacaklarda tekrarlayan ağrı için kullanılan bir addır ve çoğunlukla 3–12 yaş arasında görülür [1]. Ağrı genellikle iki bacakta, kaslarda ya da eklem çevresinde sızlama ya da zonklama biçimindedir [1]. Akşam ya da gece gelir, sabaha geçer [1]. Yakınmalar aylar, hatta yıllar boyunca gelip gidebilir [1].",
+      "Tıp yazınında bu tablo \"çocukluğun iyi huylu gece bacak ağrısı\" gibi adlarla da anılır [2]. Aileler çocuktaki pek çok bacak ağrısına \"büyüme ağrısı\" der; oysa terim belirli, iyi huylu bir ağrı tablosunu anlatır [2]."
+     ]
+    },
+    {
+     "h": "Ne kadar sık görülür?",
+     "p": [
+      "Büyüme ağrısı çocuklarda sık görülür [1][2]. Bildirilen sıklık çalışmadan çalışmaya çok değişir; bunun başlıca nedeni ortak bir tanımın olmaması ve çalışmaların farklı yaş gruplarına bakmasıdır [2][3]. Avustralya'da 4–6 yaş arası çocuklarda yapılan bir çalışmada yaklaşık her 100 çocuktan 37'sinde büyüme ağrısı bulunmuştur [2][3].",
+      "Ailede yakın bir akrabada da büyüme ağrısı olması sıktır [2][3]. Büyüme ağrısı hareketli çocuklarda, çok spor yapılan günlerin ardından ve eklemleri çok esnek olan çocuklarda daha sık görülür [1]."
+     ]
+    },
+    {
+     "h": "Büyümeyle ilgisi var mı?",
+     "p": [
+      "Büyüme hızıyla bir bağlantısı gösterilmemiştir; ağrının en sık görüldüğü yaşlar, çocuğun en hızlı büyüdüğü dönemle örtüşmez [2]. İngiltere Ulusal Sağlık Servisi'ne (NHS) göre nedeni bilinmemektedir, büyümeden kaynaklanmaz ve ciddi bir sorunun işareti değildir [1].",
+      "Nedeni üzerine yorgunluk, ağrı eşiğinin düşüklüğü, ayak ve bacak duruşu gibi çeşitli görüşler vardır, ancak hiçbiri kanıtlanmamıştır [2][3]. Örneğin [[flat-foot|düz taban]] ile büyüme ağrısı arasında bir bağ bulunmamıştır [3]."
+     ]
+    },
+    {
+     "h": "Büyüme ağrısını düşündüren özellikler",
+     "p": [
+      "Büyüme ağrısını düşündüren, şu özelliklerin birlikte bulunmasıdır: ağrı iki bacaktadır, hep aynı noktada değildir, sabaha geçer, gündüz çocuk olağan hâlindedir ve ağrı zamanla şiddetlenmez [1][2][3]. Bunlara sık eşlik eden özellikler şunlardır [2][3]:"
+     ],
+     "list": [
+      "Ağrı en sık baldırda, uyluğun önünde, kaval kemiği üzerinde ya da diz arkasında hissedilir; eklemin kendisinde değil, kaslardadır",
+      "Akşamüstü, akşam ya da gece başlar; dakikalar ya da saatler sürer",
+      "Ovmak çoğu zaman rahatlatır",
+      "Çocuğun ağrısız günleri ve geceleri olur",
+      "Ağrı oyun ya da spor sırasında gelmez, çocuğu topallatmaz",
+      "Muayene bulguları normaldir"
+     ],
+     "after": [
+      "Gece uyanmak tek başına büyüme ağrısını dışlamaz: büyüme ağrısı olan çocukların birçoğu bacak ağrısıyla uyanır [2]. Ama ağrının sabaha geçmesi tek başına yetmez. Gece ağrısı hep aynı bacakta ya da aynı noktadaysa, geceden geceye kötüleşiyorsa ya da şişlik, kitle veya kilo kaybıyla birlikteyse, sabaha geçse bile çocuğunuz muayene edilmelidir [2][4]."
+     ]
+    },
+    {
+     "h": "Hangi belirtiler büyüme ağrısına uymaz?",
+     "p": [
+      "Yukarıdaki özelliklerden biri eksikse tablo büyüme ağrısına uymaz [2][3]. Ağrının tek bacakta, tek bir eklemde ya da hep aynı noktada olması, sabah ve gündüz de sürmesi, topallatması ya da ateş, halsizlik, kilo kaybı gibi genel belirtilerle birlikte görülmesi başka bir nedenin araştırılmasını gerektirir [1][2][3]. Başvurmanız gereken durumlar yazının son iki bölümünde listelenmiştir.",
+      "Bu belirtiler tanı koydurmaz; yalnız çocuğun muayene edilmesi gerektiğini gösterir. Hekim; çocukluk çağı eklem iltihabını (artrit), kemik ya da eklem enfeksiyonunu, yorgunluk (stres) kırığını ya da fark edilmemiş bir kırığı, kalça sorunlarını ve daha seyrek olarak tümörleri ya da lösemiyi ayırt etmek için öykü, muayene ve gerekirse tetkikten yararlanır [2].",
+      "Kemik tümörlerinde ağrı sürekli olabilir ya da gelip gidebilir, geceleri artabilir; ele gelen bir şişlik ve hareket güçlüğü de eşlik edebilir [4]. Ayrıntılar [[bone-tumour|Kemik tümörleri]] yazısındadır."
+     ]
+    },
+    {
+     "h": "Hekim nasıl değerlendirir?",
+     "p": [
+      "Büyüme ağrısı için bir test ya da film yoktur; tanı öykü ve muayeneyle, başka nedenler dışlanarak konur [2][3]. Öykü tipikse ve muayene normalse kan tetkiki ya da film çoğu zaman gerekmez [2][3].",
+      "Hekim ağrının yerini, zamanını ve sıklığını, ateş ya da kilo kaybı gibi genel belirtileri sorar; yürüyüşe, eklemlerin hareketine, şişliğe ve hassasiyete bakar [2]. Öykü alışılmışın dışındaysa ya da muayenede bir bulgu varsa film ve kan tetkikleri istenebilir [2].",
+      "Büyüme ağrısının tanımı konusunda çalışmalar arasında uzlaşı yok denecek kadar azdır; bir derlemenin yazarları, hekimlerin tedavi kararlarında yalnız bu tanıya dayanmaması gerektiğini yazar [5]. Bu yüzden tanı, tipik tabloya uyup uymadığına ve uyarı belirtilerinin yokluğuna bakılarak konur [2]. Gece bacaklarda rahatsızlık ve hareket ettirme isteğiyle giden huzursuz bacak sendromu da büyüme ağrısıyla karışabilir [2]."
+     ]
+    },
+    {
+     "h": "Evde ne iyi gelir?",
+     "p": [
+      "Büyüme ağrısı çoğu zaman ergenliğe kadar tedavisiz geçer; bu iyi huylu seyri bilmek ailenin kaygısını azaltabilir [2]. Önerilen önlemler şunlardır [1][2][3]:"
+     ],
+     "list": [
+      "Çocuğun bacaklarını nazikçe ovmak",
+      "Ağrılı bölgeye üzeri örtülmüş bir sıcak su torbası ya da sıcak kompres koymak",
+      "Ağrı kesici gerekiyorsa çocuğa uygun olanı ve miktarını eczacınıza ya da hekiminize sormak",
+      "16 yaşından küçük çocuğa, hekim önermedikçe aspirin vermemek"
+     ],
+     "after": [
+      "Germe egzersizleri de denenmiştir: uyluk ön ve arka kasları ile baldır kaslarının düzenli gerildiği küçük bir çalışmada ağrı atakları azalmıştır [2][3]. Bu, körlemesiz tek bir çalışmaya dayanan, kesinliği sınırlı bir bulgudur [3]. Vitamin ve mineral takviyelerinin büyüme ağrısında işe yaradığı gösterilmemiştir; bir derleme bunları kanıtsız tedaviler arasında sayar [3]."
+     ]
+    },
+    {
+     "h": "Beklemeden başvurmanız gerekenler",
+     "p": [
+      "Şu durumlarda çocuğunuzu hekime gösterin [1][2][4]:"
+     ],
+     "list": [
+      "Ağrı hep tek bacakta, hep aynı noktada ya da tek bir eklemde (diz, ayak bileği gibi) ise",
+      "Ağrı sabah da sürüyorsa ya da yürürken, oynarken ortaya çıkıyorsa",
+      "Ağrı sürekliyse ya da geceden geceye kötüleşiyorsa",
+      "Ağrı yüzünden çocuk topallıyorsa",
+      "Bacaklarda döküntü, şişlik ya da açıklanamayan morluk, ya da kemikte ele gelen bir şişlik varsa",
+      "Bacak ağrısına ateş eşlik ediyorsa",
+      "Çocuk alışılmadık biçimde yorgun ya da uykuluysa, iştahsızsa, kilo veriyorsa, gece terliyorsa ya da solgunsa"
+     ]
+    },
+    {
+     "h": "Ne zaman acil servise gidilmeli?",
+     "p": [
+      "Şu durumlarda acil servise başvurun [6]:"
+     ],
+     "list": [
+      "Kalçada, uylukta ya da dizde ani ağrı başladıysa",
+      "Çocuk bacağının üzerine hiç basamıyorsa",
+      "Bacağın şekli değişmiş ya da tuhaf bir açıyla duruyorsa",
+      "Çocuk kendini genel olarak hasta hissediyorsa ve yüksek ateşle birlikte üşüme ya da titreme varsa",
+      "Topallayan çocuğun yakınmaları kötüleşiyorsa"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Büyüme ağrısı kaç yaşında olur, ne zaman geçer?",
+     "a": "Büyüme ağrısı çoğunlukla 3–12 yaş arasındaki çocuklarda görülür [1]. Yakınmalar aylar ya da yıllar boyunca gelip gidebilir ve çoğu zaman ergenliğe kadar kendiliğinden geçer [1][2]."
+    },
+    {
+     "q": "Büyüme ağrısı gece uyandırır mı?",
+     "a": "Uyandırabilir; büyüme ağrısı olan çocukların birçoğu bacak ağrısıyla uyanır [2]. Büyüme ağrısını düşündüren, şu özelliklerin birlikte bulunmasıdır: ağrı iki bacaktadır, hep aynı noktada değildir, sabaha geçer, gündüz çocuk olağan hâlindedir ve ağrı zamanla şiddetlenmez [1][2][3]. Biri eksikse, sabaha geçse bile çocuğunuzu hekime gösterin [2][4]."
+    },
+    {
+     "q": "Tek bacakta olan ağrı büyüme ağrısı olabilir mi?",
+     "a": "Büyüme ağrısı çoğunlukla iki bacaktadır; tek bacakta olduğu da bildirilmiştir, ama bu durumda başka nedenler daha güçlü düşünülür [2]. Tek bacakta, hep aynı noktada ya da bir eklemde olan ağrıda çocuğunuzu hekime gösterin [1][2][3]."
+    },
+    {
+     "q": "Büyüme ağrısı için kan tahlili ya da film gerekir mi?",
+     "a": "Öykü tipikse ve muayene normalse çoğu zaman gerekmez [2][3]. Öykü alışılmışın dışındaysa, genel belirtiler varsa ya da muayenede bir bulgu saptanırsa hekim tetkik isteyebilir [2]."
+    },
+    {
+     "q": "Büyüme ağrısında hangi doktora gidilir?",
+     "a": "İlk değerlendirmeyi çocuğunuzu izleyen hekim, çocuk hekimi ya da aile hekimi yapabilir [1]. Hekim gerekirse film ya da kan tetkiki ister ve ilgili uzmanlığa yönlendirir [2]."
+    }
+   ],
+   "note": "Bu yazı genel bir özettir; tanı ve tedavi kararı, çocuğunuzu muayene eden hekimin değerlendirmesiyle verilir."
+  },
+  "en": {
+   "slug": "growing-pains",
+   "title": "My child's legs hurt at night: is it growing pains?",
+   "description": "Do your child's legs hurt at night? The typical features of growing pains, the signs that do not fit, and when to see a doctor without waiting.",
+   "summary": "Growing pains are a harmless leg pain that comes on in the evening or at night, mostly in children aged 3 to 12, and usually goes away by itself [1]. What suggests growing pains is the following features occurring together: the pain is in both legs, is not always in the same spot, is gone by morning, the child is their usual self during the day, and the pain does not get more severe over time [1][2][3]. If one of these features is missing, or if there is limping, swelling, fever, tiredness or weight loss, your child should be seen by a doctor even if the pain is gone by morning [1][2][4].",
+   "sections": [
+    {
+     "h": "What are growing pains?",
+     "p": [
+      "Growing pains is a name used for recurring pain in the legs in children, and it is mostly seen between the ages of 3 and 12 [1]. The pain is usually in both legs, in the muscles or around the joints, and feels like an ache or a throb [1]. It comes on in the evening or at night and is gone by morning [1]. The symptoms can come and go for months, or even years [1].",
+      "In the medical literature this picture is also referred to by names such as \"benign nocturnal limb pains of childhood\" [2]. Families call many kinds of leg pain in a child \"growing pains\"; yet the term describes a specific, benign pattern of pain [2]."
+     ]
+    },
+    {
+     "h": "How common are they?",
+     "p": [
+      "Growing pains are common in children [1][2]. The reported frequency varies widely from study to study; the main reasons are the lack of a shared definition and the fact that studies look at different age groups [2][3]. In a study of children aged 4 to 6 in Australia, growing pains were found in about 37 of every 100 children [2][3].",
+      "It is common for a close relative in the family to have growing pains too [2][3]. Growing pains are seen more often in active children, after days with a lot of sport, and in children whose joints are very flexible [1]."
+     ]
+    },
+    {
+     "h": "Do they have anything to do with growth?",
+     "p": [
+      "No link with the rate of growth has been shown; the ages at which the pain is most common do not coincide with the period when a child grows fastest [2]. According to the NHS (the UK's National Health Service), the cause is unknown, the pain is not caused by growing and it is not a sign of a serious problem [1].",
+      "There are various views on the cause, such as tiredness, a low pain threshold, and the posture of the feet and legs, but none has been proven [2][3]. For example, no link has been found between [[flat-foot|flat feet]] and growing pains [3]."
+     ]
+    },
+    {
+     "h": "Features that suggest growing pains",
+     "p": [
+      "What suggests growing pains is the following features occurring together: the pain is in both legs, is not always in the same spot, is gone by morning, the child is their usual self during the day, and the pain does not get more severe over time [1][2][3]. Features that often go with these are [2][3]:"
+     ],
+     "list": [
+      "The pain is most often felt in the calf, the front of the thigh, over the shin bone or behind the knee; it is in the muscles, not in the joint itself",
+      "It starts in the late afternoon, in the evening or at night; it lasts minutes or hours",
+      "Rubbing usually brings relief",
+      "The child has pain-free days and nights",
+      "The pain does not come on during play or sport, and does not make the child limp",
+      "The findings on examination are normal"
+     ],
+     "after": [
+      "Waking at night does not by itself rule out growing pains: many children with growing pains wake up with leg pain [2]. But the pain being gone by morning is not enough on its own. If the night pain is always in the same leg or the same spot, if it is getting worse from night to night, or if it comes with swelling, a lump or weight loss, your child should be examined even if the pain is gone by morning [2][4]."
+     ]
+    },
+    {
+     "h": "Which signs do not fit growing pains?",
+     "p": [
+      "If one of the features above is missing, the picture does not fit growing pains [2][3]. Pain that is in one leg, in a single joint or always in the same spot, that continues in the morning and during the day, that causes a limp, or that is seen together with general symptoms such as fever, tiredness or weight loss calls for another cause to be looked for [1][2][3]. The situations in which you should seek care are listed in the last two sections of this article.",
+      "These signs do not make a diagnosis; they only show that the child needs to be examined. The doctor uses the history, the examination and, where needed, tests to distinguish childhood joint inflammation (arthritis), bone or joint infection, a stress fracture or an unnoticed fracture, hip problems and, more rarely, tumours or leukaemia [2].",
+      "In bone tumours the pain may be constant or may come and go, and may get worse at night; a swelling that can be felt and difficulty moving may also be present [4]. The details are in the article [[bone-tumour|Bone tumours]]."
+     ]
+    },
+    {
+     "h": "How does the doctor assess it?",
+     "p": [
+      "There is no test or X-ray for growing pains; the diagnosis is made from the history and examination, by ruling out other causes [2][3]. If the history is typical and the examination is normal, blood tests or X-rays are usually not needed [2][3].",
+      "The doctor asks about the site, timing and frequency of the pain and about general symptoms such as fever or weight loss, and looks at the way the child walks, the movement of the joints, swelling and tenderness [2]. If the history is unusual or there is a finding on examination, X-rays and blood tests may be requested [2].",
+      "There is almost no agreement between studies on the definition of growing pains; the authors of one review write that doctors should not rely on this diagnosis alone in their treatment decisions [5]. For this reason the diagnosis is made by looking at whether the picture fits the typical pattern and at the absence of warning signs [2]. Restless legs syndrome, which involves discomfort in the legs at night and an urge to move them, can also be confused with growing pains [2]."
+     ]
+    },
+    {
+     "h": "What helps at home?",
+     "p": [
+      "Growing pains most often go away without treatment by adolescence; knowing this benign course can ease the family's worry [2]. The recommended measures are [1][2][3]:"
+     ],
+     "list": [
+      "Gently rubbing the child's legs",
+      "Placing a covered hot water bottle or a warm compress on the painful area",
+      "If a painkiller is needed, asking your pharmacist or doctor which one is suitable for the child and how much to give",
+      "Not giving aspirin to a child under 16 unless a doctor recommends it"
+     ],
+     "after": [
+      "Stretching exercises have also been tried: in a small study in which the muscles at the front and back of the thigh and the calf muscles were stretched regularly, episodes of pain decreased [2][3]. This is a finding of limited certainty, based on a single unblinded study [3]. Vitamin and mineral supplements have not been shown to work for growing pains; one review counts them among unfounded treatments [3]."
+     ]
+    },
+    {
+     "h": "When not to wait",
+     "p": [
+      "Take your child to a doctor in the following situations [1][2][4]:"
+     ],
+     "list": [
+      "The pain is always in one leg, always in the same spot, or in a single joint (such as the knee or ankle)",
+      "The pain continues in the morning too, or comes on while walking or playing",
+      "The pain is constant or is getting worse from night to night",
+      "The child is limping because of the pain",
+      "There is a rash, swelling or unexplained bruising on the legs, or a swelling over a bone that can be felt",
+      "The leg pain comes with a fever",
+      "The child is unusually tired or sleepy, has no appetite, is losing weight, sweats at night or is pale"
+     ]
+    },
+    {
+     "h": "When should you go to the emergency department?",
+     "p": [
+      "Go to the emergency department in the following situations [6]:"
+     ],
+     "list": [
+      "Sudden pain has started in the hip, thigh or knee",
+      "The child cannot put any weight on the leg",
+      "The leg has changed shape or is at an odd angle",
+      "The child feels generally unwell and has a high temperature together with chills or shivering",
+      "The symptoms of a child who is limping are getting worse"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "At what age do growing pains occur, and when do they stop?",
+     "a": "Growing pains are mostly seen in children aged 3 to 12 [1]. The symptoms can come and go for months or years and most often go away by themselves by adolescence [1][2]."
+    },
+    {
+     "q": "Do growing pains wake a child at night?",
+     "a": "They can; many children with growing pains wake up with leg pain [2]. What suggests growing pains is the following features occurring together: the pain is in both legs, is not always in the same spot, is gone by morning, the child is their usual self during the day, and the pain does not get more severe over time [1][2][3]. If one is missing, take your child to a doctor even if the pain is gone by morning [2][4]."
+    },
+    {
+     "q": "Can pain in one leg be growing pains?",
+     "a": "Growing pains are mostly in both legs; pain in one leg has also been reported, but in that case other causes are considered more strongly [2]. For pain that is in one leg, always in the same spot or in one joint, take your child to a doctor [1][2][3]."
+    },
+    {
+     "q": "Are blood tests or X-rays needed for growing pains?",
+     "a": "If the history is typical and the examination is normal, usually not [2][3]. If the history is unusual, there are general symptoms or something is found on examination, the doctor may request tests [2]."
+    },
+    {
+     "q": "Which doctor should you see for growing pains?",
+     "a": "The first assessment can be made by the doctor who looks after your child, a paediatrician or a family doctor [1]. If needed, the doctor requests X-rays or blood tests and refers to the relevant specialty [2]."
+    }
+   ],
+   "note": "This article is a general summary; diagnosis and treatment decisions are made by the doctor who examines your child."
+  },
+  "ru": {
+   "slug": "boli-rosta-u-detej",
+   "title": "У ребёнка по ночам болят ноги: это боли роста?",
+   "description": "У ребёнка по ночам болят ноги? Типичные признаки болей роста, симптомы, которые им не соответствуют, и когда без промедления показать ребёнка врачу.",
+   "summary": "Боли роста — это безвредная боль в ногах, которая появляется вечером или ночью, чаще всего у детей в возрасте 3–12 лет, и обычно проходит сама [1]. На боли роста указывает сочетание следующих признаков: боль в обеих ногах, не всегда в одном и том же месте, к утру проходит, днём ребёнок ведёт себя как обычно, и со временем боль не усиливается [1][2][3]. Если одного из этих признаков нет или если есть хромота, отёк, повышенная температура, слабость или потеря веса, ребёнка нужно показать врачу, даже если к утру боль проходит [1][2][4].",
+   "sections": [
+    {
+     "h": "Что такое боли роста?",
+     "p": [
+      "Боли роста — это название повторяющейся боли в ногах у детей; чаще всего она встречается в возрасте 3–12 лет [1]. Боль обычно ощущается в обеих ногах, в мышцах или около суставов, как ноющая или пульсирующая [1]. Она появляется вечером или ночью и к утру проходит [1]. Жалобы могут появляться и исчезать на протяжении месяцев и даже лет [1].",
+      "В медицинской литературе это состояние называют также, например, «доброкачественными ночными болями в ногах у детей» [2]. Родители называют «болями роста» самые разные боли в ногах у ребёнка; между тем этот термин обозначает определённую, доброкачественную картину боли [2]."
+     ]
+    },
+    {
+     "h": "Насколько часто они встречаются?",
+     "p": [
+      "Боли роста часто встречаются у детей [1][2]. Сообщаемая частота сильно различается от исследования к исследованию; главные причины — отсутствие общего определения и то, что исследования охватывают разные возрастные группы [2][3]. В исследовании, проведённом в Австралии среди детей 4–6 лет, боли роста обнаружены примерно у 37 из каждых 100 детей [2][3].",
+      "Часто боли роста есть и у кого-то из близких родственников [2][3]. Боли роста чаще встречаются у подвижных детей, после дней с большой спортивной нагрузкой и у детей с очень гибкими суставами [1]."
+     ]
+    },
+    {
+     "h": "Связаны ли они с ростом?",
+     "p": [
+      "Связь со скоростью роста не показана; возраст, в котором боль встречается чаще всего, не совпадает с периодом самого быстрого роста ребёнка [2]. По данным Национальной службы здравоохранения Великобритании (NHS), причина неизвестна, боль не вызвана ростом и не является признаком серьёзной проблемы [1].",
+      "О причине существуют разные предположения — усталость, низкий болевой порог, особенности постановки стоп и ног, — но ни одно из них не доказано [2][3]. Например, связь между [[flat-foot|плоскостопием]] и болями роста не обнаружена [3]."
+     ]
+    },
+    {
+     "h": "Признаки, указывающие на боли роста",
+     "p": [
+      "На боли роста указывает сочетание следующих признаков: боль в обеих ногах, не всегда в одном и том же месте, к утру проходит, днём ребёнок ведёт себя как обычно, и со временем боль не усиливается [1][2][3]. Их часто сопровождают следующие особенности [2][3]:"
+     ],
+     "list": [
+      "Боль чаще всего ощущается в икрах, по передней поверхности бедра, на голени (над большеберцовой костью) или под коленом; она в мышцах, а не в самом суставе",
+      "Начинается ближе к вечеру, вечером или ночью; длится минуты или часы",
+      "Растирание чаще всего приносит облегчение",
+      "У ребёнка бывают дни и ночи без боли",
+      "Боль не появляется во время игры или занятий спортом и не заставляет ребёнка хромать",
+      "При осмотре отклонений нет"
+     ],
+     "after": [
+      "Ночные пробуждения сами по себе не исключают боли роста: многие дети с болями роста просыпаются от боли в ногах [2]. Но одного того, что к утру боль проходит, недостаточно. Если ночная боль всегда в одной и той же ноге или в одном и том же месте, если она усиливается от ночи к ночи или сопровождается отёком, уплотнением либо потерей веса, ребёнка нужно осмотреть, даже если к утру боль проходит [2][4]."
+     ]
+    },
+    {
+     "h": "Какие симптомы не соответствуют болям роста?",
+     "p": [
+      "Если одного из перечисленных выше признаков нет, картина не соответствует болям роста [2][3]. Если боль в одной ноге, в одном суставе или всегда в одном и том же месте, если она сохраняется утром и днём, вызывает хромоту или сочетается с общими симптомами, такими как повышенная температура, слабость, потеря веса, нужно искать другую причину [1][2][3]. Ситуации, в которых следует обратиться к врачу, перечислены в двух последних разделах статьи.",
+      "Эти симптомы не позволяют поставить диагноз; они лишь показывают, что ребёнка нужно осмотреть. Врач опирается на расспрос, осмотр и при необходимости обследования, чтобы отличить воспаление суставов у детей (артрит), инфекцию кости или сустава, усталостный (стрессовый) перелом или незамеченный перелом, заболевания тазобедренного сустава и, реже, опухоли или лейкоз [2].",
+      "При опухолях костей боль может быть постоянной или появляться и проходить, может усиливаться по ночам; возможны также прощупываемая припухлость и затруднение движений [4]. Подробнее — в статье «[[bone-tumour|Опухоли костей]]»."
+     ]
+    },
+    {
+     "h": "Как оценивает врач?",
+     "p": [
+      "Анализа или снимка для выявления болей роста не существует; диагноз ставится по расспросу и осмотру, путём исключения других причин [2][3]. Если история типична, а при осмотре отклонений нет, анализ крови или рентген чаще всего не нужны [2][3].",
+      "Врач спрашивает о месте, времени и частоте боли, об общих симптомах, таких как повышенная температура или потеря веса; оценивает походку, движения в суставах, отёк и болезненность [2]. Если история необычна или при осмотре есть отклонение, могут быть назначены рентген и анализы крови [2].",
+      "Согласия между исследованиями в определении болей роста почти нет; авторы одного обзора пишут, что врачам не следует опираться только на этот диагноз при решениях о лечении [5]. Поэтому диагноз ставится с учётом того, соответствует ли картина типичной и отсутствуют ли тревожные признаки [2]. С болями роста можно спутать и синдром беспокойных ног, при котором ночью возникают неприятные ощущения в ногах и желание ими двигать [2]."
+     ]
+    },
+    {
+     "h": "Что помогает дома?",
+     "p": [
+      "Боли роста чаще всего проходят без лечения к подростковому возрасту; знание об этом доброкачественном течении может уменьшить тревогу семьи [2]. Рекомендуемые меры таковы [1][2][3]:"
+     ],
+     "list": [
+      "Мягко растирать ноги ребёнка",
+      "Прикладывать к больному месту обёрнутую грелку или тёплый компресс",
+      "Если нужно обезболивающее — спросить у фармацевта или врача, какое подходит ребёнку и в каком количестве",
+      "Не давать аспирин ребёнку младше 16 лет, если его не рекомендовал врач"
+     ],
+     "after": [
+      "Пробовали и упражнения на растяжку: в небольшом исследовании, где регулярно растягивали мышцы передней и задней поверхности бедра и икроножные мышцы, приступов боли стало меньше [2][3]. Это результат ограниченной достоверности, основанный на единственном исследовании без ослепления [3]. Не показано, что витаминные и минеральные добавки помогают при болях роста; один обзор относит их к необоснованным методам лечения [3]."
+     ]
+    },
+    {
+     "h": "Когда обращаться без промедления",
+     "p": [
+      "Покажите ребёнка врачу в следующих случаях [1][2][4]:"
+     ],
+     "list": [
+      "Боль всегда в одной ноге, всегда в одном и том же месте или в одном суставе (например, в колене или голеностопе)",
+      "Боль сохраняется и утром либо появляется при ходьбе, во время игры",
+      "Боль постоянная или усиливается от ночи к ночи",
+      "Из-за боли ребёнок хромает",
+      "На ногах есть сыпь, отёк или необъяснимые синяки либо прощупываемая припухлость на кости",
+      "Боль в ногах сопровождается повышенной температурой",
+      "Ребёнок необычно утомлён или сонлив, у него нет аппетита, он теряет вес, потеет по ночам или бледен"
+     ]
+    },
+    {
+     "h": "Когда нужно обращаться в отделение неотложной помощи?",
+     "p": [
+      "В следующих случаях обратитесь в отделение неотложной помощи [6]:"
+     ],
+     "list": [
+      "Внезапно появилась боль в тазобедренном суставе, бедре или колене",
+      "Ребёнок совсем не может наступить на ногу",
+      "Нога изменила форму или находится под странным углом",
+      "Ребёнок в целом плохо себя чувствует, и у него высокая температура с ознобом или дрожью",
+      "У хромающего ребёнка жалобы усиливаются"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "В каком возрасте бывают боли роста и когда они проходят?",
+     "a": "Боли роста чаще всего встречаются у детей в возрасте 3–12 лет [1]. Жалобы могут появляться и исчезать на протяжении месяцев или лет и чаще всего проходят сами к подростковому возрасту [1][2]."
+    },
+    {
+     "q": "Могут ли боли роста будить ребёнка ночью?",
+     "a": "Могут; многие дети с болями роста просыпаются от боли в ногах [2]. На боли роста указывает сочетание следующих признаков: боль в обеих ногах, не всегда в одном и том же месте, к утру проходит, днём ребёнок ведёт себя как обычно, и со временем боль не усиливается [1][2][3]. Если одного из них нет, покажите ребёнка врачу, даже если к утру боль проходит [2][4]."
+    },
+    {
+     "q": "Может ли боль в одной ноге быть болью роста?",
+     "a": "Боли роста чаще всего бывают в обеих ногах; описана и боль в одной ноге, но в этом случае с большей настороженностью рассматривают другие причины [2]. При боли в одной ноге, всегда в одном и том же месте или в одном суставе покажите ребёнка врачу [1][2][3]."
+    },
+    {
+     "q": "Нужны ли при болях роста анализ крови или рентген?",
+     "a": "Если история типична, а при осмотре отклонений нет, чаще всего не нужны [2][3]. Если история необычна, есть общие симптомы или при осмотре обнаружено отклонение, врач может назначить обследование [2]."
+    },
+    {
+     "q": "К какому врачу обращаться при болях роста?",
+     "a": "Первичную оценку может провести врач, который наблюдает вашего ребёнка, педиатр или семейный врач [1]. При необходимости врач назначает рентген или анализ крови и направляет к профильному специалисту [2]."
+    }
+   ],
+   "note": "Этот текст — общий обзор; решение о диагнозе и лечении принимается на основании оценки врача, который осматривает вашего ребёнка."
+  },
+  "fa": {
+   "slug": "dard-roshd-koodakan",
+   "title": "پاهای کودکم شب‌ها درد می‌کند: آیا درد رشد است؟",
+   "description": "پاهای کودکتان شب‌ها درد می‌کند؟ ویژگی‌های معمول درد رشد، نشانه‌هایی که با آن جور نیست و اینکه چه زمانی باید بدون انتظار به پزشک مراجعه کرد.",
+   "summary": "درد رشد دردی بی‌خطر در پاهاست که بیشتر در کودکان ۳ تا ۱۲ ساله، عصر یا شب می‌آید و معمولاً خودبه‌خود برطرف می‌شود [1]. آنچه درد رشد را مطرح می‌کند، وجود هم‌زمان این ویژگی‌هاست: درد در هر دو پاست، همیشه در یک نقطه نیست، تا صبح برطرف می‌شود، کودک در طول روز حال عادی خود را دارد و درد با گذشت زمان شدیدتر نمی‌شود [1][2][3]. اگر یکی از این ویژگی‌ها وجود ندارد یا لنگیدن، تورم، تب، بی‌حالی یا کاهش وزن دیده می‌شود، حتی اگر درد تا صبح برطرف شود باید کودک را به پزشک نشان داد [1][2][4].",
+   "sections": [
+    {
+     "h": "درد رشد چیست؟",
+     "p": [
+      "درد رشد نامی است که برای درد تکرارشوندهٔ پاها در کودکان به کار می‌رود و بیشتر بین ۳ تا ۱۲ سالگی دیده می‌شود [1]. درد معمولاً در هر دو پا، در عضلات یا اطراف مفاصل و به شکل دردی مبهم یا ضربان‌دار است [1]. عصر یا شب می‌آید و تا صبح برطرف می‌شود [1]. این ناراحتی ممکن است ماه‌ها و حتی سال‌ها بیاید و برود [1].",
+      "در متون پزشکی از این حالت با نام‌هایی مانند «درد شبانهٔ خوش‌خیم پا در کودکی» نیز یاد می‌شود [2]. خانواده‌ها به بسیاری از دردهای پا در کودک «درد رشد» می‌گویند؛ حال آنکه این اصطلاح الگوی مشخص و خوش‌خیمی از درد را توصیف می‌کند [2]."
+     ]
+    },
+    {
+     "h": "چقدر شایع است؟",
+     "p": [
+      "درد رشد در کودکان شایع است [1][2]. شیوع گزارش‌شده از مطالعه‌ای به مطالعهٔ دیگر بسیار فرق می‌کند؛ دلیل اصلی آن نبودِ تعریف مشترک و این است که مطالعات گروه‌های سنی متفاوتی را بررسی می‌کنند [2][3]. در مطالعه‌ای در استرالیا روی کودکان ۴ تا ۶ ساله، تقریباً در ۳۷ نفر از هر ۱۰۰ کودک درد رشد یافت شد [2][3].",
+      "وجود درد رشد در یکی از بستگان نزدیک خانواده نیز شایع است [2][3]. درد رشد در کودکان پرتحرک، پس از روزهایی که ورزش زیاد بوده و در کودکانی که مفاصل بسیار انعطاف‌پذیر دارند بیشتر دیده می‌شود [1]."
+     ]
+    },
+    {
+     "h": "آیا به رشد ربطی دارد؟",
+     "p": [
+      "ارتباطی با سرعت رشد نشان داده نشده است؛ سن‌هایی که درد در آن‌ها شایع‌تر است با دوره‌ای که کودک سریع‌ترین رشد را دارد هم‌پوشانی ندارد [2]. به گفتهٔ نظام سلامت ملی بریتانیا (NHS)، علت آن ناشناخته است، از رشد ناشی نمی‌شود و نشانهٔ مشکلی جدی نیست [1].",
+      "دربارهٔ علت آن دیدگاه‌های گوناگونی مانند خستگی، پایین بودن آستانهٔ درد و وضعیت قرارگیری کف پا و پاها مطرح است، اما هیچ‌کدام ثابت نشده است [2][3]. برای نمونه، ارتباطی میان [[flat-foot|صافی کف پا]] و درد رشد یافت نشده است [3]."
+     ]
+    },
+    {
+     "h": "ویژگی‌هایی که درد رشد را مطرح می‌کند",
+     "p": [
+      "آنچه درد رشد را مطرح می‌کند، وجود هم‌زمان این ویژگی‌هاست: درد در هر دو پاست، همیشه در یک نقطه نیست، تا صبح برطرف می‌شود، کودک در طول روز حال عادی خود را دارد و درد با گذشت زمان شدیدتر نمی‌شود [1][2][3]. ویژگی‌هایی که اغلب با این‌ها همراه است چنین است [2][3]:"
+     ],
+     "list": [
+      "درد بیشتر در پشت ساق پا، جلوی ران، روی استخوان ساق (درشت‌نی) یا پشت زانو حس می‌شود؛ در عضلات است، نه در خودِ مفصل",
+      "اواخر بعدازظهر، عصر یا شب شروع می‌شود؛ چند دقیقه یا چند ساعت طول می‌کشد",
+      "ماساژ دادن بیشتر وقت‌ها درد را آرام می‌کند",
+      "کودک روزها و شب‌های بدون درد هم دارد",
+      "درد هنگام بازی یا ورزش نمی‌آید و کودک را لنگ نمی‌کند",
+      "یافته‌های معاینه طبیعی است"
+     ],
+     "after": [
+      "بیدار شدن در شب به‌تنهایی درد رشد را رد نمی‌کند: بسیاری از کودکان مبتلا به درد رشد با درد پا از خواب بیدار می‌شوند [2]. اما برطرف شدن درد تا صبح به‌تنهایی کافی نیست. اگر درد شبانه همیشه در یک پا یا در یک نقطه است، شب به شب بدتر می‌شود یا با تورم، توده یا کاهش وزن همراه است، حتی اگر تا صبح برطرف شود باید کودک معاینه شود [2][4]."
+     ]
+    },
+    {
+     "h": "کدام نشانه‌ها با درد رشد جور نیست؟",
+     "p": [
+      "اگر یکی از ویژگی‌های بالا وجود نداشته باشد، این حالت با درد رشد جور نیست [2][3]. اینکه درد در یک پا، در یک مفصل یا همیشه در یک نقطه باشد، صبح و در طول روز هم ادامه یابد، کودک را لنگ کند یا با نشانه‌های عمومی مانند تب، بی‌حالی و کاهش وزن همراه باشد، بررسی علت دیگری را لازم می‌کند [1][2][3]. مواردی که باید مراجعه کنید در دو بخش پایانی این نوشته فهرست شده است.",
+      "این نشانه‌ها تشخیص را مشخص نمی‌کند؛ فقط نشان می‌دهد که کودک باید معاینه شود. پزشک برای افتراق التهاب مفصل در کودکان (آرتریت)، عفونت استخوان یا مفصل، شکستگی ناشی از خستگی (استرسی) یا شکستگی‌ای که کسی متوجه آن نشده، مشکلات مفصل لگن و با شیوع کمتر، تومورها یا لوسمی، از شرح حال، معاینه و در صورت نیاز بررسی‌های تشخیصی کمک می‌گیرد [2].",
+      "در تومورهای استخوان درد ممکن است دائمی باشد یا بیاید و برود و شب‌ها بیشتر شود؛ تورمی که با دست حس می‌شود و دشواری در حرکت نیز ممکن است همراه آن باشد [4]. جزئیات در نوشتهٔ «[[bone-tumour|تومورهای استخوان]]» آمده است."
+     ]
+    },
+    {
+     "h": "پزشک چگونه ارزیابی می‌کند؟",
+     "p": [
+      "برای درد رشد آزمایش یا عکسی وجود ندارد؛ تشخیص با شرح حال و معاینه و با رد کردن علت‌های دیگر داده می‌شود [2][3]. اگر شرح حال با الگوی معمول جور باشد و معاینه طبیعی باشد، آزمایش خون یا عکس رادیولوژی بیشتر وقت‌ها لازم نیست [2][3].",
+      "پزشک دربارهٔ محل، زمان و دفعات درد و نشانه‌های عمومی مانند تب یا کاهش وزن می‌پرسد؛ راه رفتن، حرکت مفاصل، تورم و حساسیت به لمس را بررسی می‌کند [2]. اگر شرح حال غیرمعمول باشد یا در معاینه یافته‌ای وجود داشته باشد، ممکن است عکس رادیولوژی و آزمایش خون درخواست شود [2].",
+      "دربارهٔ تعریف درد رشد تقریباً هیچ توافقی میان مطالعات وجود ندارد؛ نویسندگان یک مرور می‌نویسند که پزشکان نباید در تصمیم‌های درمانی فقط بر این تشخیص تکیه کنند [5]. به همین دلیل، تشخیص با توجه به جور بودن یا نبودن حالت کودک با الگوی معمول و نبودِ نشانه‌های هشدار داده می‌شود [2]. سندرم پاهای بی‌قرار که با ناراحتی شبانه در پاها و میل به تکان دادن آن‌ها همراه است نیز ممکن است با درد رشد اشتباه شود [2]."
+     ]
+    },
+    {
+     "h": "در خانه چه چیزی کمک می‌کند؟",
+     "p": [
+      "درد رشد بیشتر وقت‌ها تا نوجوانی بدون درمان برطرف می‌شود؛ دانستن این سیر خوش‌خیم می‌تواند نگرانی خانواده را کم کند [2]. اقدام‌های توصیه‌شده این‌هاست [1][2][3]:"
+     ],
+     "list": [
+      "ماساژ ملایم پاهای کودک",
+      "گذاشتن کیسهٔ آب گرمِ روکش‌دار یا کمپرس گرم روی ناحیهٔ دردناک",
+      "اگر مسکن لازم است، پرسیدن از داروساز یا پزشک که کدام برای کودک مناسب است و چه مقدار",
+      "ندادن آسپرین به کودک زیر ۱۶ سال، مگر به توصیهٔ پزشک"
+     ],
+     "after": [
+      "تمرین‌های کششی نیز آزموده شده است: در مطالعه‌ای کوچک که در آن عضلات جلو و پشت ران و عضلات پشت ساق پا به‌طور منظم کشیده می‌شد، حمله‌های درد کمتر شد [2][3]. این یافته‌ای با قطعیت محدود است که بر یک مطالعهٔ واحدِ بدون کورسازی تکیه دارد [3]. نشان داده نشده که مکمل‌های ویتامین و مواد معدنی در درد رشد مؤثر باشند؛ یک مرور آن‌ها را در شمار درمان‌های بی‌پشتوانه می‌آورد [3]."
+     ]
+    },
+    {
+     "h": "چه زمانی نباید منتظر ماند",
+     "p": [
+      "در این موارد کودک خود را به پزشک نشان دهید [1][2][4]:"
+     ],
+     "list": [
+      "اگر درد همیشه در یک پا، همیشه در یک نقطه یا در یک مفصل (مانند زانو یا مچ پا) است",
+      "اگر درد صبح هم ادامه دارد یا هنگام راه رفتن و بازی پیدا می‌شود",
+      "اگر درد دائمی است یا شب به شب بدتر می‌شود",
+      "اگر کودک به‌خاطر درد می‌لنگد",
+      "اگر در پاها بثورات پوستی، تورم یا کبودی بی‌دلیل، یا روی استخوان تورمی که با دست حس می‌شود وجود دارد",
+      "اگر درد پا با تب همراه است",
+      "اگر کودک به‌طور غیرعادی خسته یا خواب‌آلود است، بی‌اشتهاست، وزن کم می‌کند، شب‌ها عرق می‌کند یا رنگ‌پریده است"
+     ]
+    },
+    {
+     "h": "چه زمانی باید به اورژانس مراجعه کرد؟",
+     "p": [
+      "در این موارد به اورژانس مراجعه کنید [6]:"
+     ],
+     "list": [
+      "اگر درد ناگهانی در لگن، ران یا زانو شروع شده است",
+      "اگر کودک اصلاً نمی‌تواند روی پایش وزن بگذارد",
+      "اگر شکل پا تغییر کرده یا با زاویه‌ای غیرعادی قرار گرفته است",
+      "اگر کودک به‌طور کلی احساس بیماری می‌کند و تب بالا همراه با احساس سرما یا لرز دارد",
+      "اگر ناراحتی‌های کودکی که می‌لنگد رو به بدتر شدن است"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "درد رشد در چه سنی دیده می‌شود و کی برطرف می‌شود؟",
+     "a": "درد رشد بیشتر در کودکان ۳ تا ۱۲ ساله دیده می‌شود [1]. این ناراحتی ممکن است ماه‌ها یا سال‌ها بیاید و برود و بیشتر وقت‌ها تا نوجوانی خودبه‌خود برطرف می‌شود [1][2]."
+    },
+    {
+     "q": "آیا درد رشد کودک را شب از خواب بیدار می‌کند؟",
+     "a": "ممکن است بیدار کند؛ بسیاری از کودکان مبتلا به درد رشد با درد پا از خواب بیدار می‌شوند [2]. آنچه درد رشد را مطرح می‌کند، وجود هم‌زمان این ویژگی‌هاست: درد در هر دو پاست، همیشه در یک نقطه نیست، تا صبح برطرف می‌شود، کودک در طول روز حال عادی خود را دارد و درد با گذشت زمان شدیدتر نمی‌شود [1][2][3]. اگر یکی از آن‌ها وجود ندارد، حتی اگر درد تا صبح برطرف شود کودک خود را به پزشک نشان دهید [2][4]."
+    },
+    {
+     "q": "آیا درد یک پا می‌تواند درد رشد باشد؟",
+     "a": "درد رشد بیشتر در هر دو پاست؛ درد در یک پا هم گزارش شده است، اما در این حالت علت‌های دیگر جدی‌تر در نظر گرفته می‌شود [2]. در دردی که در یک پا، همیشه در یک نقطه یا در یک مفصل است، کودک خود را به پزشک نشان دهید [1][2][3]."
+    },
+    {
+     "q": "آیا برای درد رشد آزمایش خون یا عکس رادیولوژی لازم است؟",
+     "a": "اگر شرح حال با الگوی معمول جور باشد و معاینه طبیعی باشد، بیشتر وقت‌ها لازم نیست [2][3]. اگر شرح حال غیرمعمول باشد، نشانه‌های عمومی وجود داشته باشد یا در معاینه یافته‌ای دیده شود، پزشک ممکن است بررسی بیشتری درخواست کند [2]."
+    },
+    {
+     "q": "برای درد رشد به کدام پزشک مراجعه کنیم؟",
+     "a": "ارزیابی اولیه را پزشکی که کودک شما را زیر نظر دارد، پزشک کودکان یا پزشک خانواده می‌تواند انجام دهد [1]. پزشک در صورت نیاز عکس رادیولوژی یا آزمایش خون درخواست می‌کند و به تخصص مربوط ارجاع می‌دهد [2]."
+    }
+   ],
+   "note": "این نوشته یک خلاصهٔ کلی است؛ تصمیم دربارهٔ تشخیص و درمان با ارزیابی پزشکی که کودک شما را معاینه می‌کند گرفته می‌شود."
+  }
+ }
+}
