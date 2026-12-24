@@ -1,7 +1,7 @@
 {
  "id": "carpal-tunnel",
  "area": "el-bilek",
- "updated": "2026-10-03",
+ "updated": "2026-12-24",
  "reviewer": "gurhan",
  "reviewed": true,
  "sources": [
@@ -119,7 +119,7 @@
    "faq": [
     {
      "q": "Elde uyuşmanın en sık nedeni karpal tünel mi?",
-     "a": "Başparmak, işaret ve orta parmakta, geceleri artan uyuşma varsa en sık neden budur. Başka sinir sorunları da benzer yakınma verebildiği için muayene, gerekirse sinir iletim testi önemlidir [1][2]."
+     "a": "Başparmak, işaret ve orta parmakta, geceleri artan uyuşma varsa akla önce karpal tünel sendromu gelir. Başka sinir sorunları da benzer yakınma verebildiği için muayene, gerekirse sinir iletim testi önemlidir [1][2]."
     },
     {
      "q": "Kendiliğinden geçer mi?",
@@ -216,7 +216,7 @@
    "faq": [
     {
      "q": "Is carpal tunnel the commonest cause of numb hands?",
-     "a": "If numbness is in the thumb, index and middle fingers and is worse at night, it is the commonest cause. Other nerve problems can give similar symptoms, so examination and, if needed, a nerve conduction test matter [1][2]."
+     "a": "If numbness is in the thumb, index and middle fingers and is worse at night, carpal tunnel syndrome is the first thing to consider. Other nerve problems can give similar symptoms, so examination and, if needed, a nerve conduction test matter [1][2]."
     },
     {
      "q": "Does it go away by itself?",
@@ -313,7 +313,7 @@
    "faq": [
     {
      "q": "Самая частая причина онемения кисти — синдром запястного канала?",
-     "a": "Если онемение в большом, указательном и среднем пальцах усиливается по ночам, то самая частая причина — именно он. Похожие жалобы могут давать и другие проблемы с нервами, поэтому важен осмотр, а при необходимости — исследование проводимости нерва [1][2]."
+     "a": "Если онемение в большом, указательном и среднем пальцах усиливается по ночам, в первую очередь думают о синдроме запястного канала. Похожие жалобы могут давать и другие проблемы с нервами, поэтому важен осмотр, а при необходимости — исследование проводимости нерва [1][2]."
     },
     {
      "q": "Проходит ли он сам?",
@@ -410,7 +410,7 @@
    "faq": [
     {
      "q": "آیا شایع‌ترین علت بی‌حسی دست، تونل کارپ است؟",
-     "a": "اگر بی‌حسی در انگشت شست، اشاره و میانی باشد و شب‌ها بیشتر شود، شایع‌ترین علت همین است. چون مشکلات عصبی دیگر هم می‌توانند ناراحتی مشابهی ایجاد کنند، معاینه و در صورت نیاز آزمون هدایت عصبی اهمیت دارد [1][2]."
+     "a": "اگر بی‌حسی در انگشت شست، اشاره و میانی باشد و شب‌ها بیشتر شود، نخست سندرم تونل کارپ به ذهن می‌آید. چون مشکلات عصبی دیگر هم می‌توانند ناراحتی مشابهی ایجاد کنند، معاینه و در صورت نیاز آزمون هدایت عصبی اهمیت دارد [1][2]."
     },
     {
      "q": "آیا خودبه‌خود خوب می‌شود؟",

@@ -1,7 +1,7 @@
 {
  "id": "hand-numbness",
  "area": "el-bilek",
- "updated": "2026-10-04",
+ "updated": "2026-12-24",
  "reviewer": "gurhan",
  "reviewed": true,
  "sources": [
@@ -36,16 +36,22 @@
    "year": "n.d."
   },
   {
-   "title": "Peripheral neuropathy - Causes",
+   "title": "Peripheral neuropathy",
    "publisher": "NHS (nhs.uk)",
-   "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/causes/",
-   "year": "2022"
+   "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/",
+   "year": "2026"
   },
   {
    "title": "Symptoms of a stroke",
    "publisher": "NHS (nhs.uk)",
    "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
    "year": "2024"
+  },
+  {
+   "title": "Often atypical? The distribution of sensory disturbance in carpal tunnel syndrome",
+   "publisher": "Annals of the Royal College of Surgeons of England (Clark D, et al.)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21929918/",
+   "year": "2011"
   }
  ],
  "i18n": {
@@ -53,7 +59,7 @@
    "slug": "el-uyusmasi-parmak-uyusmasi-neden-olur",
    "title": "El ve parmak uyuşması: neden olur, ne iyi gelir, kime gidilir?",
    "description": "El uyuşması, parmak uyuşması ve elde karıncalanma neden olur, neyin belirtisi? Gece uyuşması, serçe parmak uyuşması, ne iyi gelir, hangi doktora gidilir?",
-   "summary": "Kolun üzerine yatmak gibi bir basıyla ortaya çıkan uyuşma birkaç dakika sürer ve bası kalkınca genellikle geçer; sürekli olan ya da tekrarlayan el ve parmak uyuşması ise değerlendirilmelidir [1]. Hangi parmakların uyuştuğu nedeni düşündürür: başparmak, işaret ve orta parmakta, özellikle geceleri olan uyuşma bilekte median sinirin sıkışmasını (karpal tünel sendromu) [2][3], serçe ve yüzük parmağındaki uyuşma dirsekte ulnar sinirin sıkışmasını [4], boyundan kola yayılan ağrıyla birlikte olan uyuşma boyunda bir sinir kökünün sıkışmasını [5], ellerde ve ayaklarda birlikte olan uyuşma ise şeker hastalığı gibi genel bir nedeni akla getirir [1][6]. Aniden başlayan ve yüzde sarkma, konuşma bozukluğu ya da vücudun bir yarısında güçsüzlükle birlikte olan uyuşma inme belirtisi olabilir; hemen acil yardım çağrılmalıdır [7].",
+   "summary": "Kolun üzerine yatmak gibi bir basıyla ortaya çıkan uyuşma birkaç dakika sürer ve bası kalkınca genellikle geçer; sürekli olan ya da tekrarlayan el ve parmak uyuşması ise değerlendirilmelidir [1]. Hangi parmakların uyuştuğu nedeni düşündürür: başparmak, işaret ve orta parmakta, özellikle geceleri olan uyuşma bilekte median sinirin sıkışmasını (karpal tünel sendromu) [2][3], serçe parmaktaki ve yüzük parmağının serçe tarafındaki uyuşma dirsekte ulnar sinirin sıkışmasını [4], boyundan kola yayılan ağrıyla birlikte olan uyuşma boyunda bir sinir kökünün sıkışmasını [5], ellerde ve ayaklarda birlikte olan uyuşma ise şeker hastalığı gibi genel bir nedeni akla getirir [1][6]. Aniden başlayan ve yüzde sarkma, konuşma bozukluğu ya da vücudun bir yarısında güçsüzlükle birlikte olan uyuşma inme belirtisi olabilir; hemen acil yardım çağrılmalıdır [7].",
    "sections": [
     {
      "h": "El ve parmak uyuşması neden olur?",
@@ -66,7 +72,7 @@
       "Dirsekte ulnar sinirin sıkışması (kubital tünel sendromu) [4]",
       "Boyunda bir sinir kökünün sıkışması (servikal radikülopati) [1][5]",
       "Şeker hastalığı (diyabet) [1][6]",
-      "B12 vitamini ya da başka vitaminlerin düşüklüğü, uzun süreli aşırı alkol kullanımı, tiroid bezinin az çalışması ve bazı ilaçlar [1][6]",
+      "B12 vitamini düşüklüğü, uzun süreli aşırı alkol kullanımı ve bazı ilaçlar [1][6]",
       "Bir yaralanma ya da hastalıktan sonra gelişen sinir hasarı [1]"
      ]
     },
@@ -95,7 +101,8 @@
      "h": "Serçe parmak uyuşması: dirsekte ulnar sinir sıkışması",
      "p": [
       "Ulnar sinir, dirseğin iç yanındaki kemik çıkıntının arkasında dar bir tünelden (kubital tünel) geçer; burada üzerini örten koruyucu doku azdır ve dirsek büküldüğünde sinir hem gerilir hem sıkışır [4].",
-      "Yüzük ve serçe parmakta uyuşma ve karıncalanma sık görülen belirtilerdir; çoğu zaman gelip gider ve dirsek bükülüyken daha sık ortaya çıkar [4]. Daha ağır olgularda kavrama zayıflar; sıkışma şiddetli ya da uzun süreliyse elde kas erimesi gelişebilir ve bu erime geri döndürülemez [4]. Bu yüzden yakınma şiddetliyse ya da daha hafif olsa bile altı haftadan uzun sürüyorsa hekime başvurmak önemlidir [4]."
+      "Yüzük ve serçe parmakta uyuşma ve karıncalanma sık görülen belirtilerdir; çoğu zaman gelip gider ve dirsek bükülüyken daha sık ortaya çıkar [4]. Daha ağır olgularda kavrama zayıflar; sıkışma şiddetli ya da uzun süreliyse elde kas erimesi gelişebilir ve bu erime geri döndürülemez [4]. Bu yüzden yakınma şiddetliyse ya da daha hafif olsa bile altı haftadan uzun sürüyorsa hekime başvurmak önemlidir [4].",
+      "Serçe parmaktaki uyuşma her zaman dirsekten kaynaklanmaz. Karpal tünel sendromu olan 64 hastanın incelendiği bir çalışmada his bozukluğu işaret parmağında hastaların %94'ünde, serçe parmakta ise %39'unda bulunmuştur [8]. Bu yüzden uyuşan parmaklar yol gösterir ama tek başına tanı koydurmaz."
      ]
     },
     {
@@ -108,8 +115,8 @@
     {
      "h": "Şeker hastalığı, vitamin eksikliği ve diğer genel nedenler",
      "p": [
-      "Ellerde ve ayaklarda uyuşma, karıncalanma ya da ağrı şeker hastalığında görülebilir [1]. İngiltere Ulusal Sağlık Hizmeti'ne (NHS) göre uçlardaki sinirlerin hasarının (periferik nöropati) Birleşik Krallık'taki en sık nedeni diyabettir [6].",
-      "Diğer nedenler arasında B12 vitamini ya da başka vitaminlerin düşüklüğü, yıllarca süren aşırı alkol kullanımı, tiroid bezinin az çalışması ve bazı ilaçlar sayılır [6]. Bu nedenlerde sorun elde ya da bilekte değildir; değerlendirme iç hastalıkları ya da nöroloji gibi ilgili dallarca yapılır ve tedavi nedene göre belirlenir [1]."
+      "Ellerde ve ayaklarda uyuşma, karıncalanma ya da ağrı şeker hastalığında görülebilir [1]. İngiltere Ulusal Sağlık Hizmeti'ne (NHS) göre uçlardaki sinirlerin hasarının (periferik nöropati) en sık nedeni diyabettir [6].",
+      "Diğer nedenler arasında B12 vitamini düşüklüğü, yıllarca süren aşırı alkol kullanımı ve bazı ilaçlar sayılır [6]. Bu nedenlerde sorun elde ya da bilekte değildir; değerlendirme iç hastalıkları ya da nöroloji gibi ilgili dallarca yapılır ve tedavi nedene göre belirlenir [1]."
      ]
     },
     {
@@ -176,7 +183,7 @@
    "slug": "hand-numbness-tingling-fingers-causes",
    "title": "Numbness and tingling in the hand and fingers: causes, what helps, who to see",
    "description": "Why do your hand and fingers go numb or tingle? Numbness at night, a numb little finger, carpal tunnel, what helps, which doctor to see and when it is urgent.",
-   "summary": "Numbness brought on by pressure, such as lying on your arm, lasts a few minutes and usually stops once the pressure is taken off; numbness in the hand and fingers that is constant or keeps coming back should be assessed [1]. Which fingers go numb points to the cause: numbness in the thumb, index and middle fingers, especially at night, suggests compression of the median nerve at the wrist (carpal tunnel syndrome) [2][3]; numbness in the little and ring fingers suggests compression of the ulnar nerve at the elbow [4]; numbness together with pain travelling from the neck down the arm suggests a trapped nerve root in the neck [5]; and numbness in both the hands and the feet suggests a general cause such as diabetes [1][6]. Numbness that starts suddenly together with drooping of the face, a change in speech or weakness down one side of the body can be a sign of a stroke; emergency help should be called at once [7].",
+   "summary": "Numbness brought on by pressure, such as lying on your arm, lasts a few minutes and usually stops once the pressure is taken off; numbness in the hand and fingers that is constant or keeps coming back should be assessed [1]. Which fingers go numb points to the cause: numbness in the thumb, index and middle fingers, especially at night, suggests compression of the median nerve at the wrist (carpal tunnel syndrome) [2][3]; numbness in the little finger and the little-finger side of the ring finger suggests compression of the ulnar nerve at the elbow [4]; numbness together with pain travelling from the neck down the arm suggests a trapped nerve root in the neck [5]; and numbness in both the hands and the feet suggests a general cause such as diabetes [1][6]. Numbness that starts suddenly together with drooping of the face, a change in speech or weakness down one side of the body can be a sign of a stroke; emergency help should be called at once [7].",
    "sections": [
     {
      "h": "What causes numbness in the hand and fingers?",
@@ -189,7 +196,7 @@
       "Compression of the ulnar nerve at the elbow (cubital tunnel syndrome) [4]",
       "A trapped nerve root in the neck (cervical radiculopathy) [1][5]",
       "Diabetes [1][6]",
-      "Low levels of vitamin B12 or other vitamins, heavy drinking over a long period, an underactive thyroid gland and some medicines [1][6]",
+      "Low levels of vitamin B12, heavy drinking over a long period and some medicines [1][6]",
       "Nerve damage after an injury or illness [1]"
      ]
     },
@@ -218,7 +225,8 @@
      "h": "A numb little finger: compression of the ulnar nerve at the elbow",
      "p": [
       "The ulnar nerve passes through a narrow tunnel (the cubital tunnel) behind the bony bump on the inner side of the elbow; there is little protective tissue over it there, and when the elbow is bent the nerve is both stretched and compressed [4].",
-      "Numbness and tingling in the ring finger and little finger are common symptoms; they often come and go and happen more often when the elbow is bent [4]. In more severe cases the grip weakens; if the compression is severe or long-standing, muscle wasting can develop in the hand, and this wasting cannot be reversed [4]. It is therefore important to see a doctor if the symptoms are severe, or if they are less severe but have lasted more than six weeks [4]."
+      "Numbness and tingling in the ring finger and little finger are common symptoms; they often come and go and happen more often when the elbow is bent [4]. In more severe cases the grip weakens; if the compression is severe or long-standing, muscle wasting can develop in the hand, and this wasting cannot be reversed [4]. It is therefore important to see a doctor if the symptoms are severe, or if they are less severe but have lasted more than six weeks [4].",
+      "Numbness in the little finger does not always come from the elbow. In a study of 64 patients with carpal tunnel syndrome, disturbed sensation was present in the index finger in 94% of patients and in the little finger in 39% [8]. The fingers that go numb are therefore a guide, not a diagnosis on their own."
      ]
     },
     {
@@ -231,8 +239,8 @@
     {
      "h": "Diabetes, vitamin deficiency and other general causes",
      "p": [
-      "Numbness, tingling or pain in the hands and feet can be seen in diabetes [1]. According to the UK National Health Service (NHS), diabetes is the most common cause in the United Kingdom of damage to the nerves in the extremities (peripheral neuropathy) [6].",
-      "Other causes include low levels of vitamin B12 or other vitamins, excessive drinking for years, an underactive thyroid gland and some medicines [6]. With these causes the problem is not in the hand or wrist; assessment is carried out by the relevant specialties, such as internal medicine or neurology, and treatment depends on the cause [1]."
+      "Numbness, tingling or pain in the hands and feet can be seen in diabetes [1]. According to the UK National Health Service (NHS), diabetes is the most common cause of damage to the nerves in the extremities (peripheral neuropathy) [6].",
+      "Other causes include low levels of vitamin B12, excessive drinking for years and some medicines [6]. With these causes the problem is not in the hand or wrist; assessment is carried out by the relevant specialties, such as internal medicine or neurology, and treatment depends on the cause [1]."
      ]
     },
     {
@@ -299,7 +307,7 @@
    "slug": "onemenie-ruk-i-paltsev-prichiny",
    "title": "Онемение рук и пальцев: причины, что помогает и к какому врачу обращаться",
    "description": "Почему немеют руки и пальцы? Онемение по ночам, онемение мизинца, покалывание в кисти: причины, что помогает, к какому врачу идти и когда это срочно.",
-   "summary": "Онемение, возникающее от давления, например если лежать на руке, длится несколько минут и обычно проходит, когда давление прекращается; постоянное или повторяющееся онемение кисти и пальцев требует оценки [1]. На причину указывает то, какие именно пальцы немеют: онемение большого, указательного и среднего пальцев, особенно по ночам, заставляет думать о сдавлении срединного нерва на запястье (синдром запястного канала) [2][3], онемение мизинца и безымянного пальца — о сдавлении локтевого нерва в области локтя [4], онемение вместе с болью, идущей от шеи в руку, — о сдавлении нервного корешка в шее [5], а онемение одновременно в кистях и стопах — об общей причине, например о сахарном диабете [1][6]. Онемение, которое началось внезапно и сопровождается опущением лица, нарушением речи или слабостью в одной половине тела, может быть признаком инсульта; нужно немедленно вызвать скорую помощь [7].",
+   "summary": "Онемение, возникающее от давления, например если лежать на руке, длится несколько минут и обычно проходит, когда давление прекращается; постоянное или повторяющееся онемение кисти и пальцев требует оценки [1]. На причину указывает то, какие именно пальцы немеют: онемение большого, указательного и среднего пальцев, особенно по ночам, заставляет думать о сдавлении срединного нерва на запястье (синдром запястного канала) [2][3], онемение мизинца и половины безымянного пальца со стороны мизинца — о сдавлении локтевого нерва в области локтя [4], онемение вместе с болью, идущей от шеи в руку, — о сдавлении нервного корешка в шее [5], а онемение одновременно в кистях и стопах — об общей причине, например о сахарном диабете [1][6]. Онемение, которое началось внезапно и сопровождается опущением лица, нарушением речи или слабостью в одной половине тела, может быть признаком инсульта; нужно немедленно вызвать скорую помощь [7].",
    "sections": [
     {
      "h": "Почему немеют кисть и пальцы?",
@@ -312,7 +320,7 @@
       "Сдавление локтевого нерва в области локтя (синдром кубитального канала) [4]",
       "Сдавление нервного корешка в шее (шейная радикулопатия) [1][5]",
       "Сахарный диабет [1][6]",
-      "Низкий уровень витамина B12 или других витаминов, длительное злоупотребление алкоголем, сниженная функция щитовидной железы и некоторые лекарства [1][6]",
+      "Низкий уровень витамина B12, длительное злоупотребление алкоголем и некоторые лекарства [1][6]",
       "Повреждение нерва после травмы или болезни [1]"
      ]
     },
@@ -341,7 +349,8 @@
      "h": "Онемение мизинца: сдавление локтевого нерва в области локтя",
      "p": [
       "Локтевой нерв проходит через узкий канал (кубитальный канал) позади костного выступа на внутренней стороне локтя; здесь его прикрывает мало защитной ткани, а при сгибании локтя нерв одновременно натягивается и сдавливается [4].",
-      "Частые симптомы — онемение и покалывание в безымянном пальце и мизинце; они нередко то появляются, то проходят и чаще возникают при согнутом локте [4]. В более тяжёлых случаях ослабевает хват; если сдавление сильное или существует давно, в кисти может развиться атрофия мышц, и эта атрофия необратима [4]. Поэтому важно обратиться к врачу, если жалобы выражены или если они менее выражены, но сохраняются дольше шести недель [4]."
+      "Частые симптомы — онемение и покалывание в безымянном пальце и мизинце; они нередко то появляются, то проходят и чаще возникают при согнутом локте [4]. В более тяжёлых случаях ослабевает хват; если сдавление сильное или существует давно, в кисти может развиться атрофия мышц, и эта атрофия необратима [4]. Поэтому важно обратиться к врачу, если жалобы выражены или если они менее выражены, но сохраняются дольше шести недель [4].",
+      "Онемение мизинца не всегда связано с локтем. В исследовании 64 пациентов с синдромом запястного канала нарушение чувствительности отмечалось в указательном пальце у 94% пациентов, а в мизинце — у 39% [8]. Поэтому то, какие пальцы немеют, служит ориентиром, но само по себе не позволяет поставить диагноз."
      ]
     },
     {
@@ -354,8 +363,8 @@
     {
      "h": "Сахарный диабет, дефицит витаминов и другие общие причины",
      "p": [
-      "Онемение, покалывание или боль в кистях и стопах могут встречаться при сахарном диабете [1]. По данным Национальной службы здравоохранения Великобритании (NHS), самая частая причина повреждения нервов в дальних отделах конечностей (периферической нейропатии) в Великобритании — диабет [6].",
-      "К другим причинам относятся низкий уровень витамина B12 или других витаминов, многолетнее злоупотребление алкоголем, сниженная функция щитовидной железы и некоторые лекарства [6]. При этих причинах проблема находится не в кисти и не в запястье; оценку проводят профильные специалисты, например терапевт или невролог, а лечение зависит от причины [1]."
+      "Онемение, покалывание или боль в кистях и стопах могут встречаться при сахарном диабете [1]. По данным Национальной службы здравоохранения Великобритании (NHS), самая частая причина повреждения нервов в дальних отделах конечностей (периферической нейропатии) — диабет [6].",
+      "К другим причинам относятся низкий уровень витамина B12, многолетнее злоупотребление алкоголем и некоторые лекарства [6]. При этих причинах проблема находится не в кисти и не в запястье; оценку проводят профильные специалисты, например терапевт или невролог, а лечение зависит от причины [1]."
      ]
     },
     {
@@ -422,7 +431,7 @@
    "slug": "bi-hessi-va-gezgez-dast-va-angoshtan",
    "title": "بی‌حسی و گزگز دست و انگشتان: علت چیست، چه چیزی کمک می‌کند، به کدام پزشک مراجعه شود؟",
    "description": "بی‌حسی، گزگز و خواب رفتن دست و انگشتان چه علتی دارد؟ بی‌حسی شبانهٔ دست، بی‌حسی انگشت کوچک، چه چیزی کمک می‌کند و به کدام پزشک باید مراجعه کرد؟",
-   "summary": "بی‌حسی‌ای که بر اثر فشار، مثلاً خوابیدن روی دست، ایجاد می‌شود چند دقیقه طول می‌کشد و معمولاً با برداشته شدن فشار برطرف می‌شود؛ اما بی‌حسی دست و انگشتان که دائمی است یا مدام تکرار می‌شود باید ارزیابی شود [1]. اینکه کدام انگشتان بی‌حس می‌شوند علت را مطرح می‌کند: بی‌حسی انگشت شست، اشاره و میانی، به‌ویژه شب‌ها، فشرده شدن عصب مدیان در مچ دست (سندرم تونل کارپ) را [2][3]، بی‌حسی انگشت کوچک و انگشت حلقه فشرده شدن عصب اولنار در آرنج را [4]، بی‌حسی همراه با دردی که از گردن به دست کشیده می‌شود فشرده شدن یک ریشهٔ عصبی در گردن را [5] و بی‌حسی هم‌زمان در دست‌ها و پاها علتی عمومی مانند دیابت را به ذهن می‌آورد [1][6]. بی‌حسی‌ای که ناگهان شروع شود و با افتادگی صورت، اختلال گفتار یا ضعف در یک نیمهٔ بدن همراه باشد ممکن است نشانهٔ سکتهٔ مغزی باشد؛ باید فوراً با اورژانس تماس گرفت [7].",
+   "summary": "بی‌حسی‌ای که بر اثر فشار، مثلاً خوابیدن روی دست، ایجاد می‌شود چند دقیقه طول می‌کشد و معمولاً با برداشته شدن فشار برطرف می‌شود؛ اما بی‌حسی دست و انگشتان که دائمی است یا مدام تکرار می‌شود باید ارزیابی شود [1]. اینکه کدام انگشتان بی‌حس می‌شوند علت را مطرح می‌کند: بی‌حسی انگشت شست، اشاره و میانی، به‌ویژه شب‌ها، فشرده شدن عصب مدیان در مچ دست (سندرم تونل کارپ) را [2][3]، بی‌حسی انگشت کوچک و نیمی از انگشت حلقه که به سمت انگشت کوچک است فشرده شدن عصب اولنار در آرنج را [4]، بی‌حسی همراه با دردی که از گردن به دست کشیده می‌شود فشرده شدن یک ریشهٔ عصبی در گردن را [5] و بی‌حسی هم‌زمان در دست‌ها و پاها علتی عمومی مانند دیابت را به ذهن می‌آورد [1][6]. بی‌حسی‌ای که ناگهان شروع شود و با افتادگی صورت، اختلال گفتار یا ضعف در یک نیمهٔ بدن همراه باشد ممکن است نشانهٔ سکتهٔ مغزی باشد؛ باید فوراً با اورژانس تماس گرفت [7].",
    "sections": [
     {
      "h": "بی‌حسی دست و انگشتان چرا ایجاد می‌شود؟",
@@ -435,7 +444,7 @@
       "فشرده شدن عصب اولنار در آرنج (سندرم تونل کوبیتال) [4]",
       "فشرده شدن یک ریشهٔ عصبی در گردن (رادیکولوپاتی گردنی) [1][5]",
       "دیابت [1][6]",
-      "پایین بودن ویتامین B12 یا ویتامین‌های دیگر، مصرف زیاد و طولانی‌مدت الکل، کم‌کاری غدهٔ تیروئید و برخی داروها [1][6]",
+      "پایین بودن ویتامین B12، مصرف زیاد و طولانی‌مدت الکل و برخی داروها [1][6]",
       "آسیب عصب پس از یک آسیب‌دیدگی یا بیماری [1]"
      ]
     },
@@ -464,7 +473,8 @@
      "h": "بی‌حسی انگشت کوچک: فشرده شدن عصب اولنار در آرنج",
      "p": [
       "عصب اولنار از تونلی باریک (تونل کوبیتال) در پشت برجستگی استخوانیِ سمت داخلی آرنج می‌گذرد؛ در اینجا بافت محافظ کمی روی آن را پوشانده است و با خم شدن آرنج، عصب هم کشیده و هم فشرده می‌شود [4].",
-      "بی‌حسی و گزگز در انگشت حلقه و انگشت کوچک از علائم شایع است؛ این علائم اغلب می‌آیند و می‌روند و وقتی آرنج خمیده است بیشتر پدید می‌آیند [4]. در موارد شدیدتر قدرت گرفتن اشیا کم می‌شود؛ اگر فشردگی شدید یا طولانی‌مدت باشد، ممکن است در دست تحلیل عضله ایجاد شود و این تحلیل برگشت‌پذیر نیست [4]. از این رو اگر ناراحتی شدید است، یا خفیف‌تر است اما بیش از شش هفته ادامه یافته، مراجعه به پزشک اهمیت دارد [4]."
+      "بی‌حسی و گزگز در انگشت حلقه و انگشت کوچک از علائم شایع است؛ این علائم اغلب می‌آیند و می‌روند و وقتی آرنج خمیده است بیشتر پدید می‌آیند [4]. در موارد شدیدتر قدرت گرفتن اشیا کم می‌شود؛ اگر فشردگی شدید یا طولانی‌مدت باشد، ممکن است در دست تحلیل عضله ایجاد شود و این تحلیل برگشت‌پذیر نیست [4]. از این رو اگر ناراحتی شدید است، یا خفیف‌تر است اما بیش از شش هفته ادامه یافته، مراجعه به پزشک اهمیت دارد [4].",
+      "بی‌حسی انگشت کوچک همیشه از آرنج ناشی نمی‌شود. در مطالعه‌ای روی ۶۴ بیمار مبتلا به سندرم تونل کارپ، اختلال حس در انگشت اشاره در ۹۴٪ و در انگشت کوچک در ۳۹٪ بیماران دیده شد [8]. بنابراین انگشتانی که بی‌حس می‌شوند راهنما هستند، اما به‌تنهایی برای تشخیص کافی نیستند."
      ]
     },
     {
@@ -477,8 +487,8 @@
     {
      "h": "دیابت، کمبود ویتامین و سایر علت‌های عمومی",
      "p": [
-      "بی‌حسی، گزگز یا درد در دست‌ها و پاها ممکن است در دیابت دیده شود [1]. به گفتهٔ خدمات ملی سلامت بریتانیا (NHS)، شایع‌ترین علت آسیب اعصابِ بخش‌های انتهایی اندام‌ها (نوروپاتی محیطی) در بریتانیا دیابت است [6].",
-      "از علت‌های دیگر می‌توان پایین بودن ویتامین B12 یا ویتامین‌های دیگر، مصرف زیاد الکل طی سال‌ها، کم‌کاری غدهٔ تیروئید و برخی داروها را نام برد [6]. در این علت‌ها مشکل در دست یا مچ نیست؛ ارزیابی را رشته‌های مرتبط مانند داخلی یا مغز و اعصاب انجام می‌دهند و درمان به علت بستگی دارد [1]."
+      "بی‌حسی، گزگز یا درد در دست‌ها و پاها ممکن است در دیابت دیده شود [1]. به گفتهٔ خدمات ملی سلامت بریتانیا (NHS)، شایع‌ترین علت آسیب اعصابِ بخش‌های انتهایی اندام‌ها (نوروپاتی محیطی) دیابت است [6].",
+      "از علت‌های دیگر می‌توان پایین بودن ویتامین B12، مصرف زیاد الکل طی سال‌ها و برخی داروها را نام برد [6]. در این علت‌ها مشکل در دست یا مچ نیست؛ ارزیابی را رشته‌های مرتبط مانند داخلی یا مغز و اعصاب انجام می‌دهند و درمان به علت بستگی دارد [1]."
      ]
     },
     {
