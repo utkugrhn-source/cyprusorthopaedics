@@ -1,7 +1,7 @@
 {
  "id": "tennis-elbow-clinic",
  "area": "omuz-dirsek",
- "updated": "2026-10-03",
+ "updated": "2026-12-25",
  "reviewer": "gurhan",
  "reviewed": true,
  "sources": [
@@ -40,6 +40,12 @@
    "publisher": "NHS (nhs.uk)",
    "url": "https://www.nhs.uk/conditions/arm-pain/",
    "year": "2024"
+  },
+  {
+   "title": "Persistent Tennis Elbow Symptoms Have Little Prognostic Value: A Systematic Review and Meta-analysis (Ikonen J, et al.)",
+   "publisher": "Clinical Orthopaedics and Related Research",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34874323/",
+   "year": "2022"
   }
  ],
  "i18n": {
@@ -53,7 +59,7 @@
      "h": "Tenisçi dirseği nedir?",
      "p": [
       "Bileği ve parmakları geriye kaldıran ön kol kasları, dirseğin dış tarafındaki kemik çıkıntıya (lateral epikondil) bir tendonla tutunur. En sık etkilenen yapı bu kaslardan birinin (ekstansör karpi radialis brevis) tendonudur [2].",
-      "Tekrarlayan zorlanma tendonun kemiğe yapıştığı yerde çok küçük yırtıklara yol açar ve ağrı ile hassasiyet doğar. Adı tenisten gelse de hastaların çoğu tenis oynamaz [1][2]."
+      "Tekrarlayan zorlanma tendonun kemiğe yapıştığı yerde çok küçük yırtıklara yol açar ve ağrı ile hassasiyet doğar. Adı tenisten gelse de tenis oynamayanlarda da sık görülür [1][2]."
      ]
     },
     {
@@ -72,7 +78,7 @@
     {
      "h": "Kimlerde ve neden olur?",
      "p": [
-      "Neden, bileği tekrar tekrar kavrama ve çevirme gerektiren işlerdir: uzun süre bilgisayar faresi kullanmak, dikiş dikmek, tornavida ya da fırça kullanmak ve raket sporları örnektir [1][2]. Boyacı, tesisatçı ve marangoz gibi elini yoğun kullanan meslekler daha sık etkilenir; hastalık en sık 30'lu ve 50'li yaşlarda görülür [1][2]."
+      "Neden, bileği tekrar tekrar kavrama ve çevirme gerektiren işlerdir: uzun süre bilgisayar faresi kullanmak, dikiş dikmek, tornavida ya da fırça kullanmak ve raket sporları örnektir [1][2]. Boyacı, tesisatçı ve marangoz gibi elini yoğun kullanan meslekler daha sık etkilenir; hastalık en sık 30–50 yaş arasında görülür [2]."
      ]
     },
     {
@@ -106,7 +112,7 @@
      "p": [
       "Uygun ameliyatsız tedaviye rağmen 6 ila 12 ay düzelmeyen yakınmalarda ameliyat değerlendirilebilir [1][2]. Ameliyatta hasarlı tendon dokusu temizlenir ve sağlıklı doku kemiğe yeniden tutturulur; işlem açık ya da artroskopik (kapalı) yapılabilir [2].",
       "Ameliyattan sonra kol kısa süre atelle korunur, ardından hareket egzersizleri başlar; güçlendirme yaklaşık iki ay sonra eklenir ve spora dönüş genellikle ameliyattan 4 ila 6 ay sonra mümkün olur [2].",
-      "Ameliyat olmayanlarda da tenisçi dirseği çoğu zaman birkaç haftalık istirahatle geçer; ancak bazı kişilerde yakınmalar bir yıldan uzun sürebilir, bu yüzden sabırlı olmak ve programı düzenli sürdürmek önemlidir [1]."
+      "Ameliyat olmayanlarda da tenisçi dirseği çoğu kişide aylar içinde, genellikle bir yıl dolmadan düzelir [7]; ancak bazı kişilerde yakınmalar bir yıldan uzun sürebilir, bu yüzden sabırlı olmak ve programı düzenli sürdürmek önemlidir [1]."
      ]
     },
     {
@@ -126,7 +132,7 @@
    "faq": [
     {
      "q": "Tenisçi dirseği ne kadar sürede geçer?",
-     "a": "Çoğu kişide birkaç haftalık istirahat ve aktivite düzenlemesiyle düzelir; bazı hastalarda yakınmalar bir yıldan uzun sürebilir [1]."
+     "a": "Çoğu kişide aylar içinde, genellikle bir yıl dolmadan düzelir [7]; bazı hastalarda yakınmalar bir yıldan uzun sürebilir [1]."
     },
     {
      "q": "Kortizon iğnesi yaptırmalı mıyım?",
@@ -138,7 +144,7 @@
     },
     {
      "q": "Tenis oynamıyorum, neden bende oldu?",
-     "a": "Hastaların çoğu tenis oynamaz; bilgisayar kullanımı, tadilat işleri ya da el aletleri gibi bileği tekrar tekrar kavrama ve çevirme gerektiren işler aynı zorlanmaya yol açar [1][2]."
+     "a": "Tenis oynamayanlarda da sık görülür; bilgisayar kullanımı, tadilat işleri ya da el aletleri gibi bileği tekrar tekrar kavrama ve çevirme gerektiren işler aynı zorlanmaya yol açar [1][2]."
     },
     {
      "q": "Tenisçi dirseği bandı işe yarar mı?",
@@ -157,7 +163,7 @@
      "h": "What is tennis elbow?",
      "p": [
       "The forearm muscles that lift the wrist and fingers backwards attach by a tendon to the bony bump on the outer side of the elbow (the lateral epicondyle). The tendon of one of these muscles (extensor carpi radialis brevis) is the structure most often affected [2].",
-      "Repeated strain causes tiny tears where the tendon joins the bone, leading to pain and tenderness. Despite the name, most people who get it do not play tennis [1][2]."
+      "Repeated strain causes tiny tears where the tendon joins the bone, leading to pain and tenderness. Despite the name, it is also common in people who do not play tennis [1][2]."
      ]
     },
     {
@@ -176,7 +182,7 @@
     {
      "h": "Who gets it, and why?",
      "p": [
-      "The cause is work that needs repeated gripping and turning of the wrist: long periods of using a computer mouse, sewing, using a screwdriver or brush, and racket sports are examples [1][2]. People in hand-intensive jobs such as painters, plumbers and carpenters are affected more often, and it is commonest in the 30s and 50s [1][2]."
+      "The cause is work that needs repeated gripping and turning of the wrist: long periods of using a computer mouse, sewing, using a screwdriver or brush, and racket sports are examples [1][2]. People in hand-intensive jobs such as painters, plumbers and carpenters are affected more often, and it is commonest between the ages of 30 and 50 [2]."
      ]
     },
     {
@@ -210,7 +216,7 @@
      "p": [
       "If symptoms have not settled after 6 to 12 months of appropriate non-surgical treatment, surgery can be considered [1][2]. In the operation the damaged tendon tissue is cleared and healthy tissue is reattached to the bone, using either an open or an arthroscopic (keyhole) approach [2].",
       "After surgery the arm is protected in a splint for a short time, then movement exercises begin; strengthening is added at about two months and return to sport is usually possible 4 to 6 months after the operation [2].",
-      "Without surgery too, tennis elbow often settles with a few weeks of rest, but in some people symptoms last more than a year, so patience and keeping up the treatment programme matter [1]."
+      "Even without surgery, tennis elbow settles in most people over a period of months, usually within a year [7], but in some people symptoms last more than a year, so patience and keeping up the treatment programme matter [1]."
      ]
     },
     {
@@ -230,7 +236,7 @@
    "faq": [
     {
      "q": "How long does tennis elbow take to go?",
-     "a": "In most people it settles with a few weeks of rest and activity changes; in some, symptoms last more than a year [1]."
+     "a": "In most people it settles over a period of months, usually within a year [7]; in some, symptoms last more than a year [1]."
     },
     {
      "q": "Should I have a steroid injection?",
@@ -242,7 +248,7 @@
     },
     {
      "q": "I do not play tennis, so why did I get it?",
-     "a": "Most people with it do not play tennis; jobs that need repeated gripping and turning of the wrist, such as computer use, renovation work or hand tools, cause the same strain [1][2]."
+     "a": "It is also common in people who do not play tennis; jobs that need repeated gripping and turning of the wrist, such as computer use, renovation work or hand tools, cause the same strain [1][2]."
     },
     {
      "q": "Does a tennis elbow strap help?",
@@ -261,7 +267,7 @@
      "h": "Что такое локоть теннисиста?",
      "p": [
       "Мышцы предплечья, разгибающие кисть и пальцы, прикрепляются сухожилием к костному выступу на наружной стороне локтя (латеральному надмыщелку). Чаще всего поражается сухожилие одной из этих мышц (короткого лучевого разгибателя запястья) [2].",
-      "Повторяющаяся перегрузка приводит к очень мелким надрывам в месте прикрепления сухожилия к кости, и возникают боль и болезненность при прикосновении. Хотя название происходит от тенниса, большинство пациентов в теннис не играют [1][2]."
+      "Повторяющаяся перегрузка приводит к очень мелким надрывам в месте прикрепления сухожилия к кости, и возникают боль и болезненность при прикосновении. Хотя название происходит от тенниса, он часто встречается и у тех, кто не играет в теннис [1][2]."
      ]
     },
     {
@@ -280,7 +286,7 @@
     {
      "h": "У кого и почему он возникает?",
      "p": [
-      "Причина — занятия, требующие многократного захвата и поворота кисти: примерами служат долгая работа с компьютерной мышью, шитьё, работа отвёрткой или кистью и ракеточные виды спорта [1][2]. Чаще страдают представители профессий, в которых интенсивно работают руками, — маляры, сантехники, плотники; чаще всего заболевание встречается у людей в возрасте от тридцати до сорока и от пятидесяти до шестидесяти лет [1][2]."
+      "Причина — занятия, требующие многократного захвата и поворота кисти: примерами служат долгая работа с компьютерной мышью, шитьё, работа отвёрткой или кистью и ракеточные виды спорта [1][2]. Чаще страдают представители профессий, в которых интенсивно работают руками, — маляры, сантехники, плотники; чаще всего заболевание встречается в возрасте от 30 до 50 лет [2]."
      ]
     },
     {
@@ -314,7 +320,7 @@
      "p": [
       "Если жалобы не проходят в течение 6–12 месяцев несмотря на надлежащее безоперационное лечение, может рассматриваться операция [1][2]. Во время операции повреждённую ткань сухожилия удаляют, а здоровую ткань заново фиксируют к кости; вмешательство может выполняться открытым или артроскопическим (закрытым) способом [2].",
       "После операции руку на короткое время защищают шиной, затем начинают упражнения на движение; укрепляющие упражнения добавляют примерно через два месяца, а возвращение к спорту обычно становится возможным через 4–6 месяцев после операции [2].",
-      "И без операции локоть теннисиста чаще всего проходит после нескольких недель покоя; однако у некоторых людей жалобы могут сохраняться дольше года, поэтому важно набраться терпения и регулярно выполнять программу [1]."
+      "И без операции локоть теннисиста у большинства людей проходит в течение нескольких месяцев, обычно до того, как пройдёт год [7]; однако у некоторых людей жалобы могут сохраняться дольше года, поэтому важно набраться терпения и регулярно выполнять программу [1]."
      ]
     },
     {
@@ -334,7 +340,7 @@
    "faq": [
     {
      "q": "За какое время проходит локоть теннисиста?",
-     "a": "У большинства людей он проходит после нескольких недель покоя и изменения нагрузки; у некоторых пациентов жалобы могут сохраняться дольше года [1]."
+     "a": "У большинства людей он проходит в течение нескольких месяцев, обычно до того, как пройдёт год [7]; у некоторых пациентов жалобы могут сохраняться дольше года [1]."
     },
     {
      "q": "Стоит ли мне делать укол кортизона?",
@@ -346,7 +352,7 @@
     },
     {
      "q": "Я не играю в теннис — почему это случилось со мной?",
-     "a": "Большинство пациентов в теннис не играют; к такой же перегрузке приводят занятия, требующие многократного захвата и поворота кисти, — работа за компьютером, ремонтные работы или работа ручным инструментом [1][2]."
+     "a": "Он часто встречается и у тех, кто не играет в теннис; к такой же перегрузке приводят занятия, требующие многократного захвата и поворота кисти, — работа за компьютером, ремонтные работы или работа ручным инструментом [1][2]."
     },
     {
      "q": "Помогает ли бандаж при локте теннисиста?",
@@ -365,7 +371,7 @@
      "h": "آرنج تنیس‌بازان چیست؟",
      "p": [
       "عضلات ساعد که مچ و انگشتان را به سمت عقب بالا می‌برند با یک تاندون به برجستگی استخوانی سمت بیرونی آرنج (اپی‌کندیل خارجی) می‌چسبند. ساختاری که بیشتر از همه درگیر می‌شود تاندون یکی از این عضلات (اکستانسور کارپی رادیالیس برویس) است [2].",
-      "فشار تکراری در محل چسبیدن تاندون به استخوان پارگی‌های بسیار ریزی ایجاد می‌کند و درد و حساسیت به لمس پدید می‌آید. هرچند نام آن از تنیس گرفته شده است، بیشتر بیماران تنیس بازی نمی‌کنند [1][2]."
+      "فشار تکراری در محل چسبیدن تاندون به استخوان پارگی‌های بسیار ریزی ایجاد می‌کند و درد و حساسیت به لمس پدید می‌آید. هرچند نام آن از تنیس گرفته شده است، در کسانی که تنیس بازی نمی‌کنند نیز شایع است [1][2]."
      ]
     },
     {
@@ -384,7 +390,7 @@
     {
      "h": "در چه کسانی و چرا ایجاد می‌شود؟",
      "p": [
-      "علت، کارهایی است که به گرفتن و چرخاندن مکرر مچ نیاز دارند: استفادهٔ طولانی از ماوس رایانه، خیاطی، کار با پیچ‌گوشتی یا قلم‌مو و ورزش‌های راکتی نمونه‌هایی از آن هستند [1][2]. صاحبان شغل‌هایی که در آن‌ها از دست زیاد استفاده می‌شود، مانند نقاش ساختمان، لوله‌کش و نجار، بیشتر درگیر می‌شوند؛ این بیماری بیشتر در سی‌وچند سالگی و پنجاه‌وچند سالگی دیده می‌شود [1][2]."
+      "علت، کارهایی است که به گرفتن و چرخاندن مکرر مچ نیاز دارند: استفادهٔ طولانی از ماوس رایانه، خیاطی، کار با پیچ‌گوشتی یا قلم‌مو و ورزش‌های راکتی نمونه‌هایی از آن هستند [1][2]. صاحبان شغل‌هایی که در آن‌ها از دست زیاد استفاده می‌شود، مانند نقاش ساختمان، لوله‌کش و نجار، بیشتر درگیر می‌شوند؛ این بیماری بیش از همه در سنین ۳۰ تا ۵۰ سال دیده می‌شود [2]."
      ]
     },
     {
@@ -418,7 +424,7 @@
      "p": [
       "در ناراحتی‌هایی که با وجود درمان غیرجراحی مناسب طی ۶ تا ۱۲ ماه بهتر نمی‌شوند، می‌توان جراحی را بررسی کرد [1][2]. در جراحی بافت آسیب‌دیدهٔ تاندون برداشته و بافت سالم دوباره به استخوان متصل می‌شود؛ این عمل را می‌توان به روش باز یا آرتروسکوپی (بسته) انجام داد [2].",
       "پس از جراحی دست برای مدت کوتاهی با آتل محافظت می‌شود و سپس تمرین‌های حرکتی آغاز می‌شود؛ تمرین‌های تقویتی حدود دو ماه بعد افزوده می‌شوند و بازگشت به ورزش معمولاً ۴ تا ۶ ماه پس از جراحی ممکن می‌شود [2].",
-      "در کسانی که جراحی نمی‌شوند نیز آرنج تنیس‌بازان بیشتر اوقات با چند هفته استراحت برطرف می‌شود؛ اما در برخی افراد ناراحتی‌ها ممکن است بیش از یک سال طول بکشد، از این رو صبور بودن و ادامهٔ منظم برنامه اهمیت دارد [1]."
+      "حتی بدون جراحی، علائم آرنج تنیس‌بازان در بیشتر افراد طی چند ماه و معمولاً پیش از پایان یک سال بهبود می‌یابد [7]؛ اما در برخی افراد ناراحتی‌ها ممکن است بیش از یک سال طول بکشد، از این رو صبور بودن و ادامهٔ منظم برنامه اهمیت دارد [1]."
      ]
     },
     {
@@ -438,7 +444,7 @@
    "faq": [
     {
      "q": "آرنج تنیس‌بازان در چه مدت خوب می‌شود؟",
-     "a": "در بیشتر افراد با چند هفته استراحت و تنظیم فعالیت بهتر می‌شود؛ در برخی بیماران ناراحتی‌ها ممکن است بیش از یک سال طول بکشد [1]."
+     "a": "در بیشتر افراد طی چند ماه و معمولاً پیش از پایان یک سال بهتر می‌شود [7]؛ در برخی بیماران ناراحتی‌ها ممکن است بیش از یک سال طول بکشد [1]."
     },
     {
      "q": "آیا باید تزریق کورتون انجام دهم؟",
@@ -450,7 +456,7 @@
     },
     {
      "q": "تنیس بازی نمی‌کنم؛ چرا دچار آن شده‌ام؟",
-     "a": "بیشتر بیماران تنیس بازی نمی‌کنند؛ کارهایی که به گرفتن و چرخاندن مکرر مچ نیاز دارند، مانند کار با رایانه، کارهای تعمیرات ساختمان یا ابزارهای دستی، همان فشار را ایجاد می‌کنند [1][2]."
+     "a": "در کسانی که تنیس بازی نمی‌کنند نیز شایع است؛ کارهایی که به گرفتن و چرخاندن مکرر مچ نیاز دارند، مانند کار با رایانه، کارهای تعمیرات ساختمان یا ابزارهای دستی، همان فشار را ایجاد می‌کنند [1][2]."
     },
     {
      "q": "آیا بند آرنج تنیس‌بازان مؤثر است؟",
