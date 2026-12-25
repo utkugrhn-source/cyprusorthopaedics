@@ -32,6 +32,7 @@ export const docName = (d: Doctor, lang: Lang) => (lang === "ru" || lang === "fa
 /** Academic title followed by the name. */
 export const docFull = (d: Doctor, lang: Lang) => `${d.title[lang]} ${docName(d, lang)}`;
 
+// Publication counts updated 25 Dec 2026: each doctor's CV list plus the articles published since, checked by DOI on Crossref.
 // Order: seniority by year of graduation from medical school (decided by Dr. Gürhan, 3 Oct 2026). Sources: each doctor's own CV (YÖKSİS export, Sept–Oct 2026), checked against PubMed.
 export const doctors: Doctor[] = [
   {
@@ -74,12 +75,15 @@ export const doctors: Doctor[] = [
       { y: "2022–", t: { tr: "Doçent", en: "Associate Professor", ru: "Доцент", fa: "دانشیار" }, s: { tr: "Girne Üniversitesi Tıp Fakültesi", en: "University of Kyrenia Faculty of Medicine", ru: "Медицинский факультет Университета Кирении", fa: "دانشکدهٔ پزشکی دانشگاه گیرنه" } },
     ],
     academic: {
-      tr: "Hakemli dergilerde 19 makale ve olgu sunumu. Çalışmaları kırık cerrahisi, çocuk kırıkları, kalça kırığı ve hasta bilgilendirme kaynaklarının niteliği üzerinedir. Springer’dan çıkan Knots in Orthopedic Surgery kitabı dahil dört kitapta bölüm yazarıdır; iki ortopedi başvuru kitabının Türkçe çevirisinde 12 bölümü çevirmiştir.",
-      en: "19 articles and case reports in peer-reviewed journals, on fracture surgery, children’s fractures, hip fracture and the quality of patient information sources. Chapter author in four books, including Knots in Orthopedic Surgery (Springer), and translator of 12 chapters in the Turkish editions of two orthopaedic reference books.",
-      ru: "19 статей и описаний клинических случаев в рецензируемых журналах. Работы посвящены хирургии переломов, переломам у детей, переломам проксимального отдела бедренной кости и качеству источников информации для пациентов. Автор глав в четырёх книгах, включая Knots in Orthopedic Surgery (Springer); перевёл 12 глав для турецких изданий двух справочных руководств по ортопедии.",
-      fa: "۱۹ مقاله و گزارش مورد در مجلات داوری‌شده. پژوهش‌های او دربارهٔ جراحی شکستگی، شکستگی‌های کودکان، شکستگی لگن (هیپ) و کیفیت منابع اطلاع‌رسانی به بیماران است. نویسندهٔ فصل در چهار کتاب، از جمله Knots in Orthopedic Surgery (انتشارات Springer)، است و ۱۲ فصل از ترجمهٔ ترکی دو کتاب مرجع ارتوپدی را ترجمه کرده است.",
+      tr: "Hakemli dergilerde 23 makale ve olgu sunumu. Çalışmaları kırık cerrahisi, çocuk kırıkları, kalça kırığı ve hasta bilgilendirme kaynaklarının niteliği üzerinedir. Springer’dan çıkan Knots in Orthopedic Surgery kitabı dahil dört kitapta bölüm yazarıdır; iki ortopedi başvuru kitabının Türkçe çevirisinde 12 bölümü çevirmiştir.",
+      en: "23 articles and case reports in peer-reviewed journals, on fracture surgery, children’s fractures, hip fracture and the quality of patient information sources. Chapter author in four books, including Knots in Orthopedic Surgery (Springer), and translator of 12 chapters in the Turkish editions of two orthopaedic reference books.",
+      ru: "23 статьи и описания клинических случаев в рецензируемых журналах. Работы посвящены хирургии переломов, переломам у детей, переломам проксимального отдела бедренной кости и качеству источников информации для пациентов. Автор глав в четырёх книгах, включая Knots in Orthopedic Surgery (Springer); перевёл 12 глав для турецких изданий двух справочных руководств по ортопедии.",
+      fa: "۲۳ مقاله و گزارش مورد در مجلات داوری‌شده. پژوهش‌های او دربارهٔ جراحی شکستگی، شکستگی‌های کودکان، شکستگی بخش فوقانی استخوان ران و کیفیت منابع اطلاع‌رسانی به بیماران است. نویسندهٔ فصل در چهار کتاب، از جمله Knots in Orthopedic Surgery (انتشارات Springer)، است و ۱۲ فصل از دو کتاب مرجع ارتوپدی را به ترکی ترجمه کرده است.",
     },
     pubs: [
+      { a: "Gürhan U, Umur FL, Sarı E, Kahve Y.", t: "Pre-visit artificial intelligence chatbot use and its recording by the treating physician in orthopedic outpatient consultations: A two-center paired patient-clinician survey.", j: "Int J Med Inform. 2027;224:106792.", doi: "10.1016/j.ijmedinf.2026.106792" },
+      { a: "Gürhan U, Sarı E, Umur FL, Kahve Y.", t: "Plate, crossed Kirschner wires or a cannulated lag screw for transverse metaphyseal Weber A lateral malleolar fractures: a finite element analysis under torsion and ligament loading in normal and osteoporotic bone.", j: "BMC Musculoskelet Disord. 2026. Published online 3 December 2026.", doi: "10.1186/s12891-026-10819-8" },
+      { a: "Sarı E, Umur FL, Gürhan U.", t: "Accuracy, reproducibility, and concordance of ChatGPT and Gemini on text-based questions from the Turkish Orthopaedics and Traumatology Board Examination: a multi-year comparative study.", j: "BMC Musculoskelet Disord. 2026. Published online 14 October 2026.", doi: "10.1186/s12891-026-10618-1" },
       { a: "Umur FL, Sarı E, Orhan S, Sürücü S, Yıldırım C.", t: "Dilemma of supra- or infrapatellar tibial nailing: anterior knee pain vs. intra-articular damage.", j: "Int J Clin Pract. 2022;2022:8220030.", doi: "10.1155/2022/8220030" },
       { a: "Sürücü S, Aydın M, Gürcan MB, Dağlar Ş, Umur FL.", t: "The effect of surgical technique on cognitive function in elderly patients with hip fractures: proximal femoral nailing versus hemiarthroplasty.", j: "Jt Dis Relat Surg. 2022;33(3):574-579.", doi: "10.52312/jdrs.2022.623" },
       { a: "Umur FL, Sürücü S.", t: "Association between increased elbow carrying angle and lateral epicondylitis.", j: "Cureus. 2022;14(3):e22981.", doi: "10.7759/cureus.22981" },
@@ -180,12 +184,15 @@ export const doctors: Doctor[] = [
       { y: "2026–", t: { tr: "Ortopedi ve Travmatoloji Uzmanı", en: "Orthopaedic and trauma surgeon", ru: "Ортопед-травматолог", fa: "متخصص ارتوپدی و تروماتولوژی" }, s: { tr: "Girne Üniversitesi, Dr. Suat Günsel Hastanesi", en: "University of Kyrenia, Dr. Suat Günsel Hospital", ru: "Университет Кирении, больница им. д-ра Суата Гюнселя", fa: "دانشگاه گیرنه، بیمارستان دکتر سوات گونسل" } },
     ],
     academic: {
-      tr: "Hakemli dergilerde 20’den fazla makale ve olgu sunumu. Çalışmaları diz artroskopisi ve bağ yaralanmaları, kırık iyileşmesi, pelvis görüntülemesi ve hasta bilgilendirme kaynaklarının niteliği üzerinedir.",
-      en: "More than 20 articles and case reports in peer-reviewed journals, on knee arthroscopy and ligament injury, fracture healing, pelvic imaging and the quality of patient information sources.",
-      ru: "Более 20 статей и описаний клинических случаев в рецензируемых журналах. Работы посвящены артроскопии коленного сустава и повреждениям связок, сращению переломов, визуализации таза и качеству источников информации для пациентов.",
-      fa: "بیش از ۲۰ مقاله و گزارش مورد در مجلات داوری‌شده. پژوهش‌های او دربارهٔ آرتروسکوپی زانو و آسیب‌های رباط، جوش‌خوردن شکستگی، تصویربرداری لگن و کیفیت منابع اطلاع‌رسانی به بیماران است.",
+      tr: "Hakemli dergilerde 24 makale ve olgu sunumu. Çalışmaları diz artroskopisi ve bağ yaralanmaları, kırık iyileşmesi, pelvis görüntülemesi ve hasta bilgilendirme kaynaklarının niteliği üzerinedir.",
+      en: "24 articles and case reports in peer-reviewed journals, on knee arthroscopy and ligament injury, fracture healing, pelvic imaging and the quality of patient information sources.",
+      ru: "24 статьи и описания клинических случаев в рецензируемых журналах. Работы посвящены артроскопии коленного сустава и повреждениям связок, сращению переломов, визуализации таза и качеству источников информации для пациентов.",
+      fa: "۲۴ مقاله و گزارش مورد در مجلات داوری‌شده. پژوهش‌های او دربارهٔ آرتروسکوپی زانو و آسیب‌های رباط، جوش‌خوردن شکستگی، تصویربرداری لگن و کیفیت منابع اطلاع‌رسانی به بیماران است.",
     },
     pubs: [
+      { a: "Sarı E, Umur FL, Gürhan U.", t: "Accuracy, reproducibility, and concordance of ChatGPT and Gemini on text-based questions from the Turkish Orthopaedics and Traumatology Board Examination: a multi-year comparative study.", j: "BMC Musculoskelet Disord. 2026. Published online 14 October 2026.", doi: "10.1186/s12891-026-10618-1" },
+      { a: "Gürhan U, Kahve Y, Sarı E, Umur FL, Surucu S, Evren H, Evren EÜ, Parvizi J.", t: "Antibiotic prophylaxis for open fractures reported orthopaedic practice and infectious diseases recommendations in Türkiye.", j: "Sci Rep. 2026. Published online 29 November 2026.", doi: "10.1038/s41598-026-83005-4" },
+      { a: "Gürhan U, Sarı E, Umur FL, Kahve Y.", t: "Plate, crossed Kirschner wires or a cannulated lag screw for transverse metaphyseal Weber A lateral malleolar fractures: a finite element analysis under torsion and ligament loading in normal and osteoporotic bone.", j: "BMC Musculoskelet Disord. 2026. Published online 3 December 2026.", doi: "10.1186/s12891-026-10819-8" },
       { a: "Sarı E, Yalçınozan M, Polat B, Özkayalar H.", t: "The effects of cryopreserved human amniotic membrane on fracture healing: animal study.", j: "Acta Orthop Traumatol Turc. 2019;53(6):485-489.", doi: "10.1016/j.aott.2019.08.004" },
       { a: "Polat AE, Polat B, Gürpınar T, Sarı E, Çarkçı E, Erler K.", t: "Tibial tubercle–trochlear groove (TT-TG) distance is a reliable measurement of increased rotational laxity in the knee with an anterior cruciate ligament injury.", j: "Knee. 2020;27(5):1601-1607.", doi: "10.1016/j.knee.2020.08.014" },
       { a: "Aydın D, Sarı E, Erler K.", t: "Computerised tomography analysis of pelvic inlet and outlet fluoroscopic view angles.", j: "Indian J Orthop. 2020;54(5):687-694.", doi: "10.1007/s43465-020-00169-5" },
@@ -279,12 +286,15 @@ export const doctors: Doctor[] = [
       { y: "2023–", t: { tr: "Yardımcı Doçent", en: "Assistant Professor", ru: "Ассистент-профессор", fa: "استادیار" }, s: { tr: "Girne Üniversitesi Tıp Fakültesi", en: "University of Kyrenia Faculty of Medicine", ru: "Медицинский факультет Университета Кирении", fa: "دانشکدهٔ پزشکی دانشگاه گیرنه" } },
     ],
     academic: {
-      tr: "Hakemli dergilerde 22 makale. Araştırma alanları üst ekstremite travması, yapay zekânın ortopedi pratiği ve eğitimindeki kullanımı ve Türk ortopedi literatürünün bibliyometrik analizidir. Sık Görülen El Travmalarına Yaklaşım (BİDGE, 2026) kitabının editörüdür.",
-      en: "22 articles in peer-reviewed journals. Research interests are upper-limb trauma, the use of artificial intelligence in orthopaedic practice and education, and bibliometric analysis of the Turkish orthopaedic literature. Editor of Sık Görülen El Travmalarına Yaklaşım (Approach to Common Hand Injuries; BİDGE, 2026).",
-      ru: "22 статьи в рецензируемых журналах. Области исследований: травмы верхней конечности, применение искусственного интеллекта в ортопедической практике и образовании, библиометрический анализ турецкой ортопедической литературы. Редактор книги Sık Görülen El Travmalarına Yaklaşım («Подход к частым травмам кисти»; BİDGE, 2026).",
-      fa: "۲۲ مقاله در مجلات داوری‌شده. زمینه‌های پژوهشی او آسیب‌های اندام فوقانی، کاربرد هوش مصنوعی در طبابت و آموزش ارتوپدی و تحلیل کتاب‌سنجی متون ارتوپدی ترکیه است. ویراستار کتاب Sık Görülen El Travmalarına Yaklaşım («رویکرد به آسیب‌های شایع دست»؛ BİDGE\u200F، ۲۰۲۶) است.",
+      tr: "Hakemli dergilerde 27 makale. Araştırma alanları üst ekstremite travması, yapay zekânın ortopedi pratiği ve eğitimindeki kullanımı ve Türk ortopedi literatürünün bibliyometrik analizidir. Sık Görülen El Travmalarına Yaklaşım (BİDGE, 2026) kitabının editörüdür. Aralık 2026’dan bu yana PLOS One dergisinde akademik editördür.",
+      en: "27 articles in peer-reviewed journals. Research interests are upper-limb trauma, the use of artificial intelligence in orthopaedic practice and education, and bibliometric analysis of the Turkish orthopaedic literature. Editor of Sık Görülen El Travmalarına Yaklaşım (Approach to Common Hand Injuries; BİDGE, 2026). Academic Editor for PLOS One since December 2026.",
+      ru: "27 статей в рецензируемых журналах. Области исследований: травмы верхней конечности, применение искусственного интеллекта в ортопедической практике и образовании, библиометрический анализ турецкой ортопедической литературы. Редактор книги Sık Görülen El Travmalarına Yaklaşım («Подход к частым травмам кисти»; BİDGE, 2026). С декабря 2026 года — академический редактор (Academic Editor) журнала PLOS One.",
+      fa: "۲۷ مقاله در مجلات داوری‌شده. زمینه‌های پژوهشی او آسیب‌های اندام فوقانی، کاربرد هوش مصنوعی در طبابت و آموزش ارتوپدی و تحلیل کتاب‌سنجی متون ارتوپدی ترکیه است. ویراستار کتاب Sık Görülen El Travmalarına Yaklaşım («رویکرد به آسیب‌های شایع دست»؛ BİDGE\u200F، ۲۰۲۶) است. از دسامبر ۲۰۲۶ دبیر علمی (Academic Editor) مجلهٔ PLOS One\u200F است.",
     },
     pubs: [
+      { a: "Gürhan U, Sarı E, Umur FL, Kahve Y.", t: "Plate, crossed Kirschner wires or a cannulated lag screw for transverse metaphyseal Weber A lateral malleolar fractures: a finite element analysis under torsion and ligament loading in normal and osteoporotic bone.", j: "BMC Musculoskelet Disord. 2026. Published online 3 December 2026.", doi: "10.1186/s12891-026-10819-8" },
+      { a: "Gürhan U, Kahve Y, Sarı E, Umur FL, Surucu S, Evren H, Evren EÜ, Parvizi J.", t: "Antibiotic prophylaxis for open fractures reported orthopaedic practice and infectious diseases recommendations in Türkiye.", j: "Sci Rep. 2026. Published online 29 November 2026.", doi: "10.1038/s41598-026-83005-4" },
+      { a: "Gürhan U, Umur FL, Sarı E, Kahve Y.", t: "Pre-visit artificial intelligence chatbot use and its recording by the treating physician in orthopedic outpatient consultations: A two-center paired patient-clinician survey.", j: "Int J Med Inform. 2027;224:106792.", doi: "10.1016/j.ijmedinf.2026.106792" },
       { a: "Gürhan U, Kahve Y, Sarı E, Umur FL.", t: "Composite graft survival in Allen zone II fingertip amputations: independent predictors of graft failure.", j: "Injury. 2026;57(10):113587.", doi: "10.1016/j.injury.2026.113587" },
       { a: "Kahve Y, Gürhan U, Ünal KO, Yavuz İA, Intizam M, Akıncı M.", t: "Four-corner arthrodesis in SNAC wrist: biomechanical and functional comparison of two fixation techniques.", j: "Arch Orthop Trauma Surg. 2025;145(1):387.", doi: "10.1007/s00402-025-05999-2" },
       { a: "Gürhan U, Kahve Y, Yavuz İA, Varol A, Erler K.", t: "Does electrocauterization of the matrix after the wedge resection of the toe-nail affect recurrence in discrete age groups differently?", j: "J Foot Ankle Surg. 2023;62(2):291-294.", doi: "10.1053/j.jfas.2022.08.002" },
@@ -292,10 +302,10 @@ export const doctors: Doctor[] = [
       { a: "Yavuz İA, Öken ÖF, Yıldırım AÖ, İnci F, Ceyhan E, Gürhan U.", t: "No effect of vancomycin powder to prevent infection in primary total knee arthroplasty: a retrospective review of 976 cases.", j: "Knee Surg Sports Traumatol Arthrosc. 2020;28(9):3055-3060.", doi: "10.1007/s00167-019-05778-8" },
     ],
     memberships: {
-      tr: ["TOTEK Yeterlik Belgesi (2021)", "Türk Ortopedi ve Travmatoloji Eğitim Konseyi (TOTEK) üyesi", "Kıbrıs Türk Tabipleri Odası üyesi"],
-      en: ["TOTEK board certification (2021)", "Member, Turkish Board of Orthopaedics and Traumatology (TOTEK)", "Member, Cyprus Turkish Medical Chamber"],
-      ru: ["Сертификат TOTEK (2021)", "Член Турецкого совета по ортопедии и травматологии (TOTEK)", "Член Кипрско-турецкой медицинской ассоциации"],
-      fa: ["گواهی بورد TOTEK\u200F (۲۰۲۱)", "عضو بورد ارتوپدی و تروماتولوژی ترکیه (TOTEK)", "عضو انجمن پزشکی ترک‌های قبرس"],
+      tr: ["TOTEK Yeterlik Belgesi (2021)", "Türk Ortopedi ve Travmatoloji Eğitim Konseyi (TOTEK) üyesi", "Kıbrıs Türk Tabipleri Odası üyesi", "Uluslararası Ortopedik Cerrahi ve Travmatoloji Derneği (SICOT), Associate Member (ortak üye), 2026"],
+      en: ["TOTEK board certification (2021)", "Member, Turkish Board of Orthopaedics and Traumatology (TOTEK)", "Member, Cyprus Turkish Medical Chamber", "Associate Member, International Society of Orthopaedic Surgery and Traumatology (SICOT), 2026"],
+      ru: ["Сертификат TOTEK (2021)", "Член Турецкого совета по ортопедии и травматологии (TOTEK)", "Член Кипрско-турецкой медицинской ассоциации", "Ассоциированный член (Associate Member) Международного общества ортопедической хирургии и травматологии (SICOT), 2026"],
+      fa: ["گواهی بورد TOTEK\u200F (۲۰۲۱)", "عضو بورد ارتوپدی و تروماتولوژی ترکیه (TOTEK)", "عضو انجمن پزشکی ترک‌های قبرس", "عضو وابسته (Associate Member) انجمن بین‌المللی جراحی ارتوپدی و تروماتولوژی (SICOT)، ۲۰۲۶"],
     },
     langs: { tr: "Türkçe, İngilizce", en: "Turkish, English", ru: "турецкий, английский", fa: "ترکی، انگلیسی" },
     links: [
